@@ -1133,7 +1133,7 @@ def publish():
 
 def _publish():
     # 게시 시간대 (한국 시간): 기본 12~23시. 하루 1건이라 반응 좋은 점심부터 그날 가장 나은 1건을 고른다.
-    # 12시 이후 실행이 매시간 있으니 한 번 놓쳐도 다음 실행이 채운다 (매일 피드 1·스토리 1을 빠짐없이)
+    # 매시간 예약은 GitHub 가 대부분 건너뛴다 → ig.yml 이 이 시간대에 4번 따로 깨워 빈 날을 막는다 (매일 피드 1·스토리 1)
     lo, hi = (int(x) for x in os.environ.get("IG_HOURS", "12-23").split("-"))
     if not (lo <= datetime.now().hour < hi) and os.environ.get("IG_FORCE") != "1":
         print(f"게시 시간대({lo}~{hi}시)가 아니라 건너뜀")

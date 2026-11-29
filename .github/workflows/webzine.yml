@@ -128,6 +128,9 @@ jobs:
     if: github.event_name != 'push' || contains(github.event.head_commit.message, '[ig-now]')
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    concurrency:
+      group: ig-publish          # ig.yml 예약 게시와 동시에 돌아 같은 게시물을 두 번 올리지 않게
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
         with:

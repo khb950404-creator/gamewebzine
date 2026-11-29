@@ -1,9 +1,13 @@
 name: ig-publish
 
-# 인스타·스레드 게시 전용. 예약 호출은 없고 수동 실행한다 (정기 게시는 webzine.yml 의 instagram 작업이 맡는다).
-# (이미지·영상은 webzine.yml 이 3시간마다 만들어 사이트에 배포해 둔다)
+# 인스타·스레드 게시 전용. 이미지·영상은 webzine.yml 이 만들어 사이트에 배포해 둔다.
+# 예약 게시 추가 (2026-11-29): GitHub 가 webzine.yml 의 매시간 예약을 대부분 건너뛰어 실제 실행이 하루 3번뿐이었고,
+# 12~23시 게시 창에 실행이 없던 11/24·11/26 은 릴스가 빠졌다. 게시만 하는 가벼운 실행을 창 안에 따로 깨운다
+# (하루 피드 1·스토리 1 상한은 ig_post.py 가 지키므로 여러 번 깨워도 더 올라가지 않는다)
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "43 4,8,11,13 * * *"   # 한국 13:43, 17:43, 20:43, 22:43
 
 permissions:
   contents: write
@@ -41,7 +45,7 @@ jobs:
         run: python -u ig_post.py publish
       - name: 영문 계정
         continue-on-error: true
-        run: IG_PROFILE=en python -u ig_post.py publish
+        run: if [ -n "$IG_EN_USER_ID" ]; then IG_PROFILE=en python -u ig_post.py publish; fi
       - name: 게시 기록 커밋
         run: |
           git config user.name "webzine-bot"

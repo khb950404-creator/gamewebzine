@@ -159,6 +159,9 @@ def cluster(items):
 # Gemini 무료 한도는 "모델별 하루 요청 수"(flash 는 하루 20회)라서 기사 여러 건을 한 번의 호출로 묶어 쓴다.
 # 실행 1회 = 작성 1회 + 팩트체크 1회.
 exhausted = set()  # 이번 실행에서 하루 한도가 끝난 모델
+# 검색(google_search) 호출은 한도가 따로 막힌다: 11-22~29 실행 20번 중 17번이 첫 호출(검색 보강)의 429로
+# 'exhausted'에 들어가 그 실행의 기사 작성까지 0건이 됐다 → 검색 호출의 막힘은 이 집합에만 기록
+exhausted_search = set()
 
 
 def loads_loose(text):
@@ -195,8 +198,9 @@ def llm(prompt, prefer_lite=False, search=False):
         if prefer_lite:
             models = ["gemini-flash-lite-latest", "gemini-flash-latest"]
         busy = []  # 3번 모두 429(분당 한도)로 막힌 모델
+        pool = exhausted_search if search else exhausted
         for model in models:
-            if model in exhausted:
+            if model in exhausted or model in pool:
                 continue
             req = urllib.request.Request(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
@@ -219,6 +223,10 @@ def llm(prompt, prefer_lite=False, search=False):
                     return loads_loose(text)
                 except urllib.error.HTTPError as e:
                     msg = e.read().decode("utf-8", "ignore")
+                    if e.code == 429 and search:  # 검색 한도는 재시도해도 안 풀리고 실행 시간(7분)만 먹는다 → 바로 포기
+                        print(f"    … {model} 검색 한도 429, 이번 실행은 검색 보강 생략: {msg[:160]!r}")
+                        exhausted_search.add(model)
+                        break
                     if e.code == 429 and "PerDay" in msg:  # 하루 한도 소진 → 재시도 무의미, 다음 모델로
                         print(f"    … {model} 오늘 무료 한도 소진, 다음 모델로")
                         exhausted.add(model)
@@ -231,7 +239,7 @@ def llm(prompt, prefer_lite=False, search=False):
                         busy.append(model)
         # 모든 모델이 429로 막히면 이번 실행에서는 더 부르지 않는다: 호출마다 2분씩 재시도하다
         # 수집 단계가 15분 제한을 넘겨 사이트 빌드·인스타가 통째로 빠졌다 (2026-11-10~12)
-        if busy and all(m in exhausted or m in busy for m in models):
+        if busy and not search and all(m in exhausted or m in busy for m in models):
             print("    … 모든 모델 한도 초과 — 이번 실행에서는 제미나이 호출 중단")
             exhausted.update(busy)
         raise RuntimeError("모든 Gemini 모델이 응답하지 않음 (혼잡 또는 무료 한도 소진)")
@@ -316,6 +324,12 @@ JSON 하나만 출력:
   "title_en": "영문 헤드라인 (게임 매체 스타일, 60자 이내)",
   "tldr_en": ["English key point 1", "English key point 2", "English key point 3"],
   "hook_en": "English reel hook (3~6 words)",
+  "check": 독자 체크리스트 2~6개 [{{"k": 항목, "v": 값}}] — 출처에 있는 값만. 출시·시작 일시(KST 환산, '12월 4일(목) 오전 2시' 식),
+           가격(원화가 있으면 원화, 없으면 출처 통화 그대로), 플랫폼, 한국어 지원, 참여·수령 조건, 기간·마감일, 게임패스·PS 플러스 포함 여부 등.
+           월간 무료·구독 게임 소식이면 "라인업"(게임명 쉼표 구분)과 "기간"('12월 2일~1월 5일' 식)을 반드시 넣어라.
+           확인 안 되는 항목은 빼라. 독자가 챙길 날짜·가격·조건이 하나도 없는 소식(업계 동향 등)이면 [],
+  "takeaway": "독자가 지금 할 일·알 점 한 문장 (40~80자, 출처 사실만, 광고·권유 말투 금지. 예: '캠페인을 먼저 하려면 10월 16일 전에 예약하면 된다.'). 해당 없으면 빈 문자열",
+  "subject": "이 정보의 대상 짧은 이름 (4~16자, 게임명이나 'PS 플러스 12월 게임'처럼. 회사명 단독 금지)",
   "video_q": "이 기사 주제에 딱 맞는 공식 영상을 YouTube 에서 찾을 영문 검색어 (예: 'Fortnite Sonic collaboration trailer'). 트레일러·영상 공개 기사가 아니면 null",
   "trust": "공식|확인|보도|루머"}}
 ]}}
@@ -425,7 +439,8 @@ VERIFY = """너는 게임 웹진의 팩트체커다. 아래 기사들을 각 이
 
 JSON 하나만 출력 (입력의 모든 기사를 같은 issue 번호로):
 {{"articles": [{{"issue": 번호, "problems": ["발견한 문제 설명"], "title": ..., "tldr": [...], "why": ..., "body": [...],
-  "category": ..., "platforms": [...], "games": [...], "trust": ...}}]}}
+  "category": ..., "platforms": [...], "games": [...], "trust": ..., "check": [...], "takeaway": ...}}]}}
+check(체크리스트)·takeaway 도 출처와 대조해 근거 없는 항목은 빼고 틀린 값은 고쳐라.
 
 {issues}
 
@@ -518,6 +533,19 @@ def clean_article(a):
     for k_, d_ in (("trust", "보도"), ("category", "기타"), ("why", "")):
         if not a.get(k_):
             a[k_] = d_
+    # 작성 단계에서 받은 체크포인트·정리 문장 (형식이 틀리면 버리고, 비면 키를 없애 검색 보강 대상으로 남긴다)
+    chk = [{"k": str(c["k"]).strip(), "v": str(c["v"]).strip()} for c in (a.get("check") or [])
+           if isinstance(c, dict) and c.get("k") and c.get("v") and not isinstance(c["v"], (dict, list))][:6]
+    if chk:
+        a["check"] = chk
+    else:
+        a.pop("check", None)
+    for k_, lo_, hi_ in (("takeaway", 20, 120), ("subject", 2, 20)):
+        v_ = a.get(k_).strip() if isinstance(a.get(k_), str) else ""
+        if lo_ <= len(v_) <= hi_:
+            a[k_] = v_
+        else:
+            a.pop(k_, None)
     if a["trust"] not in ("공식", "확인", "보도", "루머"):
         a["trust"] = "보도"
     return a
