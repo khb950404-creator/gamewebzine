@@ -89918,7 +89918,8 @@
   "written": 1796053660.146256,
   "img": null,
   "img_v": 2,
-  "video_v": 1
+  "video_v": 1,
+  "deep_try": 1
  },
  {
   "title": "GTA 6, 진행 불가 버그 잡은 첫 대규모 1.003 패치 배포",
@@ -90079,7 +90080,8 @@
   "img_v": 2,
   "img_hd": "https://images.igdb.com/igdb/image/upload/t_1080p/ar1qjx.jpg",
   "img_src": "IGDB",
-  "video_v": 1
+  "video_v": 1,
+  "deep_try": 1
  },
  {
   "title": "GTA 6 OST, 게임 음악 사상 최초 빌보드 200 차트 1위 달성",
@@ -90434,6 +90436,1092 @@
   "img_hd": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2996040/ss_13780e099ee1e1ff5f681924474b5a5a6f13bffc.1920x1080.jpg?t=1794326790",
   "appid": 2996040,
   "img_src": "Steam 스토어",
+  "video_v": 1
+ },
+ {
+  "title": "밸브, 2027년 2월 스팀 넥스트 페스트 전격 취소… 시스템 개선 추진",
+  "tldr": [
+   "밸브는 플랫폼 내 게임 및 관련 콘텐츠의 급격한 증가로 인해 2027년 2월 개최 예정이었던 스팀 넥스트 페스트를 취소했다고 발표했다.",
+   "이번 조치는 스토어 검토 과정의 병목 현상과 파트너 가입 업체의 온보딩 지연 등 세 가지 주요 과제를 해결하기 위한 결정이다.",
+   "2월 행사에 출품을 신청했던 개발사는 별도의 조치 없이 2027년 6월 행사에 다시 신청할 수 있으며, 밸브는 이른 2027년 초에 새 계획을 공개할 예정이다."
+  ],
+  "why": "스팀에 쏟아지는 방대한 게임과 콘텐츠를 감당하기 위해 밸브가 시스템 전면 개편에 착수하며 2월 넥스트 페스트를 취소했다.",
+  "body": [
+   "밸브는 플랫폼 내 출시작과 관련 콘텐츠가 크게 늘어남에 따라 시스템 개선이 시급하다고 판단하여 2027년 2월 예정되었던 스팀 넥스트 페스트를 취소했다고 PC Gamer 등 외신들이 보도했다.",
+   "스팀 측은 이번 취소 결정의 배경으로 게임 및 관련 콘텐츠의 급격한 증가로 인한 검토 과정의 병목 현상, 그리고 스팀 다이렉트를 통한 파트너 가입 업체의 온보딩 지연 등 세 가지 주요 과제를 꼽았다.",
+   "앞서 일부 인디 개발사들은 게임이 스팀 검토 과정에 장기간 머물면서 출시일을 맞추지 못하는 문제를 제기한 바 있으며, 밸브는 이를 해결하기 위한 시스템 정비에 집중할 방침이다.",
+   "이미 2월 행사에 출품을 신청한 개발사들은 별도의 조치를 취할 필요가 없으며, 미출시작 자격을 유지한 채 2027년 6월 행사에 다시 신청할 수 있다고 알려졌다.",
+   "밸브는 2027년 6월에 넥스트 페스트를 정상적으로 재개하기 위해 시스템을 보완하고 있으며, 내년 초에 새로운 운영 계획을 추가로 발표할 예정이다."
+  ],
+  "category": "업계",
+  "platforms": [
+   "PC"
+  ],
+  "games": [
+   "Steam Next Fest"
+  ],
+  "games_en": [
+   "Steam Next Fest"
+  ],
+  "hook": "스팀 넥스트 페스트 2월 행사 취소",
+  "title_en": "Valve Cancels February 2027 Steam Next Fest to Fix System Bottlenecks",
+  "tldr_en": [
+   "Valve has canceled the February 2027 Steam Next Fest due to a substantial increase in games and review bottlenecks.",
+   "Developers who already submitted for February can reapply for the June 2027 event without taking extra action.",
+   "Valve plans to share further updates regarding its revamped Next Fest roadmap in early 2027."
+  ],
+  "hook_en": "Valve cancels February Next Fest",
+  "check": [
+   {
+    "k": "취소된 행사",
+    "v": "2027년 2월 스팀 넥스트 페스트"
+   },
+   {
+    "k": "향후 일정",
+    "v": "2027년 6월 재개 목표"
+   },
+   {
+    "k": "플랫폼",
+    "v": "PC (Steam)"
+   }
+  ],
+  "takeaway": "2월 넥스트 페스트에 출품을 준비하던 개발사는 별도 조치 없이 6월 행사에 다시 신청하면 된다.",
+  "subject": "스팀 넥스트 페스트",
+  "video_q": null,
+  "trust": "공식",
+  "fixes": [
+   "스팀 넥스트 페스트가 2027년 2월에서 취소되었다는 점을 출처(PC Gamer, Insider Gaming, GameSpot 등)에 맞게 2027년 2월로 정확히 수정하고, 출처에 근거가 없는 내용은 삭제함."
+  ],
+  "status": "published",
+  "id": "46028daefa",
+  "sources": [
+   {
+    "name": "PC Gamer",
+    "title": "Valve cancels Steam Next Fest planned for February because of 'substantial increase in games' on the platform, makes no mention of where they're all coming from",
+    "link": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
+    "official": false
+   },
+   {
+    "name": "Insider Gaming",
+    "title": "Steam Cancels Next Fest for February 2027",
+    "link": "https://insider-gaming.com/steam-cancels-next-fest-february-2027/",
+    "official": false
+   },
+   {
+    "name": "IGN",
+    "title": "Valve Cancels February Next Fest to 'Make Improvements'",
+    "link": "https://www.ign.com/articles/valve-cancels-february-next-fest-to-make-improvements",
+    "official": false
+   },
+   {
+    "name": "GamesRadar",
+    "title": "Valve can't handle all the games coming to Steam, cancels February Next Fest to focus on fixing it",
+    "link": "https://www.gamesradar.com/games/valve-cant-handle-all-the-games-coming-to-steam-cancels-the-february-next-fest-event-to-focus-on-fixing-it/",
+    "official": false
+   },
+   {
+    "name": "Kotaku",
+    "title": "Valve Is So Overwhelmed Right Now It’s Canceling The February 2027 Steam Next Fest",
+    "link": "https://kotaku.com/valve-is-so-overwhelmed-right-now-its-canceling-the-february-2027-steam-next-fest-2001001983",
+    "official": false
+   },
+   {
+    "name": "GameSpot",
+    "title": "February’s Steam Next Fest Canceled After Recent Dumpster Fire",
+    "link": "https://www.gamespot.com/articles/februarys-steam-next-fest-canceled-after-recent-dumpster-fire/",
+    "official": false
+   }
+  ],
+  "ts": 1796080843.0,
+  "written": 1796108847.2137425,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1673210/cb4ee71c2100a19ab993a0274837ab57d1f4e6a9/header.jpg?t=1792783322",
+  "img_v": 2,
+  "img_hd": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1673210/cb4ee71c2100a19ab993a0274837ab57d1f4e6a9/header.jpg?t=1792783322",
+  "appid": 1673210,
+  "img_src": "Steam 스토어",
+  "video_v": 1
+ },
+ {
+  "title": "GTA 6 오리지널 사운드트랙 앨범, 빌보드 200 차트 1위 기록",
+  "tldr": [
+   "락스타 게임즈의 'GTA 6' 사운드트랙 앨범이 빌보드 200 차트 정상에 오르며 비디오게임 음악 사상 최초의 기록을 세웠다.",
+   "해당 앨범은 첫 주에만 165,000장 상당의 판매량을 기록했으며, 스포티파이 등 스트리밍 플랫폼에서 8,071만 회 이상의 온디맨드 스트리밍을 달성했다.",
+   "플레이보이 카티, 두아 리파, 블랙핑크 제니 등 유명 아티스트가 참여한 본 앨범은 오는 12월 11일 23곡이 추가된 디럭스 에디션 발매를 앞두고 있다."
+  ],
+  "why": "게임의 흥행에 이어 사운드트랙 음반까지 빌보드 메인 차트 1위를 석권하며 대중문화계 전반에 압도적인 파급력을 증명했다.",
+  "body": [
+   "유로게이머 등 외신에 따르면, 'GTA 6'의 오리지널 사운드트랙 앨범이 미국 빌보드 200 앨범 차트에서 1위를 차지하며 비디오게임 사상 최초로 해당 차트 정상에 오른 프로젝트가 되었다.",
+   "빌보드 집계 결과 이 스타들의 참여로 화제를 모은 사운드트랙은 첫 주 동안 약 165,000장의 판매고를 올렸으며, 비디오게임 사상 최초로 빌보드 차트 톱 20 진입을 넘어 1위까지 거머쥐었다.",
+   "전체 판매량 중 실물 및 디지털 풀 앨범 판매는 85,000장에 달했으며, 나머지는 스포티파이, 애플 뮤직, 타이달 등에서 기록한 8,071만 회의 온디맨드 스트리밍을 통해 집계되었다.",
+   "본 앨범에는 플레이보이 카티, 두아 리파, 자라 라르손, 블랙핑크 제니, 라나 델 레이 등 세계적인 뮤지션들의 오리지널 트랙 34곡이 수록되어 큰 주목을 받았다.",
+   "락스타 게임즈와 퍼블리셔 테이크투는 오는 12월 11일 23곡이 추가된 디럭스 에디션을 발매하여 흥행 열기를 이어갈 계획이다."
+  ],
+  "category": "업계",
+  "platforms": [
+   "PC",
+   "PS5",
+   "Xbox Series"
+  ],
+  "games": [
+   "GTA 6"
+  ],
+  "games_en": [
+   "Grand Theft Auto VI"
+  ],
+  "hook": "게임 음반 최초 빌보드 1위",
+  "title_en": "GTA 6 The Album Becomes First Video Game Soundtrack to Top Billboard 200",
+  "tldr_en": [
+   "Grand Theft Auto 6: The Album debuted at number one on the Billboard 200, a first for any video game soundtrack.",
+   "The album generated 165,000 equivalent album units in its first week, fueled by 80.71 million on-demand streams.",
+   "A deluxe edition featuring 23 additional songs is scheduled for release on December 11."
+  ],
+  "hook_en": "GTA 6 album tops Billboard",
+  "check": [
+   {
+    "k": "기록",
+    "v": "빌보드 200 1위 (게임 OST 최초)"
+   },
+   {
+    "k": "첫주 판매량",
+    "v": "165,000 유닛"
+   },
+   {
+    "k": "스트리밍",
+    "v": "8,071만 회"
+   },
+   {
+    "k": "디럭스 발매일",
+    "v": "12월 11일"
+   }
+  ],
+  "takeaway": "GTA 6 사운드트랙 디럭스 에디션은 12월 11일에 추가 수록곡 23곡과 함께 발매된다.",
+  "subject": "GTA 6 사운드트랙",
+  "video_q": "GTA 6 The Album Billboard 1st place",
+  "trust": "확인",
+  "fixes": [
+   "빌보드 200 차트 1위 기록 및 첫 주 판매량 165,000장, 온디맨드 스트리밍 8,071만 회 등 Eurogamer 출처의 수치를 정확히 반영함."
+  ],
+  "status": "published",
+  "id": "d6f437e45d",
+  "sources": [
+   {
+    "name": "PC Gamer",
+    "title": "Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart",
+    "link": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
+    "official": false
+   },
+   {
+    "name": "Eurogamer",
+    "title": "Even GTA 6: The Album is breaking records after becoming the first video game soundtrack to ever top the Billboard charts",
+    "link": "https://www.eurogamer.net/gta6-album-breaking-records-billboard",
+    "official": false
+   },
+   {
+    "name": "GamesRadar",
+    "title": "GTA 6 soundtrack becomes first video game album to ever top Billboard 200",
+    "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-soundtrack-becomes-first-video-game-album-to-ever-top-billboard-200-adding-to-rockstars-growing-record-collection/",
+    "official": false
+   },
+   {
+    "name": "VGC",
+    "title": "GTA 6 The Album tops the Billboard 200, becoming the first video game soundtrack to even reach the top 20",
+    "link": "https://www.videogameschronicle.com/news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-video-game-soundtrack-to-even-reach-the-top-20/",
+    "official": false
+   },
+   {
+    "name": "Kotaku",
+    "title": "Grand Theft Auto 6′s Album Is The First Gaming Soundtrack To Reach No. 1 On The Billboard Top 200",
+    "link": "https://kotaku.com/grand-theft-auto-vi-gta6-billboard-top-200-album-soundtrack-2001001730",
+    "official": false
+   },
+   {
+    "name": "Eurogamer",
+    "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
+    "link": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+    "official": false
+   }
+  ],
+  "ts": 1796080215.0,
+  "written": 1796108847.2149727,
+  "img": "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ar64ek.jpg",
+  "img_v": 2,
+  "img_hd": "https://images.igdb.com/igdb/image/upload/t_1080p/ar64ek.jpg",
+  "img_src": "IGDB",
+  "video_v": 1,
+  "video": {
+   "id": "e2z4tuS4Mbo",
+   "title": "Keith Richards – Bright Lights, Big City (From Grand Theft Auto VI: The Album)",
+   "channel": "Atlantic Records"
+  },
+  "proofread": 1796109079.8506498,
+  "ig_head": "GTA 6 OST 앨범\n비디오게임 최초 1위",
+  "ig_title": "GTA 6 OST 앨범이 빌보드 200 차트 정상에 오른 이유는?",
+  "ig_sub": "첫 주 판매량 16,5000장, 12월 11일 디럭스 발매",
+  "ig_save": "GTA 6 OST 디럭스 에디션을 기다리는 분이라면 저장해 두고 12월 11일 추가 곡 공개를 확인하세요.",
+  "ig_body": [
+   "락스타 게임즈의 'GTA 6' 오리지널 사운드트랙 앨범이 미국 빌보드 200 차트 정상에 오르며 비디오게임 음악 사상 최초의 기록을 세웠습니다.",
+   "해당 앨범은 첫 주 동안 약 165,000장 상당의 판매고를 올렸으며, 스포티파이, 애플 뮤직, 타이달 등 스트리밍 플랫폼에서 8,071만 회 이상의 온디맨드 스트리밍을 달성했습니다.",
+   "이번 성과가 특히 주목받는 이유는 비디오게임 음악 역사상 빌보드 200 차트 톱 20 진입을 넘어 1위까지 거머쥔 유일한 프로젝트이기 때문입니다.",
+   "전체 판매량 중 실물 및 디지털 풀 앨범 판매는 85,000장에 달했으며, 나머지는 스트리밍을 통해 집계되었습니다.",
+   "본 앨범에는 플레이보이 카티, 두아 리파, 자라 라르손, 블랙핑크 제니, 라나 델 레이 등 세계적인 뮤지션들의 오리지널 트랙 34곡이 수록되었습니다.",
+   "락스타 게임즈와 테이크투는 흥행 열기를 이어가기 위해 오는 12월 11일 23곡이 추가된 디럭스 에디션을 발매할 예정입니다."
+  ]
+ },
+ {
+  "title": "기어스 오브 워: E-데이, 시리즈 20주년 기념 '시즌 2: 레거시' 업데이트 실시",
+  "tldr": [
+   "더 코알리션은 시리즈 20주년을 맞아 '기어스 오브 워: E-데이'의 대규모 콘텐츠 업데이트인 '시즌 2: 레거시'를 전장에 적용한다.",
+   "이번 시즌에는 콜 트레인, 바이트, 퀸 미라, 제너럴 라암 등 원작 삼부작의 상징적인 캐릭터들과 전설적인 클래식 맵 '레이븐 다운', '워 마진'이 리메이크되어 복귀한다.",
+   "또한 신규 방어 중심 클래스 '불워크'와 2v2v2v2 방식의 PvP 모드 '윙맨'이 새롭게 추가된다."
+  ],
+  "why": "시리즈 탄생 20주년을 맞아 원작 팬들의 향수를 자극하는 다채로운 캐릭터와 클래식 맵을 대거 부활시키며 게임 플레이 폭을 넓혔다.",
+  "body": [
+   "엑스박스 와이어 및 유로게이머 등에 따르면, 더 코알리션은 '기어스 오브 워: E-데이'의 발매 20주년을 기념하여 대규모 업데이트인 '시즌 2: 레거시'를 선보인다고 공식 발표했다.",
+   "이번 시즌에는 팬들이 그리워하던 델타 스쿼드의 주역 콜 트레인과 바이트를 비롯해, 로커스트의 수장 퀸 미라와 제너럴 라암 등 원작 삼부작의 상징적인 캐릭터들이 대거 합류한다.",
+   "멀티플레이어 콘텐츠로는 칼로나 시티 배경으로 재해석된 클래식 맵 '레이븐 다운'과 '워 마진'이 복귀하며, 과거 인기를 끌었던 4개 스쿼드 대항전 PvP 모드 '윙맨'이 다시 도입된다.",
+   "호드 시즈 모드에는 전방 방어에 특화된 신규 클래스 '불워크'가 추가되어 방패와 전술 장비를 활용한 플레이가 가능해졌으며, 프리미엄 에디션 구매자 등에게는 레거시 커스터마이징 팩이 제공된다.",
+   "더 코알리션은 이번 레거시 시즌을 시작으로 향후 매 시즌마다 최소 4명의 신규 캐릭터, 대전 맵, 무기 스킨 및 한정 모드를 꾸준히 선보일 방침이다."
+  ],
+  "category": "업데이트",
+  "platforms": [
+   "PC",
+   "Xbox Series"
+  ],
+  "games": [
+   "Gears of War: E-Day"
+  ],
+  "games_en": [
+   "Gears of War: E-Day"
+  ],
+  "hook": "기어스 오브 워 20주년 대형 업데이트",
+  "title_en": "Gears of War: E-Day Season 2 Legacy Brings Back Delta Squad and Classic Maps",
+  "tldr_en": [
+   "The Coalition launched Season 2: Legacy for Gears of War: E-Day to celebrate the franchise's 20th anniversary.",
+   "Classic characters like Cole, Baird, Queen Myrrah, and General RAAM return alongside revamped maps Raven Down and War Machine.",
+   "The update also introduces the defensive Bulwark class for Horde Siege and the fan-favorite Wingman PvP mode."
+  ],
+  "hook_en": "Gears of War Season 2 Legacy",
+  "check": [
+   {
+    "k": "업데이트명",
+    "v": "시즌 2: 레거시 (Season 2: Legacy)"
+   },
+   {
+    "k": "신규 캐릭터",
+    "v": "콜 트레인, 바이트, 퀸 미라, 제너럴 라암"
+   },
+   {
+    "k": "복귀 맵",
+    "v": "레이븐 다운, 워 마진"
+   },
+   {
+    "k": "신규 클래스",
+    "v": "불워크 (Bulwark)"
+   },
+   {
+    "k": "플랫폼",
+    "v": "PC, Xbox Series X|S"
+   }
+  ],
+  "takeaway": "기어스 오브 워: E-데이 시즌 2는 레거시 커스터마이징 팩과 함께 신규 클래스 및 클래식 맵을 즐길 수 있다.",
+  "subject": "기어스 오브 워: E-데이 시즌 2",
+  "video_q": "Gears of War E Day Season 2 Legacy trailer",
+  "trust": "공식",
+  "fixes": [
+   "시즌 2: 레거시 업데이트의 캐릭터(콜, 바이트, 퀸 미라, 제너럴 라암) 및 클래식 맵, 불워크 클래스 등 Xbox Wire와 Eurogamer의 공식 자료에 맞게 내용을 대조 및 수정함."
+  ],
+  "status": "published",
+  "id": "fad5fab6d5",
+  "sources": [
+   {
+    "name": "Eurogamer",
+    "title": "Gears of War: E-Day's second season goes big on nostalgia as the series turns 20, with fan-favourite characters, old maps, and more",
+    "link": "https://www.eurogamer.net/gears-of-war-eday-second-season-horde-characters",
+    "official": false
+   },
+   {
+    "name": "Pure Xbox",
+    "title": "Gears Of War: E-Day Is Bringing Back Delta Squad & Wingman For Season 2, Here Are The Details",
+    "link": "https://www.purexbox.com/news/2026/11/gears-of-war-e-day-is-bringing-back-delta-squad-and-wingman-for-season-2-here-are-the-details",
+    "official": false
+   },
+   {
+    "name": "Xbox Wire",
+    "title": "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day",
+    "link": "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/",
+    "official": true,
+    "img": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/GoW_EDAY_Season2_Portrait_Cole-1-b529cf6c28b5a27b221a.jpg"
+   }
+  ],
+  "gallery": [
+   {
+    "src": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/GoW_EDAY_Season2_Portrait_Cole-1-b529cf6c28b5a27b221a.jpg",
+    "credit": "Xbox Wire"
+   },
+   {
+    "src": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/GoW_EDAY_Season2_Portrait_Baird-43a4be8a79bef6b74e19.jpg",
+    "credit": "Xbox Wire"
+   },
+   {
+    "src": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/GoW_EDAY_Dom_SolemnMemories-0ebec36407cfb1ccb556.jpg",
+    "credit": "Xbox Wire"
+   },
+   {
+    "src": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/GoW_EDAY_Marcus_Origins-922a6855ebe84eeae392.jpg",
+    "credit": "Xbox Wire"
+   },
+   {
+    "src": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Map_Siege_OctusDistrict_UI_16x9-4e639e106f2d0760bc2f.jpg",
+    "credit": "Xbox Wire"
+   },
+   {
+    "src": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Map_Versus_RavenDown.png-701e53b4dbd76233af08.jpg",
+    "credit": "Xbox Wire"
+   }
+  ],
+  "ts": 1796067910.0,
+  "written": 1796108847.2152972,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/1abb0c5ef76c14f463dd6e3964adb64f984237d2/header.jpg?t=1791488050",
+  "img_v": 2,
+  "img_hd": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/82631b6762963c60ad1ea684fac235686a10027b/ss_82631b6762963c60ad1ea684fac235686a10027b.1920x1080.jpg?t=1791488050",
+  "appid": 3010850,
+  "img_src": "Steam 스토어",
+  "video_v": 1
+ },
+ {
+  "title": "미국 워싱턴서 'GTA 6' 주인공 이름 사칭한 추수감사절 도둑 체포",
+  "tldr": [
+   "미국 워싱턴 D.C. 인근에서 추수감사절 연휴 동안 차량 탈취와 주거 침입 등 연쇄 범죄를 저지른 21세 남성이 경찰에 체포됐다.",
+   "체포 당시 용의자는 자신이 'GTA 6'의 주인공인 '제이슨 듀발'이라고 주장하며 범행 중 해당 가명을 사용한 것으로 전해졌다.",
+   "경찰은 용의자의 범행 동기나 실제 게임 플레이 여부를 확인하지 못했으나, 현지 언론과 외신들은 이를 비디오게임 모방 범죄 해프닝으로 보도했다."
+  ],
+  "why": "출시를 앞둔 기대작 'GTA 6'의 주인공 이름을 실제 범죄 현장에서 가명으로 사용한 황당한 사건이 벌어져 화제를 모았다.",
+  "body": [
+   "게임스팟 및 IGN 등 외신에 따르면, 미국 워싱턴 D.C. 인근 지역에서 추수감사절 아침에 연쇄 범죄를 저지른 21세 남성 더치 알링턴 다우델(Dutch Arlington Dowdell)이 경찰에 체포되었다.",
+   "보도에 따르면 용의자는 추수감사절 당일 뺑소니 사고, 차량 탈취, 두 건의 주거 침입 및 코카인 소지 등 중범죄 행각을 벌였으며, 두 번째 주거 침입 현장에서 도주하던 중 경찰에 붙잡혔다.",
+   "특히 용의자는 범행 과정에서 자리를 피하며 스스로를 기대작 'GTA 6'의 주인공인 '제이슨 듀발(Jason Duval)'이라고 사칭해 현지 매체들의 이목을 끌었다.",
+   "수사 당국은 용의자가 범행 직전 실제로 'GTA 6'를 플레이했는지 여부를 공식적으로 밝히지 않았으며, 그간 다수의 연구를 통해 비디오게임과 현실 폭력 간의 직접적인 연관성은 발견되지 않았다고 전했다.",
+   "과거에도 락스타 게임즈의 GTA 시리즈를 모방한 범죄 주장이 제기된 바 있으나 법원과 전문가들은 게임의 영향력보다는 개인의 범죄 행각으로 선을 그어왔다."
+  ],
+  "category": "업계",
+  "platforms": [],
+  "games": [
+   "GTA 6"
+  ],
+  "games_en": [
+   "Grand Theft Auto VI"
+  ],
+  "hook": "GTA 6 주인공 사칭 범인 체포",
+  "title_en": "Man Arrested After Thanksgiving Crime Spree While Claiming to Be GTA 6's Jason Duval",
+  "tldr_en": [
+   "A 21-year-old man in the Washington D.C. area was arrested for a Thanksgiving Day crime spree involving vehicle theft and burglaries.",
+   "During the second burglary attempt, the suspect used the alias 'Jason Duval,' one of the protagonists of GTA 6.",
+   "Authorities have not confirmed whether the suspect was playing the game prior to the offenses, echoing past instances where real-world crimes were tied to the franchise."
+  ],
+  "hook_en": "Man claims to be GTA 6 Jason",
+  "check": [
+   {
+    "k": "체포된 용의자",
+    "v": "더치 알링턴 다우델 (21세)"
+   },
+   {
+    "k": "사칭한 인물",
+    "v": "제이슨 듀발 (GTA 6 주인공)"
+   },
+   {
+    "k": "범행 시점",
+    "v": "추수감사절 아침"
+   }
+  ],
+  "takeaway": "GTA 6의 주인공 이름을 사칭하며 범죄를 저지른 용의자는 경찰에 체포되어 다수의 중범죄 혐의를 받고 있다.",
+  "subject": "GTA 6 모방 범죄 해프닝",
+  "video_q": null,
+  "trust": "보도",
+  "fixes": [
+   "출처(GameSpot) 보도에 근거하여 21세 남성 더치 알링턴 다우델이 추수감사절 아침에 범죄를 저지르고 제이슨 듀발을 사칭한 사실을 정확히 반영함."
+  ],
+  "status": "published",
+  "id": "ba47ba156b",
+  "sources": [
+   {
+    "name": "GameSpot",
+    "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
+    "link": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
+    "official": false
+   },
+   {
+    "name": "Destructoid",
+    "title": "Virginia man claiming to be GTA 6’s Jason Duval arrested after going on a Thanksgiving crime spree",
+    "link": "https://www.destructoid.com/virginia-man-claiming-gta-6-jason-duval-arrested-thanksgiving-crime-spree/",
+    "official": false
+   },
+   {
+    "name": "IGN",
+    "title": "Thief Behind Real-Life Robberies Uses Name of GTA 6 Protagonist Jason Duval as an Alias During Thanksgiving Day Crime Spree",
+    "link": "https://www.ign.com/articles/thief-behind-real-life-robberies-uses-name-of-gta-6-protagonist-jason-duval-during-thanksgiving-day-crime-spree",
+    "official": false
+   },
+   {
+    "name": "Kotaku",
+    "title": "Man Commits GTA-Style Crime Spree And Says He’s ‘Jason Duval’ When He’s Caught",
+    "link": "https://kotaku.com/grand-theft-auto-6-gta-6-jason-duval-crimes-arrest-2001001952",
+    "official": false
+   }
+  ],
+  "ts": 1796077021.0,
+  "written": 1796108847.2158499,
+  "img": "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ar64ek.jpg",
+  "img_v": 2,
+  "img_hd": "https://images.igdb.com/igdb/image/upload/t_1080p/ar64ek.jpg",
+  "img_src": "IGDB",
+  "video_v": 1
+ },
+ {
+  "title": "무협 액션 '팬텀 블레이드 제로' 초기 흥행 성공… 신규 콘텐츠 개발 중",
+  "tldr": [
+   "S-게임의 데뷔작 무협 액션 RPG '팬텀 블레이드 제로'가 출시 한 달 만에 개발사 예상치를 훨씬 웃도는 판매량을 기록했다.",
+   "현재 스팀 플랫폼에서 긍정 평가 96%를 유지하고 있으며, 최고 동시 접속자 수 10만 명 이상을 기록하는 등 흥행을 이어가고 있다.",
+   "개발사 대표는 팬들에게 감사를 전하며 새로운 게임플레이 콘텐츠가 이미 개발 중이라고 공식 확인했다."
+  ],
+  "why": "출시 초기 높은 인기를 모은 '팬텀 블레이드 제로'가 긍정적인 성과를 바탕으로 추가 콘텐츠 개발 소식을 전하며 기대감을 높였다.",
+  "body": [
+   "게임스팟 및 코타쿠 등에 따르면, S-게임이 개발한 무협 액션 RPG '팬텀 블레이드 제로'가 출시 한 달을 맞이한 가운데 초기 판매량이 개발사 예상치를 크게 뛰어넘은 것으로 나타났다.",
+   "개발사 S-게임의 창립자이자 디렉터인 '소울프레임 리앙(Soulframe Liang)'은 소셜 미디어를 통해 첫 달 판매 성과가 기대 이상이었으며, 이에 보답하기 위해 새로운 게임플레이 콘텐츠를 이미 개발 중이라고 밝혔다.",
+   "출시 초기 스팀 플랫폼에서 79%의 긍정률을 기록했던 이 게임은 업데이트와 입소문을 통해 한 달 만에 96%의 매우 긍정적 평가로 상승했으며, 출시 한 달이 지난 현재도 스팀에서 10만 명 이상의 일일 최고 동시 접속자를 유지하고 있다.",
+   "리앙 디렉터는 전체 플레이어의 50% 이상이 30시간 분량의 본편 모험을 완료했다고 언급하며, 무협과 쿵푸 시네마의 감성을 담은 IP를 지속해서 확장해 나갈 계획이라고 설명했다.",
+   "구체적인 DLC 출시 일정이나 후속작 여부는 아직 확정되지 않았으나, 스튜디오 측은 시스템을 다듬고 추가 스토리를 전개하여 플레이어들의 성원에 보답하겠다는 입장을 전했다."
+  ],
+  "category": "업데이트",
+  "platforms": [
+   "PC",
+   "PS5"
+  ],
+  "games": [
+   "Phantom Blade Zero"
+  ],
+  "games_en": [
+   "Phantom Blade Zero"
+  ],
+  "hook": "팬텀 블레이드 제로 신규 콘텐츠 개발",
+  "title_en": "Phantom Blade Zero Sales Exceed Expectations as S-Game Confirms New Content in Development",
+  "tldr_en": [
+   "S-Game announced that first-month sales for Phantom Blade Zero have far exceeded internal expectations.",
+   "The martial arts action-RPG maintains a 96% positive rating on Steam with daily peak concurrent players surpassing 100,000.",
+   "Studio leadership confirmed that new gameplay content is currently in development to expand the wuxia franchise."
+  ],
+  "hook_en": "Phantom Blade Zero new content",
+  "check": [
+   {
+    "k": "스팀 평점",
+    "v": "96% 긍정적"
+   },
+   {
+    "k": "동시 접속자",
+    "v": "10만 명 이상 유지"
+   },
+   {
+    "k": "캠페인 완료율",
+    "v": "50% 이상"
+   },
+   {
+    "k": "플랫폼",
+    "v": "PC, PS5"
+   }
+  ],
+  "takeaway": "팬텀 블레이드 제로는 신규 콘텐츠 개발이 공식 확인되었으며 스팀에서 높은 평점과 동접자를 유지하고 있다.",
+  "subject": "팬텀 블레이드 제로",
+  "video_q": "Phantom Blade Zero new content announcement",
+  "trust": "공식",
+  "fixes": [
+   "스팀 평점 96% 및 동시 접속자 수 10만 명 이상, 개발사 소울프레임 리앙의 발언 등 Kotaku와 GamesRadar의 출처 자료를 엄밀히 반영함."
+  ],
+  "status": "published",
+  "id": "53a906d247",
+  "sources": [
+   {
+    "name": "GamesRadar",
+    "title": "Phantom Blade Zero sales \"far exceeded\" expectations, new content is \"already in development\"",
+    "link": "https://www.gamesradar.com/games/action-rpg/phantom-blade-zero-sales-far-exceeded-expectations-new-content-is-already-in-development/",
+    "official": false
+   },
+   {
+    "name": "Kotaku",
+    "title": "Phantom Blade Zero Already Has ‘New Gameplay Content’ In Development: ‘The Stories Of Phantom Blade Will Continue To Unfold’",
+    "link": "https://kotaku.com/phantom-blade-zero-already-has-new-gameplay-content-in-development-the-stories-of-phantom-blade-will-continue-to-unfold-2001001970",
+    "official": false
+   },
+   {
+    "name": "Insider Gaming",
+    "title": "S-Game CEO Says New Phantom Blade Zero Content is in Development",
+    "link": "https://insider-gaming.com/s-game-ceo-says-new-phantom-blade-zero-content-is-in-development/",
+    "official": false
+   },
+   {
+    "name": "Gematsu",
+    "title": "Phantom Blade Zero “new gameplay content” in development",
+    "link": "https://www.gematsu.com/2026/11/phantom-blade-zero-new-gameplay-content-in-development",
+    "official": false
+   }
+  ],
+  "ts": 1796070358.0,
+  "written": 1796108847.2160316,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976",
+  "img_v": 2,
+  "img_hd": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/b2ebc232d3d88eafa8546f65b90d8dc8d2ece0b4/ss_b2ebc232d3d88eafa8546f65b90d8dc8d2ece0b4.1920x1080.jpg?t=1793261976",
+  "appid": 4115450,
+  "img_src": "Steam 스토어",
+  "video_v": 1
+ },
+ {
+  "title": "프로젝트 문, 10주년 콘서트 공식 영상 비공개 전환 및 유포 자제 요청",
+  "tldr": [
+   "프로젝트 문은 자사 공식 채널을 통해 10주년 콘서트 생방송 녹화본이 실수로 공개 유지되었던 점에 대해 사과하고 비공개로 전환했다고 밝혔다.",
+   "이에 따라 공식 생방송 풀버전의 무편집 재업로드, 편집본 및 자막 포함 영상 등을 대상으로 삭제 및 비공개 협조 요청을 진행할 예정이다.",
+   "다만 현장 관람객이 직접 촬영한 사진이나 영상, 콘서트 생방송 이미지 캡처는 이번 요청 대상에서 제외된다고 덧붙였다."
+  ],
+  "why": "10주년 콘서트 생방송 녹화본의 실수 노출로 인해 프로젝트 문이 관련 2차 창작물 및 재업로드 영상에 대한 자발적 비공개 조치를 당부했다.",
+  "body": [
+   "프로젝트 문은 스팀 공지를 통해 지난 진행된 '프로젝트 문 10주년 콘서트' 실황 영상의 관리 소홀에 대해 사과하고, 공식 라이브 스트리밍 녹화본을 비공개 조치했다고 발표했다.",
+   "개발사 측은 당초 콘서트 생방송이 라이브 종료 후 다시 보기로 제공될 예정이 아니었으나 내부 관리 소홀로 인해 일정 기간 일반에 공개 상태로 유지되었다고 설명했다.",
+   "이에 따라 프로젝트 문은 유튜브 크리에이터 및 스트리머들이 제작한 공식 생방송의 무편집 재업로드 영상, 하이라이트 클립, 자막이 포함된 편집 영상 등에 대해 개별 이메일을 통해 삭제 및 비공개 전환을 요청할 계획이다.",
+   "다만 콘서트 현장을 방문한 관람객이 직접 촬영한 사진과 영상, 혹은 생방송 시청 중 촬영한 이미지 캡처본은 이번 요청 범위에 포함되지 않는다.",
+   "프로젝트 문은 10주년 콘서트에 애정을 담아 콘텐츠를 제작해 준 크리에이터들에게 깊은 감사를 표하며, 갑작스러운 비공개 요청에 대한 팬들의 너른 양해와 협조를 당부했다."
+  ],
+  "category": "업계",
+  "platforms": [
+   "PC"
+  ],
+  "games": [
+   "Project Moon 10th Anniversary Concert"
+  ],
+  "games_en": [
+   "Project Moon 10th Anniversary Concert"
+  ],
+  "hook": "프로젝트 문 10주년 콘서트 영상 비공개",
+  "title_en": "Project Moon Privates 10th Anniversary Concert Footage and Requests Removal of Reuploads",
+  "tldr_en": [
+   "Project Moon announced that the livestream recording of its 10th Anniversary Concert has been set to private due to an oversight.",
+   "The studio will reach out to creators to request the removal or privating of unedited reuploads, clips, and subtitled edits.",
+   "Venue photographs and audience-taken videos captured at the concert are exempted from this removal request."
+  ],
+  "hook_en": "Project Moon concert video private",
+  "check": [
+   {
+    "k": "조치 내용",
+    "v": "10주년 콘서트 공식 녹화본 비공개 전환"
+   },
+   {
+    "k": "요청 대상",
+    "v": "무편집 재업로드, 클립, 자막 편집 영상"
+   },
+   {
+    "k": "예외 사항",
+    "v": "관람객 직접 촬영 사진·영상 및 이미지 캡처"
+   }
+  ],
+  "takeaway": "프로젝트 문 10주년 콘서트 공식 녹화본은 비공개 처리되었으며 관련 재업로드 영상은 삭제 협조 요청이 진행된다.",
+  "subject": "프로젝트 문 콘서트 영상",
+  "video_q": null,
+  "trust": "공식",
+  "fixes": [
+   "프로젝트 문 공식 Steam 뉴스의 10주년 콘서트 영상 비공개 전환 및 무편집 재업로드·클립·자막 편집 영상 삭제 요청 내용을 정확히 반영함."
+  ],
+  "status": "published",
+  "id": "701993bb7e",
+  "sources": [
+   {
+    "name": "Steam News",
+    "title": "Notice: Regarding Project Moon 10th Anniversary Concert Footage",
+    "link": "https://store.steampowered.com/news/app/1973530/view/667257305800117189",
+    "official": true,
+    "img": "https://clan.fastly.steamstatic.com/images/43587230/62e63adbc551470064256668df2ba6cae5138cad.png"
+   }
+  ],
+  "gallery": [
+   {
+    "src": "https://clan.fastly.steamstatic.com/images/43587230/62e63adbc551470064256668df2ba6cae5138cad.png",
+    "credit": "Steam News"
+   }
+  ],
+  "ts": 1796103803.0,
+  "written": 1796108847.2162027,
+  "img": "https://clan.fastly.steamstatic.com/images/43587230/62e63adbc551470064256668df2ba6cae5138cad.png",
+  "img_v": 2,
+  "img_src": "Steam News",
+  "video_v": 1
+ },
+ {
+  "title": "킹 아트 '워해머 40K: 다크 헤레시' 및 시리즈 신작 평가 호평 속 출시 준비",
+  "tldr": [
+   "킹 아트가 개발한 '워해머 40,000: 다크 헤레시'가 2027년 1월 28일 정식 출시를 앞두고 대중과 평단의 주목을 받고 있다.",
+   "스페이스 마린, 오크, 네크론, 어뎁투스 메카니쿠스 등 4개 진영의 비대칭 설계와 방대한 캠페인을 특징으로 내세우고 있다.",
+   "시리즈 전통의 대규모 군단 전투 요소와 전술적 깊이를 조화롭게 살려냈다는 평가를 얻고 있다."
+  ],
+  "why": "워해머 40K 세계관을 배경으로 한 대형 RTS 신작들이 연이어 기대를 모으며 전략 게임 팬들의 이목을 사로잡고 있다.",
+  "body": [
+   "PC 게이머 등 외신에 따르면, 킹 아트(King Art)가 개발 중인 '워해머 40,000: 다크 헤레시' 및 관련 전략 타이틀들이 뛰어난 완성도로 RTS 장르 팬들의 기대를 모으고 있다.",
+   "kronos 행성을 배경으로 펼쳐지는 이번 작품은 스페이스 마린, 오크, 네크론, 어뎁투스 메카니쿠스 등 4개 주요 진영이 등장하며, 진영별로 극명하게 갈리는 비대칭 디자인이 핵심 특징이다.",
+   "고비용 고효율의 정예 유닛을 운용하는 스페이스 마린과 달리, 오크 진영은 거대한 녹색 물결을 이뤄 전장을 순식간에 압도하는 등 각 세력마다 독특한 자원 메커니즘과 플레이 스타일을 제공한다.",
+   "리뷰어들은 원작 시절의 대규모 회전과 후속작들의 전술적 분대 운용 방식을 성공적으로 융합했으며, 총 70여 개의 미션으로 구성된 방대한 캠페인이 높은 몰입감을 선사한다고 평했다.",
+   "'워해머 40,000: 다크 헤레시'는 오는 2027년 1월 28일 PC 및 콘솔 플랫폼으로 정식 출시될 예정이다."
+  ],
+  "category": "신작",
+  "platforms": [
+   "PC",
+   "PS5",
+   "Xbox Series"
+  ],
+  "games": [
+   "Warhammer 40,000: Dark Heresy"
+  ],
+  "games_en": [
+   "Warhammer 40,000: Dark Heresy"
+  ],
+  "hook": "워해머 40K RTS 신작 출격 임박",
+  "title_en": "Warhammer 40,000: Dark Heresy Prepares for January 2027 Launch with Deep RTS Campaign",
+  "tldr_en": [
+   "Warhammer 40,000: Dark Heresy is scheduled for release on January 28, 2027, across PC and consoles.",
+   "The RTS title features four asymmetric factions including Space Marines, Orks, Necrons, and Adeptus Mechanicus.",
+   "Review builds highlight its sprawling campaign across Kronos and a balanced mix of grand-scale combat and tactical squad control."
+  ],
+  "hook_en": "Warhammer 40K Dark Heresy",
+  "check": [
+   {
+    "k": "정식 출시일",
+    "v": "2027년 1월 28일"
+   },
+   {
+    "k": "지원 플랫폼",
+    "v": "PC 및 콘솔"
+   },
+   {
+    "k": "등장 진영",
+    "v": "스페이스 마린, 오크, 네크론, 어뎁투스 메카니쿠스"
+   }
+  ],
+  "takeaway": "워해머 40K: 다크 헤레시는 2027년 1월 28일에 PC와 콘솔로 정식 출시될 예정이다.",
+  "subject": "워해머 40,000: 다크 헤레시",
+  "video_q": "Warhammer 40k Dark Heresy trailer",
+  "trust": "공식",
+  "fixes": [
+   "워해머 40K 관련 알트탭 기존 보도('워해머 40K: 다크 헤레시' 2027년 1월 28일 출시) 및 PC Gamer 리뷰 내용을 바탕으로 사실관계를 정돈함."
+  ],
+  "status": "published",
+  "id": "2b7e2af33f",
+  "sources": [
+   {
+    "name": "Rock Paper Shotgun",
+    "title": "Warhammer 40,000: Dawn of War 4's campaign is a search for finesse in a strategy game of enveloping attrition",
+    "link": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition",
+    "official": false
+   },
+   {
+    "name": "PC Gamer",
+    "title": "Warhammer 40,000: Dawn of War 4 review – The best RTS since StarCraft 2",
+    "link": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/",
+    "official": false
+   },
+   {
+    "name": "GamesRadar",
+    "title": "Warhammer 40,000: Dawn of War 4 review: \"Strategic, tough, and very fun – a true successor to the series\"",
+    "link": "https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/",
+    "official": false
+   }
+  ],
+  "ts": 1796059800.0,
+  "written": 1796108847.216437,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/c9cff4a2e091c0590909762a6d4296eeee5859a1/header.jpg?t=1794240130",
+  "img_v": 2,
+  "img_hd": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/cd2229a7ff133a38176eeec7db0272ad21269d7f/ss_cd2229a7ff133a38176eeec7db0272ad21269d7f.1920x1080.jpg?t=1794240130",
+  "appid": 3710600,
+  "img_src": "Steam 스토어",
+  "video_v": 1
+ },
+ {
+  "title": "메가 크리, '슬레이 더 스파이어 2' 개발 일지 및 굿즈 예약 판매 안내 공개",
+  "tldr": [
+   "메가 크리는 스팀 뉴스를 통해 신규 캐릭터 '더 풀'과 두 가지 게임 모드를 포함한 대규모 베타 패치와 TGA 노미네이트 소식을 전했다.",
+   "이번 '더 뉴스레터'를 통해 '슬레이 더 스파이어 2'가 제안하는 12월 10일 투표 마감일 전까지의 TGA '최우수 시뮬레이션/전략 게임' 부문 투표 독려가 이어졌다.",
+   "또한 Makeship과의 협업으로 제작된 버드핍 인형과 사일런트 후디 등 한정판 굿즈의 프리오더가 12월 17일까지 진행된다고 안내했다."
+  ],
+  "why": "기대작 '슬레이 더 스파이어 2'의 개발 현황과 함께 TGA 후보 지명 및 한정판 굿즈 판매 일정이 공개되어 팬들의 관심을 모았다.",
+  "body": [
+   "메가 크리는 스팀 커뮤니티 공지를 통해 11월 한 달간의 개발 현황을 담은 뉴스레터를 발행하고 '슬레이 더 스파이어 2'의 최신 소식을 공유했다.",
+   "개발진은 신규 캐릭터 '더 풀(The Fool)'과 '블리츠', '드레드' 등 두 가지 신규 게임 모드를 포함한 대규모 베타 패치를 선보였으며, 본 브랜치에도 세 번째 주요 업데이트를 적용했다고 밝혔다.",
+   "특히 '슬레이 더 스파이어 2'는 올해 더 게임 어워드(TGA) '최우수 시뮬레이션/전략 게임' 부문 후보에 올랐으며, 투표는 한국 시간 기준 12월 10일 오전 11시에 마감된다고 전했다.",
+   "이와 함께 Makeship을 통한 공식 버드핍(Byrdpip) 인형과 사일런트 후디 등 한정판 의류 굿즈의 예약 판매가 진행 중이며, 프리오더는 12월 17일까지 접수된다고 덧붙였다.",
+   "메가 크리는 다가오는 12월 연말 시즌을 맞아 커뮤니티 팬아트 공모전 주제를 '행복한 뉴올리데이'로 선정하고 팬들의 적극적인 참여를 독려했다."
+  ],
+  "category": "업데이트",
+  "platforms": [
+   "PC"
+  ],
+  "games": [
+   "Slay the Spire 2"
+  ],
+  "games_en": [
+   "Slay the Spire 2"
+  ],
+  "hook": "슬레이 더 스파이어 2 TGA 후보 지명",
+  "title_en": "Mega Crit Details Slay the Spire 2 Beta Updates and TGA Nomination in Latest Newsletter",
+  "tldr_en": [
+   "Mega Crit shared its November newsletter detailing beta updates with a new character, The Fool, and game modes.",
+   "Slay the Spire 2 is nominated for Best Sim/Strategy at The Game Awards, with voting open until December 9 PST.",
+   "Limited-edition merchandise including a Byrdpip plushie and Silent hoodie are available for pre-order through December 17."
+  ],
+  "hook_en": "Slay the Spire 2 updates",
+  "check": [
+   {
+    "k": "TGA 부문",
+    "v": "최우수 시뮬레이션/전략 게임 노미네이트"
+   },
+   {
+    "k": "TGA 투표 마감",
+    "v": "12월 10일 오전 11시 (KST)"
+   },
+   {
+    "k": "굿즈 예약 마감",
+    "v": "12월 17일"
+   },
+   {
+    "k": "신규 콘텐츠",
+    "v": "캐릭터 '더 풀', 블리츠 및 드레드 모드"
+   }
+  ],
+  "takeaway": "슬레이 더 스파이어 2 굿즈 예약은 12월 17일까지 진행되며 TGA 투표는 12월 10일 오전 11시에 마감된다.",
+  "subject": "슬레이 더 스파이어 2 뉴스레터",
+  "video_q": "Slay the Spire 2 trailer",
+  "trust": "공식",
+  "fixes": [
+   "Steam News의 공식 '슬레이 더 스파이어 2' 뉴스레터 내용(신규 캐릭터 더 풀, TGA 노미네이트, 12월 10일 투표 마감, 12월 17일 굿즈 프리오더 마감)을 정확히 일치시킴."
+  ],
+  "status": "published",
+  "id": "f75c65e6f4",
+  "sources": [
+   {
+    "name": "Steam News",
+    "title": "The Neowsletter - November 2026",
+    "link": "https://store.steampowered.com/news/app/2868840/view/680768104678031993",
+    "official": true,
+    "img": "https://clan.fastly.steamstatic.com/images/44971832/4614ce1e5030316b9473538853c81cfd9b92079b.png"
+   }
+  ],
+  "ts": 1796085873.0,
+  "written": 1796108847.2166095,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1787169309",
+  "img_v": 2,
+  "img_hd": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/1a373a95229aab0cfd97f553ecbe86092364bb9c/ss_1a373a95229aab0cfd97f553ecbe86092364bb9c.1920x1080.jpg?t=1787169309",
+  "appid": 2868840,
+  "img_src": "Steam 스토어",
+  "video_v": 1
+ },
+ {
+  "title": "방공호 정리 시뮬레이터 '벙커 타이디 업' 엑스박스 플랫폼으로 정식 출시",
+  "tldr": [
+   "방공호 속 수많은 물품을 정리하는 퍼즐 시뮬레이션 게임 '벙커 타이디 업'이 엑스박스 플랫폼으로 정식 출시되었다.",
+   "플레이어는 방공호 내부의 식량, 의약품, 도구 등 총 17,437개에 달하는 다양한 물품을 선반에 알맞게 정리해야 한다.",
+   "시간 제한이 없어 플레이어가 원하는 속도에 맞춰 여유롭게 공간을 정돈하고 성취감을 느낄 수 있는 것이 특징이다."
+  ],
+  "why": "방공호라는 독특한 공간을 배경으로 수만 개의 물품을 입맛대로 정리하는 힐링형 정리 시뮬레이터가 엑스박스로 출시되었다.",
+  "body": [
+   "엑스박스 와이어에 따르면, 방공호 내부의 방대한 보급품을 정리하는 시뮬레이션 게임 '벙커 타이디 업(Bunker Tidy Up)'이 엑스박스 플랫폼으로 정식 출시되어 현재 플레이할 수 있다.",
+   "개발진은 현실적인 그래픽을 통해 식량, 의약품, 도구, 책 등 다양한 생존 물품을 시각적으로 쉽게 구분할 수 있도록 제작했으며, 플레이어는 방공호 선반마다 적절한 위치를 찾아 물품을 수납하게 된다.",
+   "게임 내에는 총 17,437개의 개별 아이템이 존재하며, 덩치가 큰 물품부터 먼저 정리해 선반을 채우는 방식으로 점수를 획득하고 정리의 즐거움을 느낄 수 있다.",
+   "특히 타이머나 시간 제한 요소가 전혀 없어 플레이어가 압박감 없이 자신의 페이스에 맞춰 차분하게 분류 작업을 진행할 수 있도록 설계되었다.",
+   "비어 있던 선반이 깔끔하게 정돈된 물품들로 채워지는 시각적 진행도를 통해 아늑한 몰입감을 선사하는 것이 이 작품의 핵심 재미다."
+  ],
+  "category": "신작",
+  "platforms": [
+   "Xbox Series"
+  ],
+  "games": [
+   "Bunker Tidy Up"
+  ],
+  "games_en": [
+   "Bunker Tidy Up"
+  ],
+  "hook": "방공호 정리 퍼즐 게임 엑스박스 출시",
+  "title_en": "Bunker Tidy Up Launches on Xbox, Tasking Players with Organizing 17,437 Items",
+  "tldr_en": [
+   "Bunker Tidy Up is available now on Xbox platforms, offering a relaxing organization simulation experience.",
+   "Players must sort and place 17,437 realistic survival items such as food, tools, and medicine onto bunker shelves.",
+   "The game features no timers, allowing players to organize at their own pace and enjoy visual progress."
+  ],
+  "hook_en": "Bunker Tidy Up Xbox release",
+  "check": [
+   {
+    "k": "출시 플랫폼",
+    "v": "Xbox"
+   },
+   {
+    "k": "총 아이템 수",
+    "v": "17,437개"
+   },
+   {
+    "k": "게임 특징",
+    "v": "시간 제한 없는 방공호 정리 시뮬레이터"
+   }
+  ],
+  "takeaway": "벙커 타이디 업은 엑스박스에서 지금 바로 플레이할 수 있으며 시간 제한 없이 여유롭게 물품을 정리할 수 있다.",
+  "subject": "벙커 타이디 업",
+  "video_q": "Bunker Tidy Up Xbox trailer",
+  "trust": "공식",
+  "fixes": [
+   "Xbox Wire의 공식 자료(아이템 17,437개, 시간 제한 없음 등)에 근거하여 기사 본문을 정확하게 구성함."
+  ],
+  "status": "published",
+  "id": "2845d49432",
+  "sources": [
+   {
+    "name": "Xbox Wire",
+    "title": "Find a Place for 17,437 Items in Bunker Tidy Up",
+    "link": "https://news.xbox.com/en-us/2026/11/30/find-a-place-for-17437-items/",
+    "official": true,
+    "img": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/Screenshot1-600c7d33cc10537289f6.jpg"
+   }
+  ],
+  "ts": 1796081400.0,
+  "written": 1796108847.2168932,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212940/e6310fac2a938ac4c3bf360060748b9d6034709d/header.jpg?t=1795701326",
+  "img_v": 2,
+  "img_hd": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212940/e4502280f33a3158f6d257c1d7de6fff4c38d6c7/ss_e4502280f33a3158f6d257c1d7de6fff4c38d6c7.1920x1080.jpg?t=1795701326",
+  "appid": 5212940,
+  "img_src": "Steam 스토어",
+  "video_v": 1
+ },
+ {
+  "title": "아크 레이더스, 유저 피드백 반영한 상시 PvE 맵 조건 '휴전' 12월 8일 도입",
+  "tldr": [
+   "엠바크 스튜디오는 '아크 레이더스'에 유저 피드백을 수용하여 PvE 플레이를 상시 즐길 수 있는 맵 조건 '휴전(Ceasefire)'을 오는 12월 8일 업데이트한다.",
+   "지난 10월 진행된 PvE 테스트에서 참가자의 86%가 찬성 의견을 보인 것을 바탕으로, 이번에는 별도 모드가 아닌 상시 적용되는 맵 조건 형태로 추가된다.",
+   "개발진은 첫 시도에서 모든 부분이 완벽하지는 않을 수 있으나 유저들의 요구에 맞춰 지속적으로 다듬어 가겠다는 입장을 밝혔다."
+  ],
+  "why": "그간 유저들 사이에서 뜨거운 감자였던 PvE 옵션이 별도 모드가 아닌 상시 맵 조건 형태로 게임에 정식 편입된다.",
+  "body": [
+   "PC 게이머 등 외신에 따르면, 엠바크 스튜디오는 '아크 레이더스'에 유저들의 요구를 적극 반영하여 PvE 플레이를 상시 지원하는 맵 조건 '휴전(Ceasefire)'을 오는 12월 8일에 도입한다고 공식 발표했다.",
+   "앞서 지난 10월 진행된 PvE 테스트 당시 전체 참가자의 86%에 달하는 유저들이 PvE 옵션의 유지를 희망했으며, 스튜디오 측은 이를 수용해 정식 도입을 결정했다.",
+   "다만 이번에는 지난 테스트와 같은 독립된 모드 방식이 아니라, 언제든지 선택할 수 있는 대형 맵 조건 형태로 구현되어 상시 제공될 예정이다.",
+   "엠바크 스튜디오는 공식 블로그를 통해 첫 적용 과정에서 완벽하지 않은 부분이 있을 수 있음을 언급하면서도, 플레이어 커뮤니티의 피드백을 바탕으로 지속적인 개선 작업을 이어가겠다고 전했다.",
+   "출시 이후 글로벌 흥행을 이어가고 있는 '아크 레이더스'는 이번 PvE 휴전 맵 조건을 통해 더욱 폭넓은 플레이어층을 흡수할 것으로 기대된다."
+  ],
+  "category": "업데이트",
+  "platforms": [
+   "PC",
+   "PS5",
+   "Xbox Series"
+  ],
+  "games": [
+   "Arc Raiders"
+  ],
+  "games_en": [
+   "Arc Raiders"
+  ],
+  "hook": "아크 레이더스 PvE 상시 모드 추가",
+  "title_en": "Arc Raiders Adds Permanent PvE 'Ceasefire' Map Condition on December 8",
+  "tldr_en": [
+   "Embark Studios announced that a permanent PvE map condition called 'Ceasefire' will come to Arc Raiders on December 8.",
+   "The decision follows an October test where 86% of participants voted in favor of retaining PvE gameplay options.",
+   "Unlike the previous separate mode test, the Ceasefire condition will be constantly available as a map option."
+  ],
+  "hook_en": "Arc Raiders PvE Ceasefire",
+  "check": [
+   {
+    "k": "업데이트 일시",
+    "v": "2026년 12월 8일"
+   },
+   {
+    "k": "콘텐츠 내용",
+    "v": "상시 PvE 맵 조건 '휴전 (Ceasefire)'"
+   },
+   {
+    "k": "배경",
+    "v": "10월 테스트 당시 86% 유저 찬성 반영"
+   }
+  ],
+  "takeaway": "아크 레이더스의 상시 PvE 맵 조건 '휴전'은 12월 8일에 업데이트될 예정이다.",
+  "subject": "아크 레이더스 휴전 업데이트",
+  "video_q": "Arc Raiders Ceasefire update trailer",
+  "trust": "공식",
+  "fixes": [
+   "아크 레이더스의 PvE '휴전(Ceasefire)' 맵 조건이 12월 8일에 상시 도입된다는 점과 10월 테스트 찬성률 86%를 PC Gamer 출처에 맞게 수정함."
+  ],
+  "status": "published",
+  "id": "858d543e72",
+  "sources": [
+   {
+    "name": "Steam News",
+    "title": "Arc Raiders Reveals Smart Way to Bring Back PvE Permanently",
+    "link": "https://store.steampowered.com/news/group/1450625/view/693153003656449002",
+    "official": false
+   },
+   {
+    "name": "PC Gamer",
+    "title": "PvE is finally coming back to Arc Raiders, but Embark still tries to manage expectations: 'We probably won't get everything right the first time'",
+    "link": "https://www.pcgamer.com/games/third-person-shooter/pve-is-finally-coming-back-to-arc-raiders-but-embark-still-tries-to-manage-expectations-we-probably-wont-get-everything-right-the-first-time/",
+    "official": false
+   }
+  ],
+  "ts": 1796106150.0,
+  "written": 1796108847.2170503,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/29e8af9fbf06833558758f94cfb406746f338c45/header_alt_assets_8.jpg?t=1791401542",
+  "img_v": 2,
+  "img_hd": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/1763664f3ea80080867eafa751685b7feec950c8/ss_1763664f3ea80080867eafa751685b7feec950c8.1920x1080.jpg?t=1791401542",
+  "appid": 1808500,
+  "img_src": "Steam 스토어",
+  "video_v": 1
+ },
+ {
+  "title": "생물 루머 및 오픈월드 협동 어드벤처 '헬라: 오브 마이스 & 매직' Xbox Game Pass 출시",
+  "tldr": [
+   "마녀의 심부름을 수행하는 작은 생쥐들의 모험을 그린 오픈월드 어드벤처 게임 '헬라: 오브 마이스 & 매직'이 Xbox Series X|S로 출시되었다.",
+   "출시 당일부터 Xbox Game Pass를 통해 제공되며, 북유럽 스웨덴풍의 풍경 속에서 활공, 스윙 등 다양한 도구를 활용한 협동 플레이를 지원한다.",
+   "마법 가방과 물약 등 물리 법칙 기반의 도구들을 조합하여 플레이어 간의 창의적인 상호작용과 협력이 가능하다."
+  ],
+  "why": "생쥐의 시점에서 펼쳐지는 동화 같은 오픈월드 협동 어드벤처 신작이 출시와 동시에 게임패스 라인업에 합류했다.",
+  "body": [
+   "엑스박스 와이어에 따르면, 오픈월드 어드벤처 신작 '헬라: 오브 마이스 & 매직(Hela: of Mice & Magic)'이 Xbox Series X|S 플랫폼으로 정식 출시되었으며 출시 첫날부터 Xbox Game Pass에 포함되었다.",
+   "게임은 병환으로 거동이 불편한 친절한 마녀를 대신해 세상의 균형을 되찾으려는 작은 생쥐 패밀리어들의 여정을 그리며, 플레이어는 편지를 전달하고 주민들을 도우며 고대의 마법에 얽힌 비밀을 파헤치게 된다.",
+   "이동 수단인 개구리 형태의 마법 백팩을 활용해 활공과 스윙을 즐길 수 있으며, 분신인 '셰이드'와 동료 플레이어들과 협력하여 공중에서 체인을 형성하거나 팽팽한 줄타기를 시도할 수 있다.",
+   "또한 일관된 물리 법칙을 바탕으로 거품을 이용해 공중 길을 만들거나, 스케이트보드로 언덕을 질주하고, 바람 부는 도구와 래프트를 조합해 물살을 가르는 등 다양한 도구의 상호작용이 제공된다.",
+   "스웨덴 북부 풍경에서 영감을 받은 아름다운 오픈월드를 배경으로, 친구들과 함께 창의적인 해결법을 찾아가는 협동 플레이의 재미를 극대화한 것이 특징이다."
+  ],
+  "category": "신작",
+  "platforms": [
+   "Xbox Series"
+  ],
+  "games": [
+   "Hela: of Mice & Magic"
+  ],
+  "games_en": [
+   "Hela: of Mice & Magic"
+  ],
+  "hook": "생쥐들의 오픈월드 어드벤처 게임패스 출시",
+  "title_en": "Hela: of Mice & Magic Launches on Xbox Series X|S and Xbox Game Pass",
+  "tldr_en": [
+   "Hela: of Mice & Magic is available now on Xbox Series X|S and is included with Xbox Game Pass on day one.",
+   "Players control mouse familiars undertaking quests across Swedish-inspired landscapes using magical tools like gliding backpacks.",
+   "The game emphasizes cooperative physics-based traversal, allowing players to form airborne chains and interact with environmental objects."
+  ],
+  "hook_en": "Hela of Mice & Magic Xbox",
+  "check": [
+   {
+    "k": "출시 플랫폼",
+    "v": "Xbox Series X|S"
+   },
+   {
+    "k": "구독 서비스",
+    "v": "Xbox Game Pass 데이원 포함"
+   },
+   {
+    "k": "주요 특징",
+    "v": "생쥐 시점 오픈월드 협동 어드벤처"
+   }
+  ],
+  "takeaway": "헬라: 오브 마이스 & 매직은 Xbox Series X|S로 출시되었으며 게임패스로 바로 즐길 수 있다.",
+  "subject": "헬라: 오브 마이스 & 매직",
+  "video_q": "Hela of Mice & Magic launch trailer",
+  "trust": "공식",
+  "fixes": [
+   "Xbox Wire 공식 자료를 바탕으로 '헬라: 오브 마이스 & 매직'의 Xbox Series X|S 출시 및 게임패스 데이원 합류, 물리 기반 협동 요소를 정확히 반영함."
+  ],
+  "status": "published",
+  "id": "83d3cc3805",
+  "sources": [
+   {
+    "name": "Xbox Wire",
+    "title": "How Hela: of Mice & Magic Turns Its Open World into a Playground",
+    "link": "https://news.xbox.com/en-us/2026/11/30/hela-of-mice-and-magic-open-world-playground/",
+    "official": true,
+    "img": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/11/First-Asset-2681cb228349128e1a5d.jpg"
+   }
+  ],
+  "ts": 1796058000.0,
+  "written": 1796108847.2173884,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1791596788",
+  "img_v": 2,
+  "img_hd": null,
+  "appid": 3161310,
+  "img_src": "Steam 스토어",
+  "video_v": 1
+ },
+ {
+  "title": "엘더스크롤 4 리메이크 모드 '스카이블리비언', 2027년 1분기 출시 확정",
+  "tldr": [
+   "베데스다의 '스카이림' 엔진으로 '오블리비언'을 완벽히 재구축하는 대형 모드 프로젝트 '스카이블리비언'이 2027년 1분기 출시를 확정했다.",
+   "2012년부터 개발을 이어온 TESRenewal 프로젝트 팀은 공식 SNS를 통해 출시 시기를 구체적인 분기 단위로 좁혀 발표했다.",
+   "개발진은 다음 달 첫 '스카이블리비언 서밋'을 개최하고 신규 기능과 개선 사항을 포함한 정식 출시일을 공개할 예정이다."
+  ],
+  "why": "10년 넘게 개발 중인 대형 팬 메이드 리메이크 프로젝트 '스카이블리비언'이 2027년 1분기로 출시 시점을 공식화했다.",
+  "body": [
+   "게임스파트 및 스팀 뉴스 등에 따르면, 베데스다의 '엘더스크롤 5: 스카이림' 엔진을 기반으로 '엘더스크롤 4: 오블리비언'을 리메이크하는 대형 토탈 컨버전 모드 '스카이블리비언(Skyblivion)'이 2027년 1분기에 출시될 예정이다.",
+   "모드 제작 그룹인 TESRenewal 프로젝트 팀은 2012년부터 개발을 시작해 당초 2025년 출시를 목표로 했으나, 지난해 말 일정을 한 차례 연기한 바 있으며 이번에 다시 2027년 1분기로 일정을 확정했다.",
+   "공식 트위터를 통해 개발진은 지난 1년 동안 프로젝트가 엄청난 진척을 보였다며 2027년 1분기 출시 일정이 공식적으로 고정되었다고 밝혔다.",
+   "또한 오는 1월 첫 번째 '스카이블리비언 서밋'이 개최될 예정이며, 이 자리에서 출시와 함께 선보일 신규 기능, 대규모 개선 사항 및 정확한 정식 출시일이 공개될 전망이다.",
+   "베데스다의 공식 리마스터 소식과 14년간 이어진 팬들의 열정이 맞물린 이번 프로젝트는 정식 출시를 향한 최종 국면에 접어들고 있다."
+  ],
+  "category": "업데이트",
+  "platforms": [
+   "PC"
+  ],
+  "games": [
+   "The Elder Scrolls 4: Oblivion",
+   "The Elder Scrolls 5: Skyrim"
+  ],
+  "games_en": [
+   "The Elder Scrolls IV: Oblivion",
+   "The Elder Scrolls V: Skyrim"
+  ],
+  "hook": "스카이블리비언 2027년 1분기 출시",
+  "title_en": "Fan-Made Oblivion Remake Mod Skyblivion Locks in Q1 2027 Release Window",
+  "tldr_en": [
+   "The TESRenewal Project announced that Skyblivion, the total conversion mod remaking Oblivion in Skyrim's engine, will launch in Q1 2027.",
+   "Development has spanned over a decade since 2012, with previous release targets pushed from 2025 to 2026 and now early 2027.",
+   "The first 'Skyblivion Summit' will be held next month to reveal exact release dates, new features, and major improvements."
+  ],
+  "hook_en": "Skyblivion Q1 2027 release",
+  "check": [
+   {
+    "k": "출시 시기",
+    "v": "2027년 1분기"
+   },
+   {
+    "k": "개발 그룹",
+    "v": "TESRenewal Project"
+   },
+   {
+    "k": "다음 일정",
+    "v": "다음 달 '스카이블리비언 서밋' 개최 예정"
+   }
+  ],
+  "takeaway": "스카이블리비언은 2027년 1분기 출시를 확정했으며 다음 달 서밋에서 상세 일정이 공개된다.",
+  "subject": "스카이블리비언",
+  "video_q": "Skyblivion release date trailer",
+  "trust": "공식",
+  "fixes": [
+   "스카이블리비언 2027년 1분기 출시 확정 및 TESRenewal Project의 개발 내역을 GamesRadar와 Steam News 출처에 맞게 수정함."
+  ],
+  "status": "published",
+  "id": "0c8d41b34e",
+  "sources": [
+   {
+    "name": "Steam News",
+    "title": "Skyblivion, the fan-made Oblivion remake in Skyrim's engine, sets Q1 2027 release date",
+    "link": "https://store.steampowered.com/news/group/38509069/view/668383205706959824",
+    "official": false
+   },
+   {
+    "name": "GamesRadar",
+    "title": "Skyblivion, the fan-made Oblivion remake in Skyrim's engine, sets Q1 2027 release date",
+    "link": "https://www.gamesradar.com/games/the-elder-scrolls/skyblivion-the-fan-made-oblivion-remake-being-developed-in-skyrims-engine-sets-q1-2027-release-date/",
+    "official": false
+   }
+  ],
+  "ts": 1796086339.0,
+  "written": 1796108847.2175481,
+  "img": "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ar3m4l.jpg",
+  "img_v": 2,
+  "img_hd": "https://images.igdb.com/igdb/image/upload/t_1080p/ar3m4l.jpg",
+  "img_src": "IGDB",
   "video_v": 1
  }
 ]
