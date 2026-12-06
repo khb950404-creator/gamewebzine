@@ -448,6 +448,22 @@ def weekly_releases(now, n=6):
     return sorted(out, key=lambda r: r["date"])
 
 
+def steam_price(appid):
+    """스팀 한국 가격 ('₩ 64,800', 할인 중이면 '₩ 51,840 (20% 할인)'). 무료·미정·실패면 None."""
+    if not appid:
+        return None
+    try:
+        j = json.loads(urllib.request.urlopen(
+            f"https://store.steampowered.com/api/appdetails?appids={appid}&cc=kr&l=koreana&filters=price_overview",
+            timeout=10).read())[str(appid)]
+        po = (j.get("data") or {}).get("price_overview") if j.get("success") else None
+        if not po:
+            return None
+        return po["final_formatted"] + (f" ({po['discount_percent']}% 할인)" if po.get("discount_percent") else "")
+    except Exception:
+        return None
+
+
 def prepare_deals(queue, posted):
     if not (DATA / "deals.json").exists():
         return
@@ -480,10 +496,12 @@ def prepare_deals(queue, posted):
         render_deals(deals[:5], SITE / IGDIR / rk / "reel.mp4", hook, key=rk)
         queue.append({"id": rk, "kind": "reel", "files": ["reel.mp4"], "appids": [x["appid"] for x in deals[:5]],
                       "hook": hook, "caption": deal_caption(deals[:5], f"💸 {hook}")})
-    # ④ 일요일 시리즈: 이번 주 게임 뉴스 TOP5 (일요일 18시 이후, 주 1회)
+    # ④ 일요일: 이번 주 게임 뉴스 TOP5 (일요일 9시 이후, 주 1회)
+    #    사진 카드였을 땐 8번 모두 도달 4~6 (같은 기간 릴스 106~2,460) → 2026-12-06부터 꿀팁 릴스 틀로 만든다
     tk = f"top-{now.isocalendar()[0]}-{now.isocalendar()[1]:02d}"
-    if (force or (now.weekday() == 6 and now.hour >= 18)) and tk not in keys:
-        from carousel import build_weekly_top
+    if (force or (now.weekday() == 6 and now.hour >= 9)) and tk not in keys:
+        import tips as _tips
+        from reels import render_tips as _rt
         arts = [a for a in load(DATA / "articles.json", []) if a.get("img") and a.get("trust") != "루머"
                 and time.time() - a.get("written", a["ts"]) < 7 * 86400]
         top, used = [], set()
@@ -496,13 +514,18 @@ def prepare_deals(queue, posted):
             if len(top) == 5:
                 break
         if len(top) >= 3:
-            queue.append({"id": tk, "kind": "series", "files": save_slides(tk, build_weekly_top(top)),
-                          "arts": [a["id"] for a in top],
-                          "caption": "\n".join(["[알트탭 주간 TOP5] 이번 주 게임 뉴스 TOP" + str(len(top)), ""]
-                                               + [f"{i}. {a['title']}" for i, a in enumerate(top, 1)]
-                                               + ["", "가장 놀라운 소식은 몇 번인가요?", "",
-                                                  "#게임뉴스 #주간게임뉴스 #게임소식 #알트탭 #gamingnews #gaming #videogames #game #games #videogame #gamer #게임 #게이머"])})
-            print("인스타 준비: 주간 TOP5")
+            # 항목마다 무슨 일인지(제목) + 핵심 숫자·날짜 한 줄. 이름만 나열하면 겉핥기
+            items = [{"name": a.get("subject") or (a.get("games") or [a["title"]])[0], "img": a.get("img_hd") or a["img"],
+                      "chip": f"TOP {i}", "appid": a.get("appid"), "art": a["id"], "id": a["id"],
+                      "lines": [a["title"]] + (_tips.lines_of(a, 1) if a.get("check") else [])}
+                     for i, a in enumerate(top, 1)]
+            hook = f"이번 주 게임 뉴스 TOP{len(items)}"
+            (SITE / IGDIR / tk).mkdir(parents=True, exist_ok=True)
+            _rt(items, SITE / IGDIR / tk / "reel.mp4", hook, key=tk)
+            queue.append({"id": tk, "kind": "reel", "files": ["reel.mp4"], "hook": hook, "tips": items, "made": time.time(),
+                          "caption": _tips.caption(f"[알트탭 주간 TOP{len(items)}] {hook}", items,
+                                                   ["게임뉴스", "주간게임뉴스", "알트탭", "gamingnews", "gaming"])})
+            print("인스타 준비: 주간 TOP5 릴스")
     # ⑥ 실전 꿀팁 릴스 (저장 유도): 수요일 18시 '이번 주 놓치면 손해', 금요일 9시 '이번 주 공짜 게임'
     import tips
     from reels import render_tips
@@ -530,21 +553,32 @@ def prepare_deals(queue, posted):
         queue.append({"id": k_, "kind": "reel", "files": ["reel.mp4"], "hook": hook, "tips": items, "made": time.time(),
                       "caption": tips.caption(f"[알트탭 꿀팁] {hook}", items, tags_)})
         print(f"인스타 준비: 꿀팁 릴스 {hook}")
-    # ⑤ 월요일 시리즈: 이번 주 출시 게임 (월요일 9시 이후, 주 1회) — 저장 유도형
+    # ⑤ 월요일: 이번 주 출시 게임 (월요일 9시 이후, 주 1회) — 저장 유도형
+    #    사진 카드 3번 모두 도달 4~6 → 2026-12-06부터 릴스. 무엇을(이름)·언제(칩)·어디서(플랫폼)·얼마에(스팀 가격)
     rk_ = f"rel-{now.isocalendar()[0]}-{now.isocalendar()[1]:02d}"
     if (force or (now.weekday() == 0 and now.hour >= 9)) and rk_ not in keys:
         games = weekly_releases(now)
         if len(games) >= 3:
-            from carousel import build_weekly_releases
-            queue.append({"id": rk_, "kind": "series", "files": save_slides(rk_, build_weekly_releases(games)),
-                          "rel": games,
-                          "caption": "\n".join(["[알트탭 주간 출시] 이번 주 출시 게임 " + str(len(games)), ""]
-                                               + [f"{datetime.strptime(g['date'], '%Y-%m-%d').strftime('%m/%d')} {g['name']}"
-                                                  + (f" ({', '.join(g['platforms'])})" if g.get("platforms") else "")
-                                                  for g in games]
-                                               + ["", "이 중에 바로 살 게임 있나요?", "",
-                                                  "#신작게임 #출시예정 #게임추천 #알트탭 #newgames #gamereleases #gaming #game #games #videogame #gamer #ps5 #nintendoswitch #pcgaming #게임 #게이머"])})
-            print(f"인스타 준비: 이번 주 출시 게임 {len(games)}")
+            import tips as _tips
+            from reels import render_tips as _rt
+            items = []
+            for g in games:
+                d_ = datetime.strptime(g["date"], "%Y-%m-%d")
+                lines = []
+                if g.get("platforms"):
+                    lines.append("플랫폼  " + ", ".join(g["platforms"]))
+                pr = steam_price(g.get("appid"))
+                if pr:
+                    lines.append("스팀 가격  " + pr)
+                items.append({"name": g["name"], "img": g.get("img_hd") or g.get("img"), "chip": f"{d_.month}/{d_.day} 출시",
+                              "appid": g.get("appid"), "lines": lines or [f"{d_.month}월 {d_.day}일 출시"], "id": g.get("appid") or g["name"]})
+            hook = f"이번 주 출시 게임 {len(items)}개"
+            (SITE / IGDIR / rk_).mkdir(parents=True, exist_ok=True)
+            _rt(items, SITE / IGDIR / rk_ / "reel.mp4", hook, key=rk_)
+            queue.append({"id": rk_, "kind": "reel", "files": ["reel.mp4"], "hook": hook, "tips": items, "made": time.time(),
+                          "caption": _tips.caption(f"[알트탭 주간 출시] {hook}", items,
+                                                   ["신작게임", "출시예정", "게임추천", "알트탭", "newgames"])})
+            print(f"인스타 준비: 이번 주 출시 게임 릴스 {len(games)}")
     # ③ 스토리 (매일 9시 이후): 하이라이트 '할인중'·'출시예정'용으로 게임 하나당 한 장씩, 끝나는 날(end)을 기록.
     #    하이라이트 넣고 빼기는 API 가 없어 평일 학습 작업이 크롬으로 한다 (data/ig_posted.json 의 hl·end 를 보고).
     if force or now.hour >= 9:

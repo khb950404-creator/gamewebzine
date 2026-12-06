@@ -944,6 +944,8 @@ def resolve_names(articles, cache):
         if has_hangul(steam_ko):  # Steam 한국어 페이지 이름 (예: "에이스 컴뱃 8: 시브의 날개 (ACE COMBAT 8...)")
             ko = re.sub(r"\s*\([^)]*[A-Za-z][^)]*\)\s*$", "", steam_ko).replace("™", "").replace("®", "").strip()
             ko = re.sub(r"(?<=[가-힣])\s+[A-Za-z][A-Za-z0-9 :'’&.-]*$", "", ko).strip()  # "니발리스 나이트 Nivalis Nights"
+            if " / " in ko:  # "Palworld / 팰월드", "North Shore / 노스쇼어" → 한글 쪽만 (12-04·05 제목에 그대로 샜다)
+                ko = next((p.strip() for p in ko.split(" / ") if has_hangul(p)), ko)
             names[k] = {"en": en, "ko": ko, "src": "Steam"}
         elif en not in unknown:
             unknown.append(en)
@@ -1044,9 +1046,22 @@ def run():
                 return True
             # 같은 게임이면 기준을 낮춘다: 표기만 다른 재탕이 샜다 (11-10 다크 헤레시 '1월 28일 정식 출시' / '1월 28일 PC 및 콘솔 출시')
             # 2주치 시험: 새로 잡힌 6쌍 모두 실제 재탕(GTA 6 프리로드 11월 10일, 와우 포에버 최다 동접 등), 오탐 0
+            # 게임 이름은 한글·영문 표기가 섞인다 ('그랜드 테프트 오토 6'/'GTA 6', '아크 레이더스'/'Arc Raiders'):
+            # 영문 공식명(games_en)이 하나라도 같으면 같은 게임. 12월 첫 주 이 차이로 재탕 3쌍이 샜다
+            en_a, en_x = ({g.lower() for g in (y.get("games_en") or [])} for y in (a, x))
             ga, gx = (title_tokens(" ".join(y.get("games") or [])) for y in (a, x))
-            if not ga or not gx or len(ga & gx) < 0.75 * min(len(ga), len(gx)):
+            # 여러 게임을 묶은 정리 기사(종료 타이틀 5종 등)는 한 게임만 겹친다고 재탕이 아니다: 큰 쪽의 절반 이상 겹쳐야
+            en_same = en_a and en_x and len(en_a & en_x) >= 0.5 * max(len(en_a), len(en_x))
+            if not en_same and (not ga or not gx or len(ga & gx) < 0.75 * min(len(ga), len(gx))):
                 return False
+            # 같은 게임에 같은 대상 이름('GTA 6 사운드트랙', '원신 7.3 업데이트')이나 같은 버전 번호(7.3, 1.003)면 같은 소식
+            sa, sx = (re.sub(r"\s+", "", (y.get("subject") or "").lower()) for y in (a, x))
+            names = {re.sub(r"\s+", "", g.lower()) for y in (a, x) for g in (y.get("games") or []) + (y.get("games_en") or [])}
+            if sa and sa == sx and sa not in names:  # 대상 이름이 게임명 그 자체('GTA 6')면 소식이 달라도 같아진다
+                return True
+            ver = re.compile(r"\d+\.\d+")
+            if set(ver.findall(a["title"])) & set(ver.findall(x["title"])):
+                return True
             ta, tx = ta - GENERIC_T, tx - GENERIC_T
             sh = ta & tx
             d = len({t for t in sh if t.isdigit() and len(t) >= 2})  # '1월 28일'·'212GB' 같은 같은 숫자 두 개
