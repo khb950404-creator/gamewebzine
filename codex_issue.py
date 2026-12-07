@@ -288,6 +288,8 @@ def main(dry=False):
     today = datetime.now().strftime("%Y-%m-%d")
     arts, queue, posted = load(ARTICLES, []), load(QUEUE, []), load(POSTED, {})
     n = slots_left(queue, posted, today)
+    if "--n" in sys.argv:  # 사용자 지시로 자리 수를 직접 정할 때
+        n = int(sys.argv[sys.argv.index("--n") + 1])
     if n == 0:
         note("오늘 피드 자리가 다 찼음 — 건너뜀")
         return
