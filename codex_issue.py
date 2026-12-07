@@ -5,7 +5,8 @@
 
 하는 일
   1. 최근 72시간 기사 + 펨코 인기글 제목(신호로만)을 모은다.
-  2. Codex CLI(ChatGPT 요금제 로그인)에 소재 선정·웹 검색 사실 확인·기사투 문안을 맡긴다.
+  2. Codex CLI(ChatGPT 요금제 로그인)가 웹 검색으로 최근 72시간 굵직한 이슈를 직접 찾고,
+     사실 확인·기사투 문안을 쓴다. 우리 기사에 없는 이슈면 사이트 기사를 새로 만든다.
   3. 고른 기사를 고쳐 쓰고(제목·요약·훅·인스타 본문·출처), 인스타 대기열 맨 앞에 릴스로 넣는다.
   4. 저장소에 push 한다. 릴스 렌더링과 게시는 GitHub Actions(webzine.yml, ig.yml)가 한다.
 
@@ -81,6 +82,12 @@ def recent_posts(arts, posted, days=7):
 
 PROMPT = """너는 한국 게임 매체 '알트탭'의 인스타그램 편집자다. 오늘 인스타 피드에 올릴 기사를 최대 {n}건 고르고 문안을 쓴다.
 
+## 먼저 할 일: 굵직한 이슈 찾기
+- 아래 후보 기사 목록만 보지 말고, **웹 검색으로 최근 72시간 한국 게이머 사이에서 가장 크게 화제가 된 게임·e스포츠·IT 이슈**를 먼저 찾는다.
+  국내 게임 매체(인벤·게임메카·디스이즈게임·포모스 등)와 종합지 게임 기사, 해외 주요 매체를 본다.
+- 그중 가장 굵직한 것부터 고른다. 후보 목록에 같은 이슈가 있으면 그 id 를 쓰고, 없으면 id 를 "new" 로 하고 기사를 새로 쓴다.
+- 판단 기준: 한국 게이머 다수가 아는 이름인가, 반응이 폭발했거나 편이 갈렸는가, 72시간 안에 새 전개가 있었는가.
+
 ## 계정 노선 (반드시 지킨다)
 - 인스타 안의 펨코 같은 게임 계정. **소재가 논쟁을 만들고, 우리는 기사투로 사실만 전한다.**
 - 고르는 소재: 게임·e스포츠·IT 안에서 이미 불붙었거나 사람들 편이 갈리는 이슈.
@@ -95,6 +102,7 @@ PROMPT = """너는 한국 게임 매체 '알트탭'의 인스타그램 편집자
 - 훅(hook)은 릴스 첫 화면에 크게 뜰 8~16자 헤드라인. 예) "BLG, T1·젠지 연파"
 - 인스타 본문(ig_body)은 3~5문단, 각 문단 1~2문장, "~습니다" 체. 편이 갈리는 지점(양쪽 주장, 숫자)을 사실로 보여 준다.
 - 요약(tldr)은 3문장, "~다" 체.
+- 새 기사(id "new")는 body 에 사이트 기사 본문 4~6문단("~다" 체, 문단마다 2~3문장)을 쓴다. 기존 기사를 고르면 body 는 빈 배열.
 - 날짜는 한국 시간, 가격은 원화가 있으면 원화.
 
 ## 사실 확인 (가장 중요)
@@ -104,7 +112,7 @@ PROMPT = """너는 한국 게임 매체 '알트탭'의 인스타그램 편집자
 
 ## 재료
 오늘: {today}
-후보 기사 (id 는 반드시 이 중에서 고른다. has_image 가 false 면 되도록 고르지 않는다):
+우리 사이트의 최근 기사 (같은 이슈가 있으면 이 id 를 쓴다):
 {cands}
 
 펨코 PC/콘솔 인기글 제목 (화제 신호):
@@ -113,6 +121,14 @@ PROMPT = """너는 한국 게임 매체 '알트탭'의 인스타그램 편집자
 최근 7일 인스타에 올린 제목 (같은 게임을 같은 각도로 반복하지 않는다):
 {recent}
 
+## 이미지 (새 기사만)
+- steam_appid: 이슈의 중심 게임이 스팀에 있으면 그 앱 번호, 없으면 0.
+- image_url: 스팀에 없으면 게임·회사·팀의 **공식** 이미지 직접 주소(공식 사이트, 공식 보도자료, 공식 SNS 이미지). 언론사가 찍은 사진·커뮤니티 이미지는 쓰지 않는다. 없으면 "".
+- 둘 다 없으면 그 이슈는 고르지 않는다. 기존 기사를 고르면 0 과 "".
+
+## 분류 (새 기사만)
+- category: 신작, 업데이트, 업계, 하드웨어, 할인·이벤트, e스포츠 중 하나. games: 한국어 게임명, games_en: 영문 게임명 (없으면 빈 배열).
+
 고를 만한 게 없으면 picks 를 빈 배열로 둔다. 억지로 채우지 않는다.
 """
 
@@ -120,7 +136,8 @@ SCHEMA = {
     "type": "object", "additionalProperties": False, "required": ["picks"],
     "properties": {"picks": {"type": "array", "items": {
         "type": "object", "additionalProperties": False,
-        "required": ["id", "why", "title", "hook", "tldr", "ig_body", "sources"],
+        "required": ["id", "why", "title", "hook", "tldr", "ig_body", "body", "sources",
+                     "category", "games", "games_en", "steam_appid", "image_url"],
         "properties": {
             "id": {"type": "string"},
             "why": {"type": "string", "description": "편이 갈리는 지점 한 줄 (내부 기록용)"},
@@ -128,6 +145,12 @@ SCHEMA = {
             "hook": {"type": "string"},
             "tldr": {"type": "array", "items": {"type": "string"}},
             "ig_body": {"type": "array", "items": {"type": "string"}},
+            "body": {"type": "array", "items": {"type": "string"}},
+            "category": {"type": "string"},
+            "games": {"type": "array", "items": {"type": "string"}},
+            "games_en": {"type": "array", "items": {"type": "string"}},
+            "steam_appid": {"type": "integer"},
+            "image_url": {"type": "string"},
             "sources": {"type": "array", "items": {
                 "type": "object", "additionalProperties": False, "required": ["name", "title", "link"],
                 "properties": {"name": {"type": "string"}, "title": {"type": "string"}, "link": {"type": "string"}}}},
@@ -153,8 +176,10 @@ def ask_codex(prompt):
 
 def valid(pick, by_id):
     """노선·사실 확인 최소 조건을 코드로 한 번 더 거른다."""
-    if pick["id"] not in by_id:
+    if pick["id"] != "new" and pick["id"] not in by_id:
         return "후보에 없는 id"
+    if pick["id"] == "new" and len(pick["body"]) < 3:
+        return "새 기사 본문 부족"
     links = {s["link"] for s in pick["sources"] if s.get("link", "").startswith("http")}
     if len(links) < 2:
         return "출처 2곳 미만"
@@ -167,10 +192,65 @@ def valid(pick, by_id):
     return None
 
 
+MEDIA = ROOT / "media" / "codex"
+CATEGORIES = {"신작", "업데이트", "업계", "하드웨어", "할인·이벤트", "e스포츠"}
+
+
+def save_image(pick, aid):
+    """새 기사 표지: 스팀 키아트 또는 공식 이미지를 받아 저장소에 둔다 (가로 800px 이상만). 실패하면 None."""
+    import io
+    import urllib.request
+    from PIL import Image
+    urls = []
+    if pick["steam_appid"] > 0:
+        base = f"https://cdn.akamai.steamstatic.com/steam/apps/{pick['steam_appid']}"
+        urls += [f"{base}/library_hero.jpg", f"{base}/header.jpg"]
+    if pick["image_url"].startswith("http"):
+        urls.append(pick["image_url"])
+    for url in urls:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            im = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=20).read())).convert("RGB")
+        except Exception:
+            continue
+        if im.width >= 800:
+            MEDIA.mkdir(parents=True, exist_ok=True)
+            im.save(MEDIA / f"{aid}.jpg", quality=90)
+            return f"media/codex/{aid}.jpg", url
+    return None
+
+
+def new_article(pick, arts):
+    """웹에서 찾은 이슈로 사이트 기사를 새로 만든다. 표지가 없으면 None."""
+    aid = "cx-" + hashlib.md5(pick["title"].encode()).hexdigest()[:10]
+    if any(x["id"] == aid for x in arts):
+        return None
+    img = save_image(pick, aid)
+    if not img:
+        return None
+    now = time.time()
+    a = {"id": aid, "title": pick["title"], "tldr": pick["tldr"][:3], "why": pick["why"], "body": pick["body"],
+         "category": pick["category"] if pick["category"] in CATEGORIES else "업계",
+         "platforms": [], "games": pick["games"], "games_en": pick["games_en"],
+         "trust": "보도", "status": "published", "ts": now, "written": now, "sources": [],
+         "img": img[0], "img_hd": img[0], "img_src": "Steam" if "steamstatic" in img[1] else "공식 이미지"}
+    if pick["steam_appid"] > 0:
+        a["appid"] = pick["steam_appid"]
+    if a["category"] == "e스포츠":
+        a["esports"] = True
+    arts.append(a)
+    return a
+
+
 def apply(pick, arts, queue):
-    """기사를 Codex 문안으로 고쳐 쓰고, 대기열 맨 앞에 릴스로 넣는다."""
+    """기사를 Codex 문안으로 고쳐 쓰고(없으면 새로 만들고), 대기열 맨 앞에 릴스로 넣는다."""
     import ig_post  # 캡션(본문·출처·해시태그) 형식은 기존 것을 그대로 쓴다
-    a = next(x for x in arts if x["id"] == pick["id"])
+    if pick["id"] == "new":
+        a = new_article(pick, arts)
+        if not a:
+            return None
+    else:
+        a = next(x for x in arts if x["id"] == pick["id"])
     a["title"], a["hook"] = pick["title"].strip(), pick["hook"].strip()
     a["tldr"], a["ig_body"] = [t.strip() for t in pick["tldr"]][:3], [p.strip() for p in pick["ig_body"]]
     have = {s.get("link") for s in a.get("sources", [])}
@@ -208,10 +288,7 @@ def main(dry=False):
     if n == 0:
         note("오늘 피드 자리가 다 찼음 — 건너뜀")
         return
-    cands = candidates(arts, posted, queue)
-    if not cands:
-        note("후보 기사 없음 — 건너뜀")
-        return
+    cands = candidates(arts, posted, queue)  # 비어 있어도 Codex 가 웹에서 이슈를 찾는다
     try:
         import community
         hot = [h["title"] for h in community.fm_hot()][:40]
@@ -238,6 +315,9 @@ def main(dry=False):
             note(f"  [dry] {pick['hook']} | {pick['title']}\n    " + "\n    ".join(pick["ig_body"]))
             continue
         a = apply(pick, arts, queue)
+        if not a:
+            note(f"  제외 (표지 이미지 없음·중복): {pick['title'][:60]}")
+            continue
         done.append(a["id"])
         note(f"  선정: {a['hook']} | {a['title']}  ({pick['why']})")
     if dry:
@@ -247,7 +327,7 @@ def main(dry=False):
         return
     save(ARTICLES, arts)
     save(QUEUE, queue)
-    git("add", "data/articles.json", "data/ig_queue.json", str(log_path.relative_to(ROOT)))
+    git("add", "data/articles.json", "data/ig_queue.json", str(log_path.relative_to(ROOT)), "media/codex")
     msg = f"Codex 이슈 선정 {len(done)}건 ({stamp})\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
     git("commit", "-q", "-m", msg)
     for _ in range(3):  # 자동 커밋과 겹치면 받아서 다시
