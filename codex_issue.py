@@ -85,6 +85,8 @@ PROMPT = """너는 한국 게임 매체 '알트탭'의 인스타그램 편집자
 ## 먼저 할 일: 굵직한 이슈 찾기
 - 아래 후보 기사 목록만 보지 말고, **웹 검색으로 최근 72시간 한국 게이머 사이에서 가장 크게 화제가 된 게임·e스포츠·IT 이슈**를 먼저 찾는다.
   국내 게임 매체(인벤·게임메카·디스이즈게임·포모스 등)와 종합지 게임 기사, 해외 주요 매체를 본다.
+- 먼저 머릿속으로 화제 순위 상위 8개를 매기고, **반드시 1위부터 차례로** 고른다. 상위 이슈를 건너뛰고 아래 것을 고르려면
+  (이미 최근 7일에 같은 각도로 올렸거나, 공식 이미지가 정말 없을 때만) 그 이유를 why 에 적는다.
 - 그중 가장 굵직한 것부터 고른다. 후보 목록에 같은 이슈가 있으면 그 id 를 쓰고, 없으면 id 를 "new" 로 하고 기사를 새로 쓴다.
 - 판단 기준: 한국 게이머 다수가 아는 이름인가, 반응이 폭발했거나 편이 갈렸는가, 72시간 안에 새 전개가 있었는가.
 
@@ -112,6 +114,7 @@ PROMPT = """너는 한국 게임 매체 '알트탭'의 인스타그램 편집자
 
 ## 재료
 오늘: {today}
+{topics}
 우리 사이트의 최근 기사 (같은 이슈가 있으면 이 id 를 쓴다):
 {cands}
 
@@ -295,7 +298,13 @@ def main(dry=False):
     except Exception as e:
         note(f"펨코 인기글 못 읽음 (계속 진행): {e}")
         hot = []
-    prompt = PROMPT.format(n=n, today=today, cands=json.dumps(cands, ensure_ascii=False, indent=0),
+    topics = ""
+    if "--topic" in sys.argv:  # 사용자가 지정한 이슈를 먼저 다룬다: --topic "이슈1" --topic "이슈2"
+        want = [sys.argv[i + 1] for i, x in enumerate(sys.argv) if x == "--topic" and i + 1 < len(sys.argv)]
+        topics = "이번에는 다음 이슈를 이 순서대로 우선 다룬다 (사실 확인이 안 되면 빼고 다음으로):
+" + "
+".join(f"- {t}" for t in want)
+    prompt = PROMPT.format(n=n, today=today, topics=topics, cands=json.dumps(cands, ensure_ascii=False, indent=0),
                            hot="\n".join(f"- {t}" for t in hot) or "(없음)",
                            recent="\n".join(f"- {t}" for t in recent_posts(arts, posted)) or "(없음)")
     note(f"Codex 호출: 자리 {n}건, 후보 {len(cands)}건, 인기글 {len(hot)}건")
