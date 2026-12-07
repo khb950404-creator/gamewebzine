@@ -991,6 +991,7 @@ def question(a):
 
 FOLLOW_LINE = "게임 소식에 공짜·할인·마감일까지 매일 챙겨 드려요. [알트탭] 팔로우."
 MAX_TAGS = 5  # 캡션에 직접 넣을 때 한도 (2025년 12월 공지 기준)
+FEED_GAP = 2.5 * 3600  # 피드 게시 사이 최소 간격 (초)
 COMMENT_TAGS = 25  # 첫 댓글 해시태그 수: 사용자 지시로 많이 단다 (2026-11-15). 댓글이 막히면 5개로 다시 시도
 
 # 게시물마다 붙이는 공통 태그 (한국어 검색 + 영어 검색)
@@ -1206,7 +1207,9 @@ def _publish():
     if hr is not None and os.environ.get("IG_FORCE") != "1" and budget < 50:
         budget = budget + 1 if hr > 0.3 else max(1, budget - 1) if hr < -0.3 else budget
     # 하루 총량 상한: "들어갈 때마다 뜬다"는 피드백 (2026-11-03) → 피드(릴스 포함)·스토리 각 하루 딱 1건
-    feed_max, story_max = int(os.environ.get("IG_FEED_MAX", 1)), int(os.environ.get("IG_STORY_MAX", 1))
+    # 2026-12-07 노선 변경(docs/intent/알트탭-노선.md): 피드 하루 3건, 대신 2시간 30분 이상 간격
+    feed_max, story_max = int(os.environ.get("IG_FEED_MAX", 3)), int(os.environ.get("IG_STORY_MAX", 1))
+    last_feed = max([v.get("ts", 0) for v in posted.values() if v.get("kind") != "story"] or [0])
     feed_today = sum(1 for v in posted.values() if v.get("date") == today and v.get("kind") != "story")
     story_today = sum(1 for v in posted.values() if v.get("date") == today and v.get("kind") == "story")
     if os.environ.get("IG_FORCE") != "1":
@@ -1225,6 +1228,9 @@ def _publish():
             queue.remove(q)
             continue
         if q.get("not_before", "") > today:  # 날짜를 정해 둔 예약 게시물 (출시일 등)
+            continue
+        # 피드끼리는 2시간 30분 이상 띄운다: 하루 3건이 한꺼번에 뜨면 스팸처럼 보인다
+        if q.get("kind") != "story" and time.time() - last_feed < FEED_GAP and os.environ.get("IG_FORCE") != "1":
             continue
         # 사진 카드(시리즈·뉴스 카드)는 21시까지 피드 자리를 릴스에 양보: 하루 1건뿐인데 11-10·11-12 시리즈가
         # 그 자리를 먹었다 (도달 5·4 vs 같은 주 릴스 106~1,555). 21시까지 릴스가 없으면 그때 카드를 올린다
@@ -1259,6 +1265,7 @@ def _publish():
                                    "forced": os.environ.get("IG_FORCE") == "1"}
                 queue.remove(q)
                 budget -= 1
+                last_feed = time.time()
                 print(f"인스타 릴스 게시: {q['id']}")
                 post_threads(q)
                 continue
@@ -1285,6 +1292,7 @@ def _publish():
                                    "forced": os.environ.get("IG_FORCE") == "1"}
                 queue.remove(q)
                 budget -= 1
+                last_feed = time.time()
                 print(f"인스타 게시 완료: {q['id']} → {mid}")
                 post_threads(q)
                 continue
@@ -1308,6 +1316,7 @@ def _publish():
                                    "forced": os.environ.get("IG_FORCE") == "1"}
             queue.remove(q)
             budget -= 1
+            last_feed = time.time()
             print(f"인스타 게시 완료: {q['id']} → {mid}")
             post_threads(q)
         except Exception as e:
