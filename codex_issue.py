@@ -176,6 +176,9 @@ def apply(pick, arts, queue):
     have = {s.get("link") for s in a.get("sources", [])}
     a.setdefault("sources", [])
     a["sources"] += [{**s, "official": False} for s in pick["sources"] if s["link"] not in have]
+    # 기존 기사의 정보 블록·저장 문구는 Codex 가 확인한 내용이 아니라서 인스타 캡션에서 뺀다
+    a.pop("check", None)
+    a.pop("ig_save", None)
     a["codex"] = time.time()
     a["edited"] = time.time()
     a.setdefault("fixes", []).append(f"[Codex] 인스타 이슈 선정·사실 확인: {pick['why']}")
