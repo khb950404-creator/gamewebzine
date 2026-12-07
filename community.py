@@ -21,9 +21,12 @@ def fm_hot():
         except Exception as e:
             print(f"  ! 펨코 인기글 실패 {path}: {e}")
             continue
-        for li in h.split('<li class="li ')[1:]:
+        lis = h.split('<li class="li ')[1:]
+        if lis and not any('ellipsis-target' in li and re.search(r'class="ellipsis-target"[^>]*>[^<]+', li) for li in lis):
+            print(f"  ! 펨코 {path}: 글 {len(lis)}개인데 제목을 못 읽음 — 페이지 구조가 바뀐 듯")
+        for li in lis:
             cat = re.search(r'class="category">\s*<a [^>]*>([^<]+)', li)
-            t = re.search(r'class="ellipsis-target">([^<]+)', li)
+            t = re.search(r'class="ellipsis-target"[^>]*>([^<]+)', li)
             if not cat or not t or not any(b in cat.group(1) for b in GAME_BOARDS):
                 continue
             title = html.unescape(t.group(1)).strip()
