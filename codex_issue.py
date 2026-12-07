@@ -301,9 +301,8 @@ def main(dry=False):
     topics = ""
     if "--topic" in sys.argv:  # 사용자가 지정한 이슈를 먼저 다룬다: --topic "이슈1" --topic "이슈2"
         want = [sys.argv[i + 1] for i, x in enumerate(sys.argv) if x == "--topic" and i + 1 < len(sys.argv)]
-        topics = "이번에는 다음 이슈를 이 순서대로 우선 다룬다 (사실 확인이 안 되면 빼고 다음으로):
-" + "
-".join(f"- {t}" for t in want)
+        lines = "\n".join(f"- {t}" for t in want)
+        topics = f"이번에는 다음 이슈를 이 순서대로 우선 다룬다 (사실 확인이 안 되면 빼고 다음으로):\n{lines}"
     prompt = PROMPT.format(n=n, today=today, topics=topics, cands=json.dumps(cands, ensure_ascii=False, indent=0),
                            hot="\n".join(f"- {t}" for t in hot) or "(없음)",
                            recent="\n".join(f"- {t}" for t in recent_posts(arts, posted)) or "(없음)")
