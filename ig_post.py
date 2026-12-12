@@ -379,6 +379,28 @@ def deal_caption(deals, head):
     return "\n".join(lines)
 
 
+def price_hook(deals, fallback):
+    """할인 릴스 첫 화면: 개수("역대 최저가 5") 대신 가장 많이 깎인 게임 하나의 실제 가격을 앞세운다.
+    → (훅, 보조 한 줄, 그 게임을 맨 앞으로 옮긴 목록). 2026-12-12 조사: 같은 주 할인 영상 중
+    가격·할인율을 제목 맨 앞에 쓴 쪽이 '게임 N가지' 쪽보다 훨씬 많이 봤다. 숫자는 전부 Steam 가격 그대로."""
+    priced = [x for x in deals if x.get("initial") and x.get("final") and x["initial"] > x["final"]]
+    if not priced:
+        return fallback, None, deals
+    top = max(priced, key=lambda x: x["initial"] - x["final"])  # 깎인 금액이 가장 큰 게임
+    hook = f"{top['initial']:,}원 게임이 {top['final']:,}원"
+    return hook, fallback, [top] + [x for x in deals if x is not top]
+
+
+def free_hook(items, fallback):
+    """공짜 게임 릴스 첫 화면: 정가가 확인된 무료 배포작이 있으면 그 정가를 앞세운다 ("33,000원 게임이 이번 주 공짜").
+    PS 플러스는 구독자 조건부라 대상에서 뺀다. → (훅, 보조 한 줄, 그 게임을 맨 앞으로 옮긴 목록)."""
+    paid = [x for x in items if x.get("chip") == "무료" and (x.get("orig") or 0) >= 10000]
+    if not paid:
+        return fallback, None, items
+    top = max(paid, key=lambda x: x["orig"])
+    return f"{top['orig']:,}원 게임이 이번 주 공짜", fallback, [top] + [x for x in items if x is not top]
+
+
 def rebuild_deal(q):
     import deals_carousel as dc
     if q.get("hl") == "release":
@@ -395,7 +417,8 @@ def rebuild_deal(q):
     elif q["kind"] == "reel":
         from reels import render_deals
         (SITE / IGDIR / q["id"]).mkdir(parents=True, exist_ok=True)
-        render_deals(deals, SITE / IGDIR / q["id"] / "reel.mp4", q.get("hook") or "이번 주 역대 최저가", key=q["id"])
+        render_deals(deals, SITE / IGDIR / q["id"] / "reel.mp4", q.get("hook") or "이번 주 역대 최저가", key=q["id"],
+                     hook_sub=q.get("hook_sub"))
     else:
         total = len(deals) + 2
         cover = q.get("cover") or {}
@@ -492,10 +515,11 @@ def prepare_deals(queue, posted):
         from reels import render_deals
         rk = wk + "-reel"
         (SITE / IGDIR / rk).mkdir(parents=True, exist_ok=True)
-        hook = f"이번 주 역대 최저가 {min(5, len(deals))}"
-        render_deals(deals[:5], SITE / IGDIR / rk / "reel.mp4", hook, key=rk)
-        queue.append({"id": rk, "kind": "reel", "files": ["reel.mp4"], "appids": [x["appid"] for x in deals[:5]],
-                      "hook": hook, "caption": deal_caption(deals[:5], f"💸 {hook}")})
+        count = f"이번 주 역대 최저가 {min(5, len(deals))}"
+        hook, sub, order = price_hook(deals[:5], count)  # 영상은 가격 훅의 게임부터, 캡션은 점수순 그대로
+        render_deals(order, SITE / IGDIR / rk / "reel.mp4", hook, key=rk, hook_sub=sub)
+        queue.append({"id": rk, "kind": "reel", "files": ["reel.mp4"], "appids": [x["appid"] for x in order],
+                      "hook": hook, "hook_sub": sub, "caption": deal_caption(deals[:5], f"💸 {count}")})
     # ④ 일요일: 이번 주 게임 뉴스 TOP5 (일요일 9시 이후, 주 1회)
     #    사진 카드였을 땐 8번 모두 도달 4~6 (같은 기간 릴스 106~2,460) → 2026-12-06부터 꿀팁 릴스 틀로 만든다
     tk = f"top-{now.isocalendar()[0]}-{now.isocalendar()[1]:02d}"
@@ -548,10 +572,14 @@ def prepare_deals(queue, posted):
                          else f"PS 플러스 이번 달 게임 {len(items)}개" if not n_free
                          else f"이번 주 받을 수 있는 게임 {len(items)}개")
         (SITE / IGDIR / k_).mkdir(parents=True, exist_ok=True)
-        render_tips(items, SITE / IGDIR / k_ / "reel.mp4", hook, key=k_)
         tags_ = tag_tip if "공짜" in hook else [t for t in tag_tip if t != "무료게임"]  # PS 플러스·놓치면 손해에 #무료게임은 오해
-        queue.append({"id": k_, "kind": "reel", "files": ["reel.mp4"], "hook": hook, "tips": items, "made": time.time(),
-                      "caption": tips.caption(f"[알트탭 꿀팁] {hook}", items, tags_)})
+        cap = tips.caption(f"[알트탭 꿀팁] {hook}", items, tags_)  # 캡션 제목·순서는 그대로
+        sub = None
+        if tkey == "free":
+            hook, sub, items = free_hook(items, hook)
+        render_tips(items, SITE / IGDIR / k_ / "reel.mp4", hook, key=k_, hook_sub=sub)
+        queue.append({"id": k_, "kind": "reel", "files": ["reel.mp4"], "hook": hook, "hook_sub": sub, "tips": items, "made": time.time(),
+                      "caption": cap})
         print(f"인스타 준비: 꿀팁 릴스 {hook}")
     # ⑤ 월요일: 이번 주 출시 게임 (월요일 9시 이후, 주 1회) — 저장 유도형
     #    사진 카드 3번 모두 도달 4~6 → 2026-12-06부터 릴스. 무엇을(이름)·언제(칩)·어디서(플랫폼)·얼마에(스팀 가격)
@@ -779,7 +807,7 @@ def regen_one(q, arts):
             render(a, folder / "reel.mp4", lang=PROFILE, handle=HANDLE_P)
         elif q.get("tips"):  # 꿀팁 릴스
             from reels import render_tips
-            render_tips(q["tips"], folder / "reel.mp4", q["hook"], key=q["id"])
+            render_tips(q["tips"], folder / "reel.mp4", q["hook"], key=q["id"], hook_sub=q.get("hook_sub"))
         elif q.get("appids"):  # 할인 릴스
             rebuild_deal(q)
     elif kind == "series":

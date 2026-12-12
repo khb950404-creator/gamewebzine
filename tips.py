@@ -33,7 +33,7 @@ def epic_free():
         if not img:
             continue
         orig = e["price"]["totalPrice"].get("originalPrice") or 0
-        out.append({"name": e["title"], "img": img, "chip": "무료",
+        out.append({"name": e["title"], "img": img, "chip": "무료", "orig": orig,
                     "lines": [f"에픽게임즈 스토어 · {kst(free[0]['endDate'])}까지"]
                              + ([f"정가 ₩{orig:,} → 0원, 받으면 영구 소장"] if orig else ["받으면 영구 소장"])})
     return out

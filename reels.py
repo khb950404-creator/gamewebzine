@@ -272,8 +272,9 @@ def render(a, out_path, lang="ko", handle=None):
     return out_path
 
 
-def render_deals(deals, out_path, hook_text, key="deals", handle=None):
-    """할인 릴스 (골드): 훅 → 게임마다 키아트 + 할인율 + 가격 → 마무리."""
+def render_deals(deals, out_path, hook_text, key="deals", handle=None, hook_sub=None):
+    """할인 릴스 (골드): 훅 → 게임마다 키아트 + 할인율 + 가격 → 마무리.
+    hook_sub 는 훅 아래 작은 한 줄 (예: 훅이 가격일 때 '이번 주 역대 최저가 5')."""
     handle = handle or HANDLE
     dark = Image.new("RGB", (RW, RH), BG)
     games = []
@@ -299,6 +300,11 @@ def render_deals(deals, out_path, hook_text, key="deals", handle=None):
             d.text((76 + ow + 96, y + 50), f"₩{x['final']:,}", font=BH(96), fill=WHITE, anchor="lm")
         games.append((big, layer(draw)))
     hook = hook_layer(hook_text, GOLD, INK)
+    if hook_sub:
+        f, ls = fit(PROBE, hook_text, BH, 132, RW - 140, 2, 72)  # hook_layer 와 같은 줄바꿈으로 훅 아래 자리를 찾는다
+        y_sub = RH // 2 - len(ls) * int(f.size * 1.22) // 2 - 60 + len(ls) * int(f.size * 1.22) + 36
+        hook.alpha_composite(layer(lambda d: (d.text((RW / 2 + 3, y_sub + 3), hook_sub, font=NB(50), fill=(0, 0, 0, 170), anchor="ma"),
+                                              d.text((RW / 2, y_sub), hook_sub, font=NB(50), fill=GOLD, anchor="ma"))))
     end = layer(lambda d: (d.text((RW // 2, 820), "세일 끝나기 전에", font=BH(84), fill=WHITE, anchor="mm"),
                            d.text((RW // 2, 930), "저장해두세요", font=BH(84), fill=GOLD, anchor="mm")))
     shade = shade_mask(0.3)
