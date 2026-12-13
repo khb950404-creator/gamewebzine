@@ -19,9 +19,26 @@ def kst(iso):
     return f"{t.month}월 {t.day}일({WD[t.weekday()]}) {ap} {h}시"
 
 
+# 에픽 무료 배포 목록 주소. 예전 주소(.ak 없는 것)는 존재하지 않는 도메인이라 조회가 매번 실패했고,
+# 금요일 릴스에 에픽 무료 게임이 한 번도 들어가지 못했다 (2026-12-13 확인). 첫 주소가 안 되면 둘째로 넘어간다
+EPIC_HOSTS = ("store-site-backend-static.ak.epicgames.com", "store-site-backend-static-ipv4.ak.epicgames.com")
+EDITION = r"\s+(Deluxe|Standard|Gold|Ultimate|Complete|Definitive|Premium|Game of the Year)\s+Edition$"
+
+
+def epic_json():
+    last = None
+    for host in EPIC_HOSTS:
+        url = f"https://{host}/freeGamesPromotions?locale=ko&country=KR&allowCountries=KR"
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            return json.loads(urllib.request.urlopen(req, timeout=20).read())
+        except Exception as e:
+            last = e
+    raise last
+
+
 def epic_free():
-    url = "https://store-site-backend-static.epicgames.com/freeGamesPromotions?locale=ko&country=KR&allowCountries=KR"
-    j = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=20).read())
+    j = epic_json()
     out = []
     for e in j["data"]["Catalog"]["searchStore"]["elements"]:
         offers = [o for g in ((e.get("promotions") or {}).get("promotionalOffers") or []) for o in g.get("promotionalOffers", [])]
@@ -33,9 +50,24 @@ def epic_free():
         if not img:
             continue
         orig = e["price"]["totalPrice"].get("originalPrice") or 0
+        # 이름만 있으면 겉핥기다 → 스팀에서 '무슨 게임인지' 한 줄을 가져온다 (스팀에 없으면 생략)
+        base = re.sub(EDITION, "", e["title"])
+        info = None
+        try:
+            info = steam_info(base)
+        except Exception as ex:
+            print(f"  ! 스팀 정보 실패 {base}: {ex}")
+        lines = [info["desc"]] if info and info["desc"] else []
+        lines.append(f"에픽게임즈 스토어 · {kst(free[0]['endDate'])}까지")
+        if orig:
+            lines.append(f"정가 ₩{orig:,} → 0원, 받으면 영구 소장")
+        elif info and info["price"]:
+            # 에픽이 정가를 0으로 줄 때가 있다. 스팀 가격은 판이 다를 수 있어 '스팀 기준'이라고 밝히고 훅 숫자로는 쓰지 않는다
+            lines.append(f"받으면 영구 소장 · 스팀 기준 {info['price'].replace('₩ ', '₩')}")
+        else:
+            lines.append("받으면 영구 소장")
         out.append({"name": e["title"], "img": img, "chip": "무료", "orig": orig,
-                    "lines": [f"에픽게임즈 스토어 · {kst(free[0]['endDate'])}까지"]
-                             + ([f"정가 ₩{orig:,} → 0원, 받으면 영구 소장"] if orig else ["받으면 영구 소장"])})
+                    "appid": (info or {}).get("appid"), "lines": lines})
     return out
 
 
@@ -77,7 +109,9 @@ def steam_info(name):
 def ps_plus(arts):
     """최근 PS 플러스 월간 게임 기사 → 게임마다 한 장면 (이름·무슨 게임·정가·기간)."""
     for a in sorted(arts, key=lambda a: -a.get("written", a["ts"])):
-        if time.time() - a.get("written", a["ts"]) > 20 * 86400:
+        # 월간 라인업은 기사가 나온 주의 금요일 릴스에만 넣는다. 20일로 뒀더니 같은 3개가 12/4·12/12 두 번 나갔고
+        # 두 번째는 도달 4였다 (첫 번째 120)
+        if time.time() - a.get("written", a["ts"]) > 7 * 86400:
             break
         c = {x["k"]: x["v"] for x in a.get("check") or []}
         if "PS 플러스" not in a["title"] or not c.get("라인업") or not c.get("기간"):

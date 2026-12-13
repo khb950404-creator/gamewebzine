@@ -565,7 +565,7 @@ def prepare_deals(queue, posted):
         except Exception as e:
             print(f"  ! 꿀팁 {tkey} 실패: {e}")
             continue
-        if len(items) < 2:
+        if len(items) < (1 if tkey == "free" else 2):  # 에픽 무료 배포는 한 주에 1개일 때가 많다
             continue
         n_free = sum(1 for x in items if x.get("chip") != "PS 플러스")  # PS 플러스는 구독자 조건부라 '공짜'로 묶지 않는다
         hook = title or (f"이번 주 공짜 게임 {len(items)}개" if n_free == len(items)
@@ -1195,9 +1195,11 @@ def publish():
 
 
 def _publish():
-    # 게시 시간대 (한국 시간): 기본 12~23시. 하루 1건이라 반응 좋은 점심부터 그날 가장 나은 1건을 고른다.
+    # 게시 시간대 (한국 시간): 기본 10~23시.
+    # 2026-12-13: 12시 시작이던 것을 10시로. GitHub 예약 실행이 하루 2~3번, 아무 시각에나 돌아서 12/9(11:43)·12/13(10:17)
+    # 실행이 창 밖이라 그날 피드가 비었다. 이 PC의 10:40 실행(codex_issue.py)도 창 안에 들어온다
     # 매시간 예약은 GitHub 가 대부분 건너뛴다 → ig.yml 이 이 시간대에 4번 따로 깨워 빈 날을 막는다 (매일 피드 1·스토리 1)
-    lo, hi = (int(x) for x in os.environ.get("IG_HOURS", "12-23").split("-"))
+    lo, hi = (int(x) for x in os.environ.get("IG_HOURS", "10-23").split("-"))
     if not (lo <= datetime.now().hour < hi) and os.environ.get("IG_FORCE") != "1":
         print(f"게시 시간대({lo}~{hi}시)가 아니라 건너뜀")
         return
@@ -1215,6 +1217,12 @@ def _publish():
             return time.time() - q.get("made", time.time()) < 3 * 86400
         if q.get("kind") == "story":
             return q["id"].endswith(today) or q["id"].endswith(today.replace("-", ""))
+        # 주간 시리즈(deals-2026-46 등): 그 주가 지나면 '이번 주'가 틀린 말이 된다. 기사가 없는 항목이라 아래 30시간
+        # 규칙에 안 걸려 4주 전 할인 카드가 대기열에 남아 있었다 (2026-12-13). 다음 주 월요일까지만 둔다
+        wk = re.search(r"-(\d{4})-(\d{2})$", q["id"])
+        if wk:
+            week_start = datetime.strptime(f"{wk[1]}-{wk[2]}-1", "%G-%V-%u")
+            return datetime.now() - week_start < timedelta(days=8)
         a = arts.get(q["id"])
         return a is None or time.time() - a.get("written", a["ts"]) < 30 * 3600
     dropped = [q["id"] for q in queue if not fresh(q)]

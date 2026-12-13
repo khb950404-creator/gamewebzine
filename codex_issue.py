@@ -344,10 +344,23 @@ def main(dry=False):
         git("pull", "--no-rebase", "-q")
         if git("push", "-q").returncode == 0:
             note(f"push 완료: {', '.join(done)}")
-            return
+            return True
         time.sleep(10)
     note("push 실패 — 다음 실행 때 다시 시도")
 
 
+def wake_publisher():
+    """GitHub 의 게시 전용 실행(ig.yml)을 직접 깨운다.
+    GitHub 예약은 하루 한 번, 새벽에나 돌아서 게시 시간대(10~23시)를 놓친다. 이 PC가 하루 세 번 깨우면
+    대기 중인 릴스가 그 시각에 나간다. 하루 상한·2시간 30분 간격은 ig_post.py 가 지키므로 더 올라가지 않는다.
+    push 를 했을 때는 부르지 않는다: push 가 webzine.yml 을 돌리고 그 끝에서 게시한다."""
+    r = subprocess.run(["gh", "workflow", "run", "ig.yml"], cwd=ROOT, capture_output=True, text=True,
+                       encoding="utf-8", errors="replace", shell=sys.platform == "win32")
+    print("게시 실행 깨움" if r.returncode == 0 else f"게시 실행 깨우기 실패: {r.stderr.strip()[:200]}")
+
+
 if __name__ == "__main__":
-    main(dry="--dry" in sys.argv)
+    dry = "--dry" in sys.argv
+    pushed = main(dry=dry)
+    if not dry and not pushed:
+        wake_publisher()
