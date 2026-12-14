@@ -100690,7 +100690,8 @@
   "written": 1797178548.0520637,
   "img": null,
   "video_v": 1,
-  "img_v": 2
+  "img_v": 2,
+  "deep_try": 1
  },
  {
   "title": "'앤세스터: 인류의 여정', 언리얼 5 기반 Xbox Series X|S 무료 업그레이드 배포",
@@ -100900,5 +100901,286 @@
   "fixes": [
    "[Codex] 인스타 이슈 선정·사실 확인: 화제성 1위인 GTA 6의 온라인 모드 출시 시점이 쟁점이다. 연내 출시설과 달리 내년 중반 이후에야 공개될 수 있다는 보도가 나왔다. 최근 게시한 대만 깃발 논란과는 다른 사안이다."
   ]
+ },
+ {
+  "title": "'파워레인저: 배틀 포 더 그리드' 개발사 nWay, 스튜디오 폐업 발표",
+  "tldr": [
+   "'파워레인저: 배틀 포 더 그리드'를 제작한 게임 개발사 nWay가 스튜디오를 공식 폐업한다고 발표했다.",
+   "스티브 쿠로키 최고경영자는 링크드인을 통해 폐업 소식을 전하며 소속 개발진에 대한 재취업 추천을 요청했다.",
+   "'배틀 포 더 그리드'의 온라인 서비스는 12월 31일 종료되며, 이후에도 싱글 플레이 콘텐츠는 이용할 수 있다."
+  ],
+  "why": "대표작 서비스 종료 예고에 이어 14명 규모로 출발했던 중소 개발사가 최종 문을 닫는다.",
+  "body": [
+   "'파워레인저: 배틀 포 더 그리드'를 개발한 미국의 게임 개발사 nWay가 스튜디오 폐업을 공식 발표했다. 스티브 쿠로키 nWay 최고경영자(CEO)는 최근 링크드인 게시물을 통해 회사의 운영을 종료하기로 결정했다고 밝혔다.",
+   "이번 폐업 결정은 이달 초 발표된 파워레인저 격투 게임의 상점 판매 중단 및 서버 종료 수순에 이어 이뤄졌다. 쿠로키 CEO는 소규모 차고 밴드로 출발해 한때 개발 인력이 역할당 1명씩 총 14명에 불과했던 시절을 회고하며, 그 팀이 9년 동안 '파워레인저: 레거시 워즈'를 1억 2,000만 건 이상 다운로드시키는 성과를 냈다고 전했다. 또한 '크로노블레이드', '렉 리그' 같은 오리지널 IP 개발과 캡콤과의 협업 등을 거쳐온 소회를 밝혔다.",
+   "쿠로키 CEO는 마지막까지 함께한 직원들과 과거 nWay를 거쳐간 모든 팀원에게 감사를 전하면서, 인재 채용을 고려 중인 퍼블리셔와 개발사들에게 nWay 팀원들을 추천하겠다는 뜻을 표했다. 한편 nWay는 지난 12월 4일 게임 판매 중단을 예고했으나 일정 조정 등을 거쳐 12월 13일 시점까지도 스팀 등 주요 상점에서 타이틀과 DLC 판매가 유지되고 있는 것으로 확인됐다.",
+   "'파워레인저: 배틀 포 더 그리드'의 온라인 서비스는 예정대로 오는 12월 31일부로 종료된다. 다만 멀티플레이 서버가 완전히 내려간 이후에도 게임을 보유한 이용자는 스토리 모드를 비롯한 모든 싱글 플레이 콘텐츠를 정상적으로 플레이할 수 있다."
+  ],
+  "category": "업계",
+  "platforms": [
+   "PC",
+   "Switch",
+   "PS5",
+   "Xbox"
+  ],
+  "games": [
+   "파워레인저: 배틀 포 더 그리드"
+  ],
+  "games_en": [
+   "Power Rangers: Battle for the Grid"
+  ],
+  "hook": "파워레인저 개발사 폐업",
+  "title_en": "Power Rangers: Battle for the Grid Developer nWay Is Shutting Down",
+  "tldr_en": [
+   "nWay CEO Steve Kuroki announced the studio's closure in a LinkedIn post.",
+   "Power Rangers: Battle for the Grid will shut down online servers on December 31, while single-player remains playable."
+  ],
+  "hook_en": "nWay Studio Shut Down",
+  "check": [
+   {
+    "k": "온라인 서비스 종료",
+    "v": "12월 31일"
+   },
+   {
+    "k": "싱글 플레이 지원",
+    "v": "서버 종료 후에도 기존 구매자 플레이 가능"
+   }
+  ],
+  "takeaway": "온라인 대전을 플레이하려면 12월 31일 서버 종료 전에 접속해야 한다.",
+  "subject": "nWay 폐업",
+  "video_q": null,
+  "trust": "공식",
+  "fixes": [
+   "스튜디오 대표의 공식 SNS 발표를 인용한 소식이므로 trust 값을 '보도'에서 '공식'으로 수정했습니다.",
+   "체크리스트의 온라인 서비스 종료일에 출처에 명시되지 않은 연도(2026년)를 출처 표기인 '12월 31일'로 수정했습니다."
+  ],
+  "status": "published",
+  "id": "57baa6d60f",
+  "sources": [
+   {
+    "name": "Steam News",
+    "title": "nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down",
+    "link": "https://store.steampowered.com/news/group/9869/view/693154271938480036",
+    "official": false
+   },
+   {
+    "name": "IGN",
+    "title": "nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down",
+    "link": "https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
+    "official": false
+   }
+  ],
+  "ts": 1797208824.0,
+  "written": 1797230182.462265,
+  "img": "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ar4tw.jpg",
+  "img_v": 2,
+  "img_hd": "https://images.igdb.com/igdb/image/upload/t_1080p/ar4tw.jpg",
+  "img_src": "IGDB",
+  "video_v": 1
+ },
+ {
+  "title": "CDPR CFO \"AI 도구 도입해도 스토리·음악은 사람이 직접 만든다\"",
+  "tldr": [
+   "CD 프로젝트 레드는 개발에 AI 도구를 쓰더라도 스토리와 그래픽 등은 사람이 전적으로 제작한다고 밝혔다.",
+   "피오트르 니엘루보비치 CFO는 로이터와의 인터뷰에서 음악과 애니메이션 역시 인간 창작자가 담당할 것이라고 전했다.",
+   "스튜디오는 개발 인력을 2027년 말까지 1,800명 이상으로 늘리고 잠재적인 기업 인수 옵션도 검토하고 있다."
+  ],
+  "why": "생성형 AI 확산 속에서도 게임의 핵심 경험을 만드는 창작 영역은 인간 개발자가 전담한다는 원칙을 확인했다.",
+  "body": [
+   "CD 프로젝트 레드(CDPR)가 게임 제작 과정에 인공지능(AI) 도구를 도입하더라도 핵심 창작 영역은 전적으로 사람이 직접 만든다는 원칙을 밝혔다. 로이터 등 외신에 따르면 피오트르 니엘루보비치 CDPR 최고재무책임자(CFO)는 최근 인터뷰를 통해 이 같은 개발 방침을 공식적으로 언급했다.",
+   "니엘루보비치 CFO는 프로젝트 개발에 AI 도구를 활용하는 방안을 연구하고 있으나, 게임을 구성하는 음악과 스토리라인, 애니메이션, 그래픽은 계속해서 인간 창작자의 손으로 온전히 만들어질 것이라고 설명했다. 즉, 기술적 지원 도구로 AI를 도입하더라도 이용자가 경험하는 게임의 핵심 예술 요소는 인간 개발진이 주도한다는 설명이다.",
+   "이와 함께 CDPR은 차기 프로젝트들을 지원하기 위해 바르샤바 스튜디오를 중심으로 인력 규모를 크게 확장할 방침이다. 현재 약 1,500명 수준인 전체 직원 수를 오는 2027년 말까지 1,800명 이상으로 늘려 개발 역량을 확충한다는 구상이다.",
+   "개발 인력 충원과 더불어 스튜디오의 미래 성장을 위한 외부 확장 가능성도 함께 타진하고 있다. 니엘루보비치 CFO는 회사의 미래를 대비하기 위한 전략의 일환으로 잠재적인 기업 인수 옵션 역시 열어두고 검토하고 있다고 덧붙였다."
+  ],
+  "category": "업계",
+  "platforms": [],
+  "games": [],
+  "games_en": [],
+  "hook": "CDPR의 AI 방침",
+  "title_en": "CD Projekt Red Confirms Stories and Music Will Stay Human-Made Despite AI",
+  "tldr_en": [
+   "CD Projekt Red CFO Piotr Nielubowicz confirmed storyline, graphics, animations, and music will remain human-made despite using AI tools.",
+   "The studio plans to expand its total headcount from around 1,500 to over 1,800 employees by the end of 2027."
+  ],
+  "hook_en": "Humans Still Make CDPR Games",
+  "check": [
+   {
+    "k": "인력 확대 목표",
+    "v": "2027년 말까지 1,800명 이상"
+   }
+  ],
+  "subject": "CD 프로젝트 레드",
+  "video_q": null,
+  "trust": "공식",
+  "fixes": [
+   "CDPR 최고재무책임자(CFO)의 공식 인터뷰 발언을 전한 것이므로 trust 값을 '보도'에서 '공식'으로 수정했습니다."
+  ],
+  "status": "published",
+  "id": "d20271abd5",
+  "sources": [
+   {
+    "name": "Steam News",
+    "title": "CD Projekt Red CFO Says Storyline, Graphics, Animations and Music Will Stay Human-Made Despite AI Tools",
+    "link": "https://store.steampowered.com/news/group/1450625/view/714546370169538555",
+    "official": false
+   },
+   {
+    "name": "PC Gamer",
+    "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
+    "link": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+    "official": false
+   }
+  ],
+  "ts": 1797201625.0,
+  "written": 1797230182.4624395,
+  "img": null,
+  "img_v": 2,
+  "video_v": 1
+ },
+ {
+  "title": "'사이버펑크 2077', 파라마운트와 손잡고 공식 실사 영화화 제작 착수",
+  "tldr": [
+   "CD 프로젝트 레드는 파라마운트 픽처스와 함께 '사이버펑크 2077' 실사 장편 영화를 제작한다고 발표했다.",
+   "영화 '트랜스포머' 시리즈의 프로듀서 로렌조 디 보나벤투라가 제작자로 참여하며 감독과 주연 배우는 미정이다.",
+   "누적 4,000만 장을 돌파한 원작은 애니메이션에 이어 할리우드 실사 영화로 영상화 영역을 넓히게 되었다."
+  ],
+  "why": "글로벌 판매량 4,000만 장을 돌파한 SF RPG 대작이 애니메이션에 이어 할리우드 실사 영화로 확장된다.",
+  "body": [
+   "CD 프로젝트 레드의 오픈월드 액션 RPG '사이버펑크 2077'이 할리우드 실사 영화로 제작된다. 외신 폴리곤과 데드라인에 따르면 CD 프로젝트 레드는 글로벌 영화 제작사 파라마운트 픽처스와 파트너십을 체결하고 실사 장편 영화 프로젝트 개발에 공식 착수했다.",
+   "이번 실사 영화 프로젝트에는 영화 '트랜스포머' 시리즈의 프로듀서 로렌조 디 보나벤투라가 CD 프로젝트 레드와 함께 제작자로 참여한다. 미하우 노바코프스키 CD 프로젝트 공동 CEO는 공식 성명을 통해 \"사이버펑크 프랜차이즈의 창작 비전을 공유할 파트너로 파라마운트와 협력하게 되어 기쁘다\"라며 향후 적절한 시기에 더 구체적인 내용을 공개하겠다고 전했다.",
+   "원작 게임 '사이버펑크 2077'은 지속적인 게임성 개선과 2025년 확장팩 '팬텀 리버티' 출시 등에 힘입어 전 세계 누적 4,000만 장 이상의 판매량을 기록했다. 앞서 제작사 트리거와 협력해 선보인 넷플릭스 애니메이션 '사이버펑크: 엣지러너'와 후속작 '엣지러너 2'에 이어 이번 실사 영화로 미디어 믹스를 한층 확장하게 됐다.",
+   "영화의 각본과 연출을 맡을 감독, 주요 배역을 맡을 배우진 등 구체적인 제작 정보는 추후 공개될 예정이다. 한편 CD 프로젝트 레드는 영상화 작업 외에도 '프로젝트 오리온'으로 알려졌던 차기작 '사이버펑크 2'의 프리프로덕션을 지난 2025년 5월 시작하며 게임 후속작 개발을 진행 중이다."
+  ],
+  "category": "업계",
+  "platforms": [],
+  "games": [
+   "사이버펑크 2077"
+  ],
+  "games_en": [
+   "Cyberpunk 2077"
+  ],
+  "hook": "사펑 2077 실사 영화화",
+  "title_en": "Cyberpunk 2077 Live-Action Movie in Development at Paramount Pictures",
+  "tldr_en": [
+   "CD Projekt Red and Paramount Pictures are developing a live-action movie adaptation of Cyberpunk 2077.",
+   "Transformers producer Lorenzo di Bonaventura is producing alongside CDPR, with the director and cast yet to be announced."
+  ],
+  "hook_en": "Cyberpunk 2077 Movie Confirmed",
+  "check": [
+   {
+    "k": "제작사",
+    "v": "CD 프로젝트 레드, 파라마운트 픽처스"
+   },
+   {
+    "k": "총괄 프로듀서",
+    "v": "로렌조 디 보나벤투라"
+   }
+  ],
+  "subject": "사이버펑크 2077 실사 영화",
+  "video_q": null,
+  "trust": "공식",
+  "fixes": [
+   "CD 프로젝트 공동 CEO의 공식 성명이 포함된 회사 공식 발표 내용이므로 trust 값을 '보도'에서 '공식'으로 수정했습니다."
+  ],
+  "status": "published",
+  "id": "a36a865a94",
+  "sources": [
+   {
+    "name": "Polygon",
+    "title": "Cyberpunk 2077 Is Getting an Official Sci-fi Movie Adaptation",
+    "link": "https://www.polygon.com/cyberpunk-2077-movie-adaptation-paramount-cd-projekt-red/",
+    "official": false
+   }
+  ],
+  "ts": 1797215717.0,
+  "written": 1797230182.4625936,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/26b96fa9c8af43189cbecbbc329ade29d9c9cf3e/header_koreana.jpg?t=1784714077",
+  "img_v": 2,
+  "img_hd": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.1920x1080.jpg?t=1784714077",
+  "appid": 1091500,
+  "img_src": "Steam 스토어",
+  "video_v": 1,
+  "proofread": 1797230485.4158702,
+  "ig_head": "사이버펑크 2077\n할리우드 실사 영화화",
+  "ig_sub": "파라마운트 제작, 트랜스포머 프로듀서 참여",
+  "ig_body": [
+   "누적 판매량 4,000만 장을 넘긴 오픈월드 RPG 사이버펑크 2077이 넷플릭스 애니메이션에 이어 할리우드 실사 장편 영화로 제작됩니다.",
+   "외신 폴리곤과 데드라인에 따르면 원작 개발사 CD 프로젝트 레드는 파라마운트 픽처스와 파트너십을 체결하고 실사 장편 영화 개발에 공식 착수했습니다.",
+   "이번 영화화가 유독 눈길을 끄는 이유는 흥행 대작들을 이끌어온 베테랑 제작진이 합류했기 때문인데요. 영화 트랜스포머 시리즈를 총괄한 유명 프로듀서 로렌조 디 보나벤투라가 CD 프로젝트 레드와 함께 공동 제작자로 참여합니다.",
+   "원작 게임은 지속적인 업데이트와 2025년 확장팩 팬텀 리버티 출시에 힘입어 글로벌 판매량 4,000만 장을 돌파했습니다. 제작사 트리거와 협업한 넷플릭스 애니메이션 사이버펑크: 엣지러너와 후속작 엣지러너 2로 영상화 흥행을 입증한 뒤 본격적인 실사화로 영역을 넓히는 흐름입니다.",
+   "미하우 노바코프스키 CD 프로젝트 공동 CEO는 공식 성명을 통해 프랜차이즈의 창작 비전을 나눌 파트너로 파라마운트와 손을 잡게 되었다며 적절한 시기에 세부 정보를 공개하겠다고 밝혔습니다.",
+   "현재 각본가와 연출을 맡을 감독, 주연 배우진은 아직 정해지지 않았습니다. 한편 개발사는 영상화와 함께 프로젝트 오리온으로 알려진 게임 후속작 사이버펑크 2의 프리프로덕션을 2025년 5월부터 병행하고 있습니다."
+  ]
+ },
+ {
+  "title": "'붕괴: 스타레일', 12월 23일 4.8 업데이트서 '젠레스 존 제로'와 협업",
+  "tldr": [
+   "호요버스의 '붕괴: 스타레일'이 오는 12월 23일 4.8 업데이트를 통해 '젠레스 존 제로'와 크로스오버를 진행한다.",
+   "이번 협업으로 '엘렌 조'와 '아스트라 야오'가 합류하며, 아스트라 야오는 육성 재료와 함께 무료로 지급된다.",
+   "신규 타워 디펜스 이벤트와 전투 콘텐츠가 추가되며, 차기 목적지인 신규 행성은 5.0 버전에서 공개될 예정이다."
+  ],
+  "why": "차기 행성 업데이트를 앞두고 자사 인기작 간 캐릭터와 전용 연계 모션을 결합한 협업을 단행한다.",
+  "body": [
+   "호요버스의 턴제 RPG '붕괴: 스타레일'이 자사의 액션 RPG '젠레스 존 제로'와 크로스오버 콘텐츠를 선보인다. 게임 전문 외신 푸시 스퀘어에 따르면 이번 컬래버레이션은 오는 12월 23일 정식 배포되는 4.8 버전 업데이트를 통해 게임에 적용된다.",
+   "4.8 업데이트의 핵심은 '젠레스 존 제로'의 캐릭터인 '엘렌 조'와 '아스트라 야오'의 플레이어블 참전이다. 두 캐릭터를 한 파티에 편성할 경우 전용 연계 공격 연출이 활성화되며, '아스트라 야오'는 캐릭터 육성에 필요한 레벨업 재료와 함께 모든 이용자에게 무료로 배포된다.",
+   "이번 업데이트에는 캐릭터 추가 외에도 '젠레스 존 제로'의 마스코트 캐릭터 '방부'를 소재로 한 타워 디펜스 이벤트가 도입된다. 여기에 일반 전투 도전 과제인 건틀릿 콘텐츠와 각종 육성 재료 획득량을 늘려주는 배수 이벤트 등 다채로운 인게임 즐길 거리가 함께 마련된다.",
+   "현재 '붕괴: 스타레일'은 기존 플래나카디아 메인 스토리를 매듭짓고 차기 행성 진입을 앞두고 있는 단계다. 차기 5.0 버전에서는 신규 행성 '테라 인노미나타'를 무대로 새로운 등장인물과 함께 강화된 카프카 및 반디가 모습을 드러낼 예정이며, 관련 세부 정보는 추후 공개될 전망이다."
+  ],
+  "category": "업데이트",
+  "platforms": [
+   "PS5"
+  ],
+  "games": [
+   "붕괴: 스타레일"
+  ],
+  "games_en": [
+   "Honkai: Star Rail"
+  ],
+  "hook": "젠레스 존 제로 무료 캐릭터",
+  "title_en": "Honkai: Star Rail Crosses Over with Zenless Zone Zero on December 23",
+  "tldr_en": [
+   "Push Square reported that Honkai: Star Rail version 4.8 launches on December 23 featuring a Zenless Zone Zero crossover.",
+   "Ellen Joe and Astra Yao join the roster, with Astra and her upgrade materials distributed for free to all players."
+  ],
+  "hook_en": "ZZZ Characters in Star Rail",
+  "check": [
+   {
+    "k": "업데이트 일시",
+    "v": "12월 23일"
+   },
+   {
+    "k": "무료 지급 캐릭터",
+    "v": "아스트라 야오(육성 재료 포함)"
+   },
+   {
+    "k": "플랫폼",
+    "v": "PS5"
+   }
+  ],
+  "takeaway": "12월 23일 4.8 버전이 열리면 접속해 무료 캐릭터 아스트라 야오와 육성 재료를 수령하면 된다.",
+  "subject": "붕괴: 스타레일 4.8 업데이트",
+  "video_q": null,
+  "trust": "보도",
+  "fixes": [
+   "외신 기자의 코멘트인 '2027년에 더 많은 정보를 알게 될 것'이라는 부분을 '호요버스가 세부 정보를 2027년 공개할 예정이다'라고 공식 발표처럼 지어낸 문장을 출처 보도 내용에 맞게 수정했습니다.",
+   "체크리스트의 업데이트 일시에서 출처에 없는 연도(2026년)를 빼고 '12월 23일'로 수정했습니다."
+  ],
+  "status": "published",
+  "id": "fe5022e6ca",
+  "sources": [
+   {
+    "name": "Push Square",
+    "title": "Honkai: Star Rail Fills Time Before Major PS5 Update with Zenless Zone Zero Crossover",
+    "link": "https://www.pushsquare.com/news/2026/12/honkai-star-rail-fills-time-before-major-ps5-update-with-zenless-zone-zero-crossover",
+    "official": false
+   }
+  ],
+  "ts": 1797206400.0,
+  "written": 1797230182.4627464,
+  "img": "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scs30i.jpg",
+  "img_v": 2,
+  "img_hd": "https://images.igdb.com/igdb/image/upload/t_1080p/scs30i.jpg",
+  "img_src": "IGDB",
+  "video_v": 1
  }
 ]
