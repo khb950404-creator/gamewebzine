@@ -9,6 +9,7 @@ import os
 import sys
 import time
 from collections import defaultdict
+from statistics import median
 from datetime import datetime, timedelta
 
 import ig_post as g
@@ -102,6 +103,16 @@ def group(items, key):
     return {k: (sum(v) / len(v), len(v)) for k, v in d.items()}
 
 
+def group_median(items, key):
+    """group 과 같지만 묶음의 대표값이 중앙값 (학습값용: 터진 게시물 하나가 묶음 전체를 끌어올리지 않게)."""
+    d = defaultdict(list)
+    for it in items:
+        k = key(it)
+        if k is not None:
+            d[k].append(score(it))
+    return {k: (median(v), len(v)) for k, v in d.items()}
+
+
 def learn():
     """성과가 좋았던 카테고리·게임·시간대를 학습값으로 저장 → ig_post 가 선택·게시 시간에 반영."""
     items = [m for m in g.load(OUT, {"media": {}})["media"].values()
@@ -109,18 +120,20 @@ def learn():
     if len(items) < 8:  # 표본이 너무 적으면 학습 안 함
         g.save(LEARN, {"n": len(items)})
         return
-    base = sum(score(m) for m in items) / len(items) or 1
+    # 기준은 평균이 아니라 중앙값. 롤드컵 릴스 몇 개(점수 170~250)가 평균을 중앙값의 3배(18.4 대 6.2)로 올려서
+    # GTA 6(-0.73)와 13~20시 대부분이 '약함'으로 깎이던 문제 (2026-12-16)
+    base = median(score(m) for m in items) or 1
     def rel(gr, min_n, base=base):  # 평균 대비 배율 (-1~+1 범위로 눌러서)
         return {k: round(max(-1, min(1, (v / base) - 1)), 2) for k, (v, n) in gr.items() if n >= min_n}
     # 이미지 게시물은 도달이 릴스보다 훨씬 낮아 섞으면 형식 차이가 게임·시간대 점수로 샌다 → 릴스끼리만 비교
     reels = [m for m in items if m["kind"] == "reel"]
-    rbase = sum(score(m) for m in reels) / len(reels) if reels else 1
+    rbase = median(score(m) for m in reels) if reels else 1
     g.save(LEARN, {
         "n": len(items), "updated": time.time(),
-        "category": rel(group(reels, lambda m: m.get("category")), 2, rbase or 1),
-        "game": rel(group(reels, lambda m: (m["games"] or [None])[0] and m["games"][0].lower()), 2, rbase or 1),
-        "hour": rel(group(reels, lambda m: m["hour"]), 2, rbase or 1),
-        "kind": rel(group(items, lambda m: m["kind"]), 2),
+        "category": rel(group_median(reels, lambda m: m.get("category")), 2, rbase or 1),
+        "game": rel(group_median(reels, lambda m: (m["games"] or [None])[0] and m["games"][0].lower()), 2, rbase or 1),
+        "hour": rel(group_median(reels, lambda m: m["hour"]), 2, rbase or 1),
+        "kind": rel(group_median(items, lambda m: m["kind"]), 2),
     })
 
 
