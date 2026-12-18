@@ -103189,11 +103189,11 @@
   "video_v": 1
  },
  {
-  "title": "펄어비스, 수집형 신작 '도깨비' 2028년 출시 목표… 새 영상 공개",
+  "title": "펄어비스, 5년 만에 ‘도깨비’ 영상 공개… 2028년 출시 목표에 주가 14.71% 급락",
   "tldr": [
-   "펄어비스가 신작 '도깨비'의 인게임 플레이 트레일러를 공개하고 2028년 출시 목표를 밝혔다.",
-   "전통 한옥과 현대 도시가 어우러진 오픈월드에서 물총 전투와 다양한 탈것이 확인됐다.",
-   "축구, 야구, 다트, 윷놀이 등 방대한 미니게임 콘텐츠가 게임 내에 포함된다."
+   "펄어비스가 약 5년 만에 도깨비의 신규 게임플레이 영상을 공개했다.",
+   "기존에 제시했던 2028년 출시 목표는 유지됐다.",
+   "영상 공개 다음 날 펄어비스 주가는 14.71% 하락했다."
   ],
   "why": "2021년 이후 오랜 기간 침묵을 지켰던 펄어비스의 기대작 '도깨비'가 5년 만에 출시 목표 시점을 공개했다.",
   "body": [
@@ -103210,7 +103210,7 @@
   "games_en": [
    "DokeV"
   ],
-  "hook": "펄어비스 '도깨비' 2028년!",
+  "hook": "도깨비 공개, 주가 급락",
   "title_en": "Pearl Abyss Sets DokeV for 2028 Release With New Gameplay Trailer",
   "tldr_en": [
    "Pearl Abyss announced that its creature-collector DokeV is targeting a 2028 release.",
@@ -103218,27 +103218,14 @@
    "The game features open-world exploration alongside minigames such as baseball and Yutnori."
   ],
   "hook_en": "DokeV Arrives 2028",
-  "check": [
-   {
-    "k": "출시 예정 시기",
-    "v": "2028년"
-   },
-   {
-    "k": "장르",
-    "v": "오픈월드 크리처 수집 액션 어드벤처"
-   },
-   {
-    "k": "영상 캡처 환경",
-    "v": "PC"
-   }
-  ],
   "takeaway": "5년 만에 인게임 영상과 출시 연도를 공개한 도깨비의 공식 트레일러는 유튜브 등 공식 채널에서 감상할 수 있다.",
   "subject": "펄어비스 도깨비",
   "video_q": "DokeV official gameplay trailer 2028",
   "trust": "공식",
   "fixes": [
    "출처에서 출시 플랫폼이 정식 확정되지 않았다고 명시되어 있으므로(PC는 영상 캡처 환경으로만 언급) platforms 배열에서 PC를 삭제하고 빈 배열([])로 수정",
-   "출처 표현('targeting a 2028 release window', 'planned for release in 2028')에 맞춰 제목 및 why의 '출시 확정', '출시 시점을 못 박았다'는 단정적 표현을 '2028년 출시 목표'로 수정"
+   "출처 표현('targeting a 2028 release window', 'planned for release in 2028')에 맞춰 제목 및 why의 '출시 확정', '출시 시점을 못 박았다'는 단정적 표현을 '2028년 출시 목표'로 수정",
+   "[Codex] 인스타 이슈 선정·사실 확인: 국내 기대작 도깨비의 5년 만의 영상 공개와 2028년 출시 목표 유지, 주가 급락이 맞물렸다."
   ],
   "status": "published",
   "id": "07782cce2b",
@@ -103254,6 +103241,24 @@
     "title": "DokeV Gets New Gameplay Trailer With Soccer, Baseball, and Water Gun Combat, Coming 2028",
     "link": "https://www.ign.com/articles/dokev-new-gameplay-trailer-release-window",
     "official": false
+   },
+   {
+    "name": "연합뉴스",
+    "title": "펄어비스, '도깨비' 개발 현황 5년만에 공개…2028년 출시 예고",
+    "link": "https://www.yna.co.kr/amp/view/AKR20261217022200017",
+    "official": false
+   },
+   {
+    "name": "연합뉴스",
+    "title": "[특징주] 차기작 업데이트 영상 공개한 펄어비스, 14.7% 하락(종합)",
+    "link": "https://www.yna.co.kr/view/AKR20261217047451008?section=industry%2Ftechnology-science",
+    "official": false
+   },
+   {
+    "name": "경향게임스",
+    "title": "[게임스토커] ‘자회사화 기대’ 더블유게임즈↑, ‘신작 공개 후 조정’ 펄어비스↓",
+    "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311510",
+    "official": false
    }
   ],
   "ts": 1797454106.0,
@@ -103262,7 +103267,15 @@
   "img_v": 2,
   "img_hd": "https://images.igdb.com/igdb/image/upload/t_1080p/ar15yx.jpg",
   "img_src": "IGDB",
-  "video_v": 1
+  "video_v": 1,
+  "ig_body": [
+   "펄어비스가 약 5년 만에 신작 ‘도깨비’의 새로운 게임플레이 영상을 공개했습니다. 영상 공개 다음 날 주가는 14.71% 하락했습니다.",
+   "지난 16일 공개된 약 2분 분량의 영상에는 어린이 주인공이 한국풍 해안 도시를 탐험하고 도깨비들과 전투를 벌이는 모습이 담겼습니다.",
+   "출시 목표는 2028년입니다. 펄어비스가 앞서 3분기 실적 발표에서 제시한 출시 일정과 같은 해입니다.",
+   "17일 펄어비스 주가는 전 거래일보다 4,900원 내린 2만 8,400원에 거래를 마쳤습니다. 시장에서는 신작 공개를 앞두고 형성된 기대감이 영상 공개 이후 조정됐다는 분석이 나왔습니다."
+  ],
+  "codex": 1797558107.9769661,
+  "edited": 1797558107.9769661
  },
  {
   "id": "cx-18bce360c7",
@@ -104177,11 +104190,11 @@
   "video_v": 1
  },
  {
-  "title": "'GTA 6', 美 역사상 최대 론칭 매출 달성… 11월 게임 시장 71억 달러 견인",
+  "title": "‘GTA 6’, 미국 게임 역사상 최대 출시 매출… ‘젤다’는 11월 2위",
   "tldr": [
-   "서카나 집계 결과 'GTA 6'가 미국 비디오 게임 역사상 가장 높은 출시 매출 기록을 경신했다.",
-   "GTA 6는 발매와 동시에 PS5 및 Xbox Series X|S 콘솔 역대 최다 누적 판매 게임에 등극했다.",
-   "11월 미국 비디오게임 총 지출액은 71억 4천만 달러로 2020년 기록을 넘어서며 역대 최고치를 달성했다."
+   "GTA 6가 미국 비디오 게임 역사상 최대 출시 매출을 기록했다.",
+   "젤다의 전설 시간의 오카리나 리메이크는 11월 미국 게임 매출 2위에 올랐다.",
+   "두 작품의 흥행으로 미국 11월 게임 시장 지출액은 전년 대비 31% 증가했다."
   ],
   "why": "GTA 6의 폭발적 흥행에 힘입어 미국 게임 시장 지출이 코로나19 시기 최고 기록을 깨고 역대 최대치를 경신했다.",
   "body": [
@@ -104205,7 +104218,7 @@
    "Grand Theft Auto 6",
    "The Legend of Zelda: Ocarina of Time"
   ],
-  "hook": "GTA 6, 미국 역사상 최대 매출!",
+  "hook": "GTA 6, 미국 역대 1위",
   "title_en": "GTA 6 Drives Record-Breaking $7.14B U.S. Video Game Spending in Nov",
   "tldr_en": [
    "Circana confirmed Grand Theft Auto 6 had the biggest video game launch in U.S. history by dollar sales.",
@@ -104213,31 +104226,14 @@
    "Overall U.S. gaming industry revenue reached a record $7.14 billion in November 2026."
   ],
   "hook_en": "GTA 6 breaks US record",
-  "check": [
-   {
-    "k": "11월 총 지출액",
-    "v": "71억 4천만 달러 (역대 11월 최고 기록)"
-   },
-   {
-    "k": "GTA 6 성과",
-    "v": "미국 역사상 최대 론칭 매출, PS5·Xbox Series X|S 역대 1위"
-   },
-   {
-    "k": "스위치 2 성과",
-    "v": "젤다의 전설 시간의 오카리나 리메이크 최다 판매"
-   },
-   {
-    "k": "엑스박스 하드웨어",
-    "v": "전년 동기 대비 지출 207% 증가"
-   }
-  ],
   "takeaway": "GTA 6가 미국 역사상 최대 출시 매출을 세우며 콘솔 하드웨어 및 디지털 소프트웨어 소비 전반을 대폭 견인했다.",
   "subject": "미국 11월 게임 시장",
   "video_q": null,
   "trust": "확인",
   "fixes": [
    "팩트체크 미완료",
-   "게임명 표기 '젤다의 전설 시간의 오카리나 리메이크' → '젤다의 전설 시간의 오카리나'"
+   "게임명 표기 '젤다의 전설 시간의 오카리나 리메이크' → '젤다의 전설 시간의 오카리나'",
+   "[Codex] 인스타 이슈 선정·사실 확인: 최근 GTA 6 게시물과 다른 판매 실적 이슈로, 미국 역대 최대 출시 매출과 젤다의 흥행 대결이 핵심이다."
   ],
   "force_review": true,
   "status": "published",
@@ -104254,6 +104250,18 @@
     "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
     "link": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
     "official": false
+   },
+   {
+    "name": "VGC",
+    "title": "GTA 6 smashes US sales records, fuelling the games industry’s biggest November on record",
+    "link": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+    "official": false
+   },
+   {
+    "name": "GameDev.net",
+    "title": "GTA 6 and Ocarina of Time boost US video game spending 31% to $7.14bn in November 2026",
+    "link": "https://gamedev.net/news/7874-gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november/",
+    "official": false
    }
   ],
   "ts": 1797516055.0,
@@ -104267,7 +104275,15 @@
    "id": "T4Eh0M-Sh_g",
    "title": "The Legend of Zelda: Ocarina of Time – Launch Trailer – Nintendo Switch 2",
    "channel": "Nintendo of America"
-  }
+  },
+  "ig_body": [
+   "‘GTA 6’가 미국 비디오 게임 역사상 가장 높은 출시 매출을 기록했습니다.",
+   "시장조사업체 서카나에 따르면 ‘GTA 6’는 11월 미국 게임 매출 1위에 올랐습니다. 출시 이후 같은 기간을 기준으로 역대 최고 매출을 달성했습니다.",
+   "2위는 닌텐도의 ‘젤다의 전설 시간의 오카리나’ 리메이크가 차지했습니다. 미국 내 누적 매출 추정치에서도 ‘동키콩 바난자’를 제치고 스위치 2 게임 1위에 올랐습니다.",
+   "두 작품의 흥행에 힘입어 미국의 11월 게임 시장 지출액은 전년 동월 대비 31% 증가한 71억 4,000만 달러를 기록했습니다. 역대 11월 기준 최대 규모입니다."
+  ],
+  "codex": 1797558107.975967,
+  "edited": 1797558107.975967
  },
  {
   "title": "힌터랜드, '블랙프로스트: 더 롱 다크 2' 첫 플레이 영상 공개… 2027년 스팀 출시",
@@ -104473,11 +104489,11 @@
   "video_v": 1
  },
  {
-  "title": "소니 토토키 CEO \"PS5 1억 대 돌파… PS6 세대 교체 서두를 이유 없어\"",
+  "title": "소니 CEO “PS5 1억 대 판매… 차세대 콘솔 전환 서두를 필요 없어”",
   "tldr": [
-   "소니 토토키 히로키 CEO가 미즈호 증권 인터뷰에서 PS5가 1억 대 판매를 넘기며 순항 중이라고 밝혔다.",
-   "가격 인상 후에도 플랫폼 참여도가 높아 차세대기로의 무리한 세대 전환은 필요하지 않다고 일축했다.",
-   "요시다 슈헤이 전 대표 역시 하드웨어 부품 가격 상승 속에 현세대 기기의 수명이 길어질 수 있다고 언급했다."
+   "소니가 PS5의 누적 판매량이 1억 대를 넘어섰다고 밝혔다.",
+   "토토키 히로키 CEO는 가격 인상 이후에도 PS5 판매가 호조를 보인다고 설명했다.",
+   "차세대 콘솔로의 전환을 적극적으로 추진할 필요가 없다는 입장도 밝혔다."
   ],
   "why": "PS5의 견고한 판매 실적을 바탕으로 소니가 차세대 콘솔 출시를 늦추겠다는 신호를 공식화했다.",
   "body": [
@@ -104493,7 +104509,7 @@
   ],
   "games": [],
   "games_en": [],
-  "hook": "PS6 서두를 이유 없다?",
+  "hook": "소니, PS6 안 서두른다",
   "title_en": "Sony CEO Says PS5 Hit 100M, No Need to Rush PS6 Generation",
   "tldr_en": [
    "Sony CEO Hiroki Totoki stated that PS5 has surpassed 100 million units and continues to perform very well.",
@@ -104501,16 +104517,6 @@
    "High platform engagement and rising hardware manufacturing costs favor extending the current console cycle."
   ],
   "hook_en": "Sony In No Rush for PS6",
-  "check": [
-   {
-    "k": "PS5 누적 판매량",
-    "v": "1억 대 돌파"
-   },
-   {
-    "k": "발언 주체",
-    "v": "소니그룹 CEO 토토키 히로키 (미즈호 증권 인터뷰)"
-   }
-  ],
   "takeaway": "PS5의 수명 주기가 길어짐에 따라 차세대기 출시 전까지 기존 콘솔 기반의 신작 지원이 안정적으로 유지된다.",
   "subject": "소니 PS6 출시 전략",
   "video_q": null,
@@ -104518,7 +104524,8 @@
   "fixes": [
    "tldr의 말한 사람 없는 해석('~할 전망이다')을 요시다 슈헤이 전 대표의 발언으로 수정",
    "본문 5문단의 출처 없는 단정 표현('집중될 것으로 확인됐다')을 CEO 발언에 근거한 서술로 수정",
-   "복수 외신(IGN, 푸시 스퀘어 등)의 보도이므로 trust를 '확인'으로 변경"
+   "복수 외신(IGN, 푸시 스퀘어 등)의 보도이므로 trust를 '확인'으로 변경",
+   "[Codex] 인스타 이슈 선정·사실 확인: PS6 출시를 기다리는 이용자들의 관심 속에 소니 CEO가 PS5의 흥행을 근거로 세대교체를 서두르지 않겠다는 입장을 밝혔다."
   ],
   "status": "published",
   "id": "1c05de1be3",
@@ -104540,13 +104547,27 @@
     "title": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks",
     "link": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
     "official": false
+   },
+   {
+    "name": "Insider Gaming",
+    "title": "Sony in No Rush to Push Next-Gen PlayStation 6, CEO Says",
+    "link": "https://insider-gaming.com/sony-in-no-rush-to-push-next-gen-playstation-6-ceo-says/",
+    "official": false
    }
   ],
   "ts": 1797538905.0,
   "written": 1797542515.7178705,
   "img": null,
   "img_v": 2,
-  "video_v": 1
+  "video_v": 1,
+  "ig_body": [
+   "소니가 차세대 플레이스테이션으로의 전환을 서두를 필요가 없다는 입장을 밝혔습니다.",
+   "토토키 히로키 소니 CEO는 미즈호증권과의 인터뷰에서 PS5의 누적 판매량이 1억 대를 넘어섰다고 밝혔습니다. 가격 인상 이후에도 소비자들의 구매가 이어지고 있다고 설명했습니다.",
+   "토토키 CEO는 PS5 이용자들의 높은 활동 수준을 유지하면서 판매량을 추가로 늘릴 방안을 검토하고 있다고 전했습니다.",
+   "이어 세대교체를 적극적으로 추진하거나 하드웨어 보급률 확대에 매달릴 상황은 아니라고 밝혔습니다. 향후 전략을 결정할 때 이용자 의견도 반영하겠다고 덧붙였습니다."
+  ],
+  "codex": 1797558107.9769661,
+  "edited": 1797558107.9769661
  },
  {
   "title": "'헬다이버즈 2', 2027년 2월 스트라타젬 튕김·헬포드 조종 불가 전면 개편",
