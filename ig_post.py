@@ -285,14 +285,53 @@ MAJOR_SALE = [("summer", "여름 세일"), ("autumn", "가을 세일"), ("fall",
               ("spring", "봄 세일"), ("lunar", "설날 세일"), ("halloween", "핼러윈 세일")]
 
 
+def sale_end_kst(d):
+    """세일 마감 시각: 스팀 특가 목록이 같은 마감 시각을 공유하면 그것이 시즌 세일 마감이다 → KST datetime 또는 None."""
+    from collections import Counter
+    from datetime import timezone
+    ends = Counter(i["discount_expiration"] for i in (d.get("specials") or {}).get("items", []) if i.get("discount_expiration"))
+    if not ends:
+        return None
+    ts, n = ends.most_common(1)[0]
+    if n < 6:
+        return None
+    return datetime.fromtimestamp(ts, timezone(timedelta(hours=9))).replace(tzinfo=None)
+
+
+def sale_end_text(end):
+    """2027-01-05 03:00 → '1월 5일(화) 새벽 3시까지'. 쇼츠 할인 영상 제목이 '18일 새벽에 끝나는'처럼 마감을 못박는 데서 (2026-12-19)."""
+    h = end.hour
+    when = "새벽" if h < 6 else "오전" if h < 12 else "오후" if h < 18 else "저녁"
+    hh = h if h <= 12 else h - 12
+    return f"{end.month}월 {end.day}일({WD[end.weekday()]}) {when} {hh}시까지"
+
+
+def sale_key(k):
+    """겨울 세일은 해를 넘긴다(12월 중순~1월 초): 1월에 다시 돌아도 같은 키여야 특집이 두 번 나가지 않는다."""
+    now = datetime.now()
+    return f"{k}-{now.year - 1 if k == 'winter' and now.month == 1 else now.year}"
+
+
 def detect_major_sale():
-    """Steam 메인 스포트라이트에서 대형 시즌 세일을 찾는다 → (키, 한국어 이름) 또는 None."""
+    """대형 시즌 세일을 찾는다 → (키, 한국어 이름, 마감 KST datetime 또는 None) 또는 None.
+    2026-12-19: featuredcategories 에서 Spotlights 묶음이 사라져 겨울 세일(12/18 시작)을 못 잡았다.
+    → 스토어 첫 화면의 'Winter Sale is on now' 같은 문구를 먼저 보고, 옛 Spotlights 는 예비로 둔다."""
     try:
         d = json.loads(urllib.request.urlopen(urllib.request.Request(
             "https://store.steampowered.com/api/featuredcategories?cc=kr&l=english",
             headers={"User-Agent": "Mozilla/5.0"}), timeout=20).read())
     except Exception:
         return None
+    end = sale_end_kst(d)
+    try:
+        home = urllib.request.urlopen(urllib.request.Request(
+            "https://store.steampowered.com/?cc=kr&l=english",
+            headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en"}), timeout=20).read().decode("utf-8", "ignore").lower()
+    except Exception:
+        home = ""
+    for k, ko in MAJOR_SALE:
+        if re.search(rf"{k} sale (is on now|is live|is here|has begun|is now live)", home):  # '곧 시작' 배너는 제외
+            return sale_key(k), ko, end
     for v in d.values():
         if not isinstance(v, dict) or v.get("name") != "Spotlights":
             continue
@@ -302,7 +341,7 @@ def detect_major_sale():
                 continue
             for k, ko in MAJOR_SALE:
                 if k in text:
-                    return f"{k}-{datetime.now().year}", ko
+                    return sale_key(k), ko, end
     return None
 
 
@@ -418,7 +457,7 @@ def rebuild_deal(q):
         from reels import render_deals
         (SITE / IGDIR / q["id"]).mkdir(parents=True, exist_ok=True)
         render_deals(deals, SITE / IGDIR / q["id"] / "reel.mp4", q.get("hook") or "이번 주 역대 최저가", key=q["id"],
-                     hook_sub=q.get("hook_sub"))
+                     hook_sub=q.get("hook_sub"), end_text=q.get("end_text"))
     else:
         total = len(deals) + 2
         cover = q.get("cover") or {}
@@ -497,12 +536,24 @@ def prepare_deals(queue, posted):
     # ① 대형 세일 특집 (세일당 한 번)
     sale = detect_major_sale()
     if sale and f"sale-{sale[0]}" not in keys:
-        cover = dict(line1=f"스팀 {sale[1]}", line2="지금 살 게임", sub="역대 최저가 · 한국어 지원 위주로 골랐습니다")
+        until = sale_end_text(sale[2]) if sale[2] else None  # 마감을 못박는다: '1월 5일(화) 새벽 3시까지'
+        cover = dict(line1=f"스팀 {sale[1]}", line2="지금 살 게임",
+                     sub=f"{until} · 한국어 지원 위주" if until else "역대 최저가 · 한국어 지원 위주로 골랐습니다")
         slides, deals = dc.build(10, **cover)
         key = f"sale-{sale[0]}"
+        head = f"🔥 스팀 {sale[1]} 시작! 지금 사야 할 게임 {len(deals)}" + (f"\n⏰ {until} (한국 시간)" if until else "")
         queue.append({"id": key, "kind": "deal", "cover": cover, "files": save_slides(key, slides), "appids": [x["appid"] for x in deals],
-                      "caption": deal_caption(deals, f"🔥 스팀 {sale[1]} 시작! 지금 사야 할 게임 {len(deals)}")})
-        print(f"인스타 준비: 대형 세일 특집 {sale[1]}")
+                      "caption": deal_caption(deals, head)})
+        # 같은 세일을 릴스로도: 사진 카드는 도달 4~6, 릴스는 100 이상 (12/6 성장 보고). 첫 화면은 가격, 끝 화면은 마감 시각
+        from reels import render_deals
+        rk = key + "-reel"
+        hook, sub, order = price_hook(deals[:5], f"스팀 {sale[1]} " + (until or "지금 살 게임"))
+        end_text = (until.replace("까지", " 종료"), "저장해두세요") if until else None
+        (SITE / IGDIR / rk).mkdir(parents=True, exist_ok=True)
+        render_deals(order, SITE / IGDIR / rk / "reel.mp4", hook, key=rk, hook_sub=sub, end_text=end_text)
+        queue.append({"id": rk, "kind": "reel", "files": ["reel.mp4"], "appids": [x["appid"] for x in order],
+                      "hook": hook, "hook_sub": sub, "end_text": end_text, "caption": deal_caption(deals[:5], head)})
+        print(f"인스타 준비: 대형 세일 특집 {sale[1]} (카드 + 릴스)")
     # ② 주간 역대 최저가 (금요일 17시 이후, 주 1회)
     wk = f"deals-{now.isocalendar()[0]}-{now.isocalendar()[1]:02d}"
     force = os.environ.get("IG_FORCE") == "1"  # 수동 즉시 게시 (요일·시간 조건 무시)
