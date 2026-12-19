@@ -104963,11 +104963,11 @@
   "deep_try": 3
  },
  {
-  "title": "패러독스, 전사 직원 대상 '생성형 AI 사용 의무화' 방침 전달 논란",
+  "title": "패러독스, 전 직원 생성형 AI 사용 의무화… 미사용 시 불이익 시사",
   "tldr": [
-   "패러독스 인터랙티브가 사내 타운홀 미팅을 통해 직원들에게 생성형 AI 활용이 회사의 의무 방침이며 거부할 수 없다고 통보했다.",
-   "현지 매체에 따르면 AI 사용 여부가 직원 성과 평가 항목에 포함되어 승진 배제나 개선 프로그램 대상이 될 수 있는 것으로 전해졌다.",
-   "최근 '크루세이더 킹즈 3' DLC의 AI 텍스트 논란 및 내년 초 희망퇴직 프로그램을 앞둔 시점에 발표되어 내부 불안이 커지고 있다."
+   "패러독스 인터랙티브가 전 직원에게 생성형 AI 활용을 사실상 의무화한 것으로 알려졌다.",
+   "직원들은 업무에 AI를 활용한 부분과 활용하지 않은 이유를 설명해야 한다.",
+   "일부 직원이 반발한 가운데 회사 측은 방침을 따르지 않으면 불이익이 있을 수 있음을 시사했다."
   ],
   "why": "팬들의 AI 작성 텍스트 반발에도 불구하고 패러독스 경영진이 개발 전반에 걸친 생성형 AI 사용을 강제하고 나섰다.",
   "body": [
@@ -104993,7 +104993,7 @@
    "Victoria 3",
    "Europa Universalis V"
   ],
-  "hook": "AI 거부하면 불이익 준다?",
+  "hook": "게임사, AI 사용 강제",
   "title_en": "Paradox Interactive Reportedly Mandates Generative AI Usage for All Staff",
   "tldr_en": [
    "Paradox management reportedly informed employees that generative AI usage is a mandatory company directive.",
@@ -105006,7 +105006,8 @@
   "trust": "확인",
   "fixes": [
    "출처에 언급되지 않은 날짜('18일') 삭제",
-   "IGN과 코타쿠 복수 매체가 보도했으므로 신뢰도(trust)를 '보도'에서 '확인'으로 수정"
+   "IGN과 코타쿠 복수 매체가 보도했으므로 신뢰도(trust)를 '보도'에서 '확인'으로 수정",
+   "[Codex] 인스타 이슈 선정·사실 확인: 게임 개발사의 생성형 AI 활용 의무화와 직원의 업무 자율성이 충돌한다. 기존 에픽게임즈의 AI 개발 기간 전망과 구별되는 실제 사내 방침 논란이다."
   ],
   "status": "published",
   "id": "1ac91aec6f",
@@ -105022,6 +105023,18 @@
     "title": "Report: Crusader Kings Publisher Tells Employees That Using AI Is No Longer A ‘Personal Choice’ And That ‘Refusing Has Consequences’",
     "link": "https://kotaku.com/report-crusader-kings-publisher-tells-employees-that-using-ai-is-no-longer-a-personal-choice-and-that-refusing-has-consequences-2001010382",
     "official": false
+   },
+   {
+    "name": "게임메카",
+    "title": "패러독스, 전 직원 AI 강제 \"안 쓰면 이유 설명하라\"",
+    "link": "https://www.gamemeca.com/en/view.php?gid=1785961",
+    "official": false
+   },
+   {
+    "name": "PC Gamer",
+    "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
+    "link": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+    "official": false
    }
   ],
   "ts": 1797547563.0,
@@ -105032,7 +105045,16 @@
   "appid": 1158310,
   "img_src": "Steam 스토어",
   "video_v": 1,
-  "deep_try": 3
+  "deep_try": 3,
+  "ig_body": [
+   "‘크루세이더 킹즈 3’와 ‘스텔라리스’를 만든 패러독스 인터랙티브가 전 직원에게 생성형 AI 사용을 사실상 의무화한 것으로 알려졌습니다.",
+   "해외 게임 매체 버티컬 슬라이스가 입수한 사내 회의 자료에 따르면, 패러독스는 생성형 AI 활용을 회사 차원의 방침으로 규정했습니다.",
+   "직원들은 업무에서 AI를 어디에 활용했는지 보여주고, 사용하지 않은 부분에 대해서는 그 이유를 설명할 수 있어야 합니다.",
+   "일부 직원이 이를 위협으로 받아들이자 회사 AI 부문 부사장은 사내 메신저를 통해 AI 활용도 다른 업무와 마찬가지로 다루겠다고 밝혔습니다. 회사의 요구를 따르지 않으면 그에 따른 결과가 있을 것이라는 입장도 전했습니다.",
+   "앞서 패러독스는 ‘크루세이더 킹즈 3’의 DLC ‘실크 앤 실버’에 포함된 이벤트 글 작성에 생성형 AI를 활용한 사실을 출시 이후 인정한 바 있습니다."
+  ],
+  "codex": 1797653042.262145,
+  "edited": 1797653042.262145
  },
  {
   "title": "'GTA 6', 美 비디오게임 역사상 최대 런칭 매출 경신… 2주 만에 콘솔 1위",
@@ -106371,11 +106393,11 @@
   "video_v": 1
  },
  {
-  "title": "밸브, '스팀 넥스트 페스트' 대체 제3자 데모 이벤트 등록 전면 불허",
+  "title": "밸브, 스팀 넥스트 페스트 취소 이어 외부 대체 행사도 불허",
   "tldr": [
-   "밸브가 2027년 2월 '스팀 넥스트 페스트' 취소 이후 급증한 외부 데모 중심 이벤트 승인을 거절한다고 발표했다.",
-   "기존 빌드 검수 과정의 지연과 적체 현상이 제3자 이벤트에서도 동일하게 발생한다는 점이 불허 이유다.",
-   "향후 스팀 내 제3자 이벤트는 특정 테마나 장르로 명확히 정의된 행사만 참여 요건을 충족하게 된다."
+   "밸브가 2027년 2월 스팀 넥스트 페스트를 취소한 데 이어 외부 주최 대체 행사도 허용하지 않기로 했다.",
+   "체험판을 중심으로 구성한 외부 행사는 변경된 스팀 행사 등록 기준을 충족하지 못한다.",
+   "밸브는 외부 행사 역시 기존의 게임 심사 적체 문제를 반복할 수 있다고 설명했다."
   ],
   "why": "체연된 빌드 검수 문제를 해결하기 위해 데모 위주의 외부 대체 행사 등록까지 전면 차단했다.",
   "body": [
@@ -106390,7 +106412,7 @@
   ],
   "games": [],
   "games_en": [],
-  "hook": "대체 행사도 전면 차단?",
+  "hook": "스팀, 대체 행사도 불허",
   "title_en": "Valve Blocks Third-Party Demo Events Following Next Fest Cancellation",
   "tldr_en": [
    "Valve announced it will not accept third-party demo-focused events following the cancellation of February 2027's Next Fest.",
@@ -106403,7 +106425,8 @@
   "video_q": null,
   "trust": "공식",
   "fixes": [
-   "말한 사람 없는 추측성 서술('스팀 내 대안 마련은 당분간 어려울 전망이다')을 삭제했습니다."
+   "말한 사람 없는 추측성 서술('스팀 내 대안 마련은 당분간 어려울 전망이다')을 삭제했습니다.",
+   "[Codex] 인스타 이슈 선정·사실 확인: 스팀의 게임 심사 적체 해소와 인디 개발사의 신작 홍보 기회 확보가 충돌한다. GTA 6의 미국 매출 기록·중국 방송 금지·AI 제작 발언과 LCK 어워드는 최근 7일 내 동일한 각도로 게시했다."
   ],
   "status": "published",
   "id": "ccd8268c05",
@@ -106443,7 +106466,15 @@
   "written": 1797640936.2907243,
   "img": null,
   "img_v": 2,
-  "video_v": 1
+  "video_v": 1,
+  "ig_body": [
+   "밸브가 2027년 2월 스팀 넥스트 페스트를 취소한 데 이어, 외부 개발사와 단체가 스팀에서 개최하려는 대체 행사도 허용하지 않기로 했습니다.",
+   "스팀 넥스트 페스트는 출시를 앞둔 게임의 체험판을 공개하는 행사로, 인디 개발사들이 신작을 알리는 주요 창구였습니다.",
+   "밸브에 따르면 행사 취소 발표 이후 같은 시기에 체험판 중심 행사를 개최하겠다는 외부 신청이 잇따랐습니다.",
+   "밸브는 외부 행사 역시 넥스트 페스트를 취소하게 만든 게임 심사 적체 문제를 겪게 된다고 설명했습니다. 체험판 자체를 주제로 한 행사는 변경된 등록 기준에 따라 승인하지 않을 방침입니다."
+  ],
+  "codex": 1797653042.2611456,
+  "edited": 1797653042.2611456
  },
  {
   "title": "'더 위쳐 4', 신규 괴물 대거 투입… '천구의 합'으로 기존 괴물 전면 재설계",
