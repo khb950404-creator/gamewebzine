@@ -1,5 +1,5 @@
 {
- "updated": "12.20 15:38",
+ "updated": "12.20 22:10",
  "deals": [
   {
    "appid": 4435490,
@@ -106,10 +106,30 @@
    "best": 42120
   },
   {
+   "appid": 5099290,
+   "name": "Dub Night Live",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/3e685d2a2a8486df03dd001edf581a792597ff5a/header.jpg?t=1797259176",
+   "rank": 4,
+   "discount": 25,
+   "initial": 3300,
+   "final": 2470,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "캐주얼",
+    "인디"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 2470,
+   "best": 2470
+  },
+  {
    "appid": 4530370,
    "name": "Football Manager 27",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1791379324",
-   "rank": 4,
+   "rank": 5,
    "discount": 20,
    "initial": 69800,
    "final": 55840,
@@ -142,51 +162,10 @@
    "best": 55840
   },
   {
-   "appid": 5099290,
-   "name": "Dub Night Live",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/3e685d2a2a8486df03dd001edf581a792597ff5a/header.jpg?t=1797259176",
-   "rank": 5,
-   "discount": 25,
-   "initial": 3300,
-   "final": 2470,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "캐주얼",
-    "인디"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 2470,
-   "best": 2470
-  },
-  {
-   "appid": 2358720,
-   "name": "검은 신화: 오공",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
-   "rank": 6,
-   "discount": 30,
-   "initial": 64800,
-   "final": 45360,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "RPG"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 45360,
-   "best": 45360
-  },
-  {
    "appid": 5684650,
    "name": "DJMAX RESPECT V - V STAGE PACK",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684650/c286be49747004cb4f12cc3f6f3befff53bcf945/header.jpg?t=1797476423",
-   "rank": 7,
+   "rank": 6,
    "discount": 10,
    "initial": 29800,
    "final": 26820,
@@ -210,6 +189,27 @@
    ],
    "ever_low": 26820,
    "best": 22797
+  },
+  {
+   "appid": 2358720,
+   "name": "검은 신화: 오공",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
+   "rank": 7,
+   "discount": 30,
+   "initial": 64800,
+   "final": 45360,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 45360,
+   "best": 45360
   },
   {
    "appid": 3321460,
@@ -247,29 +247,10 @@
    "best": 63840
   },
   {
-   "appid": 1091500,
-   "name": "Cyberpunk 2077",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/26b96fa9c8af43189cbecbbc329ade29d9c9cf3e/header_koreana.jpg?t=1784714077",
-   "rank": 9,
-   "discount": 70,
-   "initial": 66000,
-   "final": 19800,
-   "low": true,
-   "ko": true,
-   "ko_voice": true,
-   "genres": [
-    "RPG"
-   ],
-   "meta": 86,
-   "shops": [],
-   "ever_low": 19353,
-   "best": 19800
-  },
-  {
    "appid": 1086940,
    "name": "Baldur's Gate 3",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
-   "rank": 10,
+   "rank": 9,
    "discount": 35,
    "initial": 66000,
    "final": 42900,
@@ -287,59 +268,29 @@
    "best": 42900
   },
   {
-   "appid": 1174180,
-   "name": "Red Dead Redemption 2",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
-   "rank": 11,
-   "discount": 75,
-   "initial": 73000,
-   "final": 18250,
+   "appid": 1091500,
+   "name": "Cyberpunk 2077",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/26b96fa9c8af43189cbecbbc329ade29d9c9cf3e/header_koreana.jpg?t=1784714077",
+   "rank": 10,
+   "discount": 70,
+   "initial": 66000,
+   "final": 19800,
    "low": true,
    "ko": true,
-   "ko_voice": false,
+   "ko_voice": true,
    "genres": [
-    "액션",
-    "어드벤처"
-   ],
-   "meta": 93,
-   "shops": [],
-   "ever_low": 14700,
-   "best": 18250
-  },
-  {
-   "appid": 3932890,
-   "name": "Escape from Tarkov",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4dd12ea3b00a4f8b67bfd629f3b9abbf8d5cab05/header_alt_assets_2.jpg?t=1785782094",
-   "rank": 12,
-   "discount": 25,
-   "initial": 69500,
-   "final": 52120,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "대규모 멀티플레이어",
     "RPG"
    ],
-   "meta": null,
-   "shops": [
-    {
-     "shop": "Fanatical",
-     "krw": 53750,
-     "cut": 20,
-     "url": "https://itad.link/019a8bee-04bf-73a4-812f-a995c168f7ec/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 46514,
-   "best": 52120
+   "meta": 86,
+   "shops": [],
+   "ever_low": 19353,
+   "best": 19800
   },
   {
    "appid": 2868840,
    "name": "Slay the Spire 2",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1787169309",
-   "rank": 13,
+   "rank": 11,
    "discount": 20,
    "initial": 27000,
    "final": 21600,
@@ -357,10 +308,30 @@
    "best": 21600
   },
   {
+   "appid": 1174180,
+   "name": "Red Dead Redemption 2",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+   "rank": 12,
+   "discount": 75,
+   "initial": 73000,
+   "final": 18250,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처"
+   ],
+   "meta": 93,
+   "shops": [],
+   "ever_low": 14700,
+   "best": 18250
+  },
+  {
    "appid": 1623730,
    "name": "Palworld / 팰월드",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/6912f19c43a95ff5fe514eedd35e68bf12335459/header.jpg?t=1790336367",
-   "rank": 14,
+   "rank": 13,
    "discount": 30,
    "initial": 32000,
    "final": 22400,
@@ -400,96 +371,39 @@
    "best": 22400
   },
   {
-   "appid": 294100,
-   "name": "RimWorld",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/76e0613b8197327299d5dbabb0a7fd7828a689a2/header.jpg?t=1782756789",
-   "rank": 15,
-   "discount": 20,
-   "initial": 37500,
-   "final": 30000,
+   "appid": 3932890,
+   "name": "Escape from Tarkov",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4dd12ea3b00a4f8b67bfd629f3b9abbf8d5cab05/header_alt_assets_2.jpg?t=1785782094",
+   "rank": 14,
+   "discount": 25,
+   "initial": 69500,
+   "final": 52120,
    "low": true,
    "ko": true,
    "ko_voice": false,
    "genres": [
-    "인디",
-    "시뮬레이션",
-    "전략"
-   ],
-   "meta": 87,
-   "shops": [
-    {
-     "shop": "Fanatical",
-     "krw": 34328,
-     "cut": 27,
-     "url": "https://itad.link/018d9386-b9c8-71ea-8724-47f8267acc26/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Humble Store",
-     "krw": 37621,
-     "cut": 20,
-     "url": "https://itad.link/018d9386-b9c8-71ea-8724-47f826af147f/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 29391,
-   "best": 30000
-  },
-  {
-   "appid": 4570720,
-   "name": "드래곤소드 : 어웨이크닝",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570720/96a897e98f4472e656fbe6681191b3066cab6056/header.jpg?t=1797472374",
-   "rank": 16,
-   "discount": 25,
-   "initial": 33000,
-   "final": 24750,
-   "low": true,
-   "ko": true,
-   "ko_voice": true,
-   "genres": [
     "액션",
-    "어드벤처",
+    "대규모 멀티플레이어",
     "RPG"
    ],
    "meta": null,
    "shops": [
     {
-     "shop": "Gamesporium",
-     "krw": 21038,
-     "cut": 36,
-     "url": "https://itad.link/01a12125-3bc2-71de-b11a-c7749f40bf8f/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "PlanetPlay",
-     "krw": 22275,
-     "cut": 32,
-     "url": "https://itad.link/01a1424d-969a-73fe-84ee-b202ab3d936d/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Gamer Thor",
-     "krw": 24758,
-     "cut": 25,
-     "url": "https://itad.link/01a26582-da8b-7074-a0eb-5c709f79764b/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Playsum",
-     "krw": 25682,
-     "cut": 36,
-     "url": "https://itad.link/01a27ee4-8501-73e8-9e27-37cc9a313e02/?app=g6au43",
+     "shop": "Fanatical",
+     "krw": 53750,
+     "cut": 20,
+     "url": "https://itad.link/019a8bee-04bf-73a4-812f-a995c168f7ec/?app=g6au43",
      "cur": "KRW"
     }
    ],
-   "ever_low": 24750,
-   "best": 21038
+   "ever_low": 46514,
+   "best": 52120
   },
   {
    "appid": 553850,
    "name": "HELLDIVERS™ 2",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/2a58d0a6c901e61cc6ad5a7cb488048a1e9f4809/header_koreana.jpg?t=1792487611",
-   "rank": 17,
+   "rank": 15,
    "discount": 25,
    "initial": 44800,
    "final": 33600,
@@ -534,81 +448,31 @@
    "best": 30240
   },
   {
-   "appid": 1771300,
-   "name": "Kingdom Come: Deliverance II",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/header.jpg?t=1777975568",
-   "rank": 18,
-   "discount": 70,
-   "initial": 60800,
-   "final": 18240,
+   "appid": 648800,
+   "name": "Raft",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg?t=1727184011",
+   "rank": 16,
+   "discount": 33,
+   "initial": 21000,
+   "final": 14070,
    "low": true,
    "ko": true,
    "ko_voice": false,
    "genres": [
-    "액션",
     "어드벤처",
-    "RPG"
-   ],
-   "meta": 89,
-   "shops": [
-    {
-     "shop": "WinGameStore",
-     "krw": 23911,
-     "cut": 70,
-     "url": "https://itad.link/019eb2e1-0e36-7218-b1c5-81eb64444b24/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamesPlanet US",
-     "krw": 32245,
-     "cut": 60,
-     "url": "https://itad.link/01917f8a-5580-7008-b63a-ab941ffaba8a/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Humble Store",
-     "krw": 32258,
-     "cut": 60,
-     "url": "https://itad.link/0192587b-6b25-703a-836b-9358c993ddb3/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Dreamgame",
-     "krw": 32967,
-     "cut": 62,
-     "url": "https://itad.link/019efe75-af66-7101-9146-095dbe2b9647/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 18240,
-   "best": 18240
-  },
-  {
-   "appid": 413150,
-   "name": "Stardew Valley",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
-   "rank": 19,
-   "discount": 40,
-   "initial": 16000,
-   "final": 9600,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
     "인디",
-    "RPG",
     "시뮬레이션"
    ],
-   "meta": 89,
+   "meta": null,
    "shops": [],
-   "ever_low": 8000,
-   "best": 9600
+   "ever_low": 14070,
+   "best": 14070
   },
   {
    "appid": 1144200,
    "name": "Ready or Not",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1790846188",
-   "rank": 20,
+   "rank": 17,
    "discount": 60,
    "initial": 53000,
    "final": 21200,
@@ -655,10 +519,52 @@
    "best": 21200
   },
   {
+   "appid": 413150,
+   "name": "Stardew Valley",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+   "rank": 18,
+   "discount": 40,
+   "initial": 16000,
+   "final": 9600,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "인디",
+    "RPG",
+    "시뮬레이션"
+   ],
+   "meta": 89,
+   "shops": [],
+   "ever_low": 8000,
+   "best": 9600
+  },
+  {
+   "appid": 3240220,
+   "name": "Grand Theft Auto V 인핸스드",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782",
+   "rank": 19,
+   "discount": 50,
+   "initial": 36790,
+   "final": 18390,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "레이싱"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 14800,
+   "best": 18390
+  },
+  {
    "appid": 108600,
    "name": "Project Zomboid",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1793224893",
-   "rank": 21,
+   "rank": 20,
    "discount": 33,
    "initial": 26500,
    "final": 17750,
@@ -684,10 +590,146 @@
    "best": 17750
   },
   {
+   "appid": 294100,
+   "name": "RimWorld",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/76e0613b8197327299d5dbabb0a7fd7828a689a2/header.jpg?t=1782756789",
+   "rank": 21,
+   "discount": 20,
+   "initial": 37500,
+   "final": 30000,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "인디",
+    "시뮬레이션",
+    "전략"
+   ],
+   "meta": 87,
+   "shops": [
+    {
+     "shop": "Fanatical",
+     "krw": 34328,
+     "cut": 27,
+     "url": "https://itad.link/018d9386-b9c8-71ea-8724-47f8267acc26/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Humble Store",
+     "krw": 37621,
+     "cut": 20,
+     "url": "https://itad.link/018d9386-b9c8-71ea-8724-47f826af147f/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 29391,
+   "best": 30000
+  },
+  {
+   "appid": 2483190,
+   "name": "Forza Horizon 6",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/bd1e762f4720cb68af365f2e41d002f14dd74fbf/header_alt_assets_5.jpg?t=1791312088",
+   "rank": 22,
+   "discount": 25,
+   "initial": 79800,
+   "final": 59850,
+   "low": true,
+   "ko": true,
+   "ko_voice": true,
+   "genres": [
+    "레이싱",
+    "시뮬레이션",
+    "스포츠"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 59850,
+   "best": 59850
+  },
+  {
+   "appid": 4570720,
+   "name": "드래곤소드 : 어웨이크닝",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570720/96a897e98f4472e656fbe6681191b3066cab6056/header.jpg?t=1797472374",
+   "rank": 23,
+   "discount": 25,
+   "initial": 33000,
+   "final": 24750,
+   "low": true,
+   "ko": true,
+   "ko_voice": true,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "meta": null,
+   "shops": [
+    {
+     "shop": "Gamesporium",
+     "krw": 21038,
+     "cut": 36,
+     "url": "https://itad.link/01a12125-3bc2-71de-b11a-c7749f40bf8f/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "PlanetPlay",
+     "krw": 22275,
+     "cut": 32,
+     "url": "https://itad.link/01a1424d-969a-73fe-84ee-b202ab3d936d/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Gamer Thor",
+     "krw": 24758,
+     "cut": 25,
+     "url": "https://itad.link/01a26582-da8b-7074-a0eb-5c709f79764b/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Playsum",
+     "krw": 25682,
+     "cut": 36,
+     "url": "https://itad.link/01a27ee4-8501-73e8-9e27-37cc9a313e02/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 24750,
+   "best": 21038
+  },
+  {
+   "appid": 1203620,
+   "name": "Enshrouded",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/98ca939f51b39bdd41e0e9198a9ccf8421148770/header_alt_assets_2.jpg?t=1792078032",
+   "rank": 24,
+   "discount": 20,
+   "initial": 42900,
+   "final": 34320,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "meta": null,
+   "shops": [
+    {
+     "shop": "Humble Store",
+     "krw": 42997,
+     "cut": 20,
+     "url": "https://itad.link/01905ab4-e810-72a1-81de-db3017b81b8d/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 23250,
+   "best": 34320
+  },
+  {
    "appid": 2246340,
    "name": "Monster Hunter Wilds",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1787549555",
-   "rank": 22,
+   "rank": 25,
    "discount": 25,
    "initial": 45800,
    "final": 34350,
@@ -710,14 +752,14 @@
     },
     {
      "shop": "GamesPlanet DE",
-     "krw": 39101,
+     "krw": 39083,
      "cut": 32,
      "url": "https://itad.link/01922d13-d759-72ac-a8c3-d38d93ce9a14/?app=g6au43",
      "cur": "KRW"
     },
     {
      "shop": "GamesPlanet FR",
-     "krw": 39101,
+     "krw": 39083,
      "cut": 32,
      "url": "https://itad.link/01922d13-bda2-7016-992f-66955f484e6d/?app=g6au43",
      "cur": "KRW"
@@ -734,31 +776,60 @@
    "best": 34350
   },
   {
-   "appid": 648800,
-   "name": "Raft",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg?t=1727184011",
-   "rank": 23,
-   "discount": 33,
-   "initial": 21000,
-   "final": 14070,
+   "appid": 1771300,
+   "name": "Kingdom Come: Deliverance II",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/header.jpg?t=1777975568",
+   "rank": 26,
+   "discount": 70,
+   "initial": 60800,
+   "final": 18240,
    "low": true,
    "ko": true,
    "ko_voice": false,
    "genres": [
+    "액션",
     "어드벤처",
-    "인디",
-    "시뮬레이션"
+    "RPG"
    ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 14070,
-   "best": 14070
+   "meta": 89,
+   "shops": [
+    {
+     "shop": "WinGameStore",
+     "krw": 23911,
+     "cut": 70,
+     "url": "https://itad.link/019eb2e1-0e36-7218-b1c5-81eb64444b24/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet US",
+     "krw": 32245,
+     "cut": 60,
+     "url": "https://itad.link/01917f8a-5580-7008-b63a-ab941ffaba8a/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Humble Store",
+     "krw": 32258,
+     "cut": 60,
+     "url": "https://itad.link/0192587b-6b25-703a-836b-9358c993ddb3/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Dreamgame",
+     "krw": 32967,
+     "cut": 62,
+     "url": "https://itad.link/019efe75-af66-7101-9146-095dbe2b9647/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 18240,
+   "best": 18240
   },
   {
    "appid": 1903340,
    "name": "클레르 옵스퀴르: 33 원정대",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1782830877",
-   "rank": 24,
+   "rank": 27,
    "discount": 30,
    "initial": 54800,
    "final": 38360,
@@ -804,93 +875,10 @@
    "best": 38360
   },
   {
-   "appid": 3240220,
-   "name": "Grand Theft Auto V 인핸스드",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_koreana.jpg?t=1781187782",
-   "rank": 25,
-   "discount": 50,
-   "initial": 36790,
-   "final": 18390,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "레이싱"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 14800,
-   "best": 18390
-  },
-  {
-   "appid": 2483190,
-   "name": "Forza Horizon 6",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/bd1e762f4720cb68af365f2e41d002f14dd74fbf/header_alt_assets_5.jpg?t=1791312088",
-   "rank": 26,
-   "discount": 25,
-   "initial": 79800,
-   "final": 59850,
-   "low": true,
-   "ko": true,
-   "ko_voice": true,
-   "genres": [
-    "레이싱",
-    "시뮬레이션",
-    "스포츠"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 59850,
-   "best": 59850
-  },
-  {
-   "appid": 814380,
-   "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-   "rank": 27,
-   "discount": 50,
-   "initial": 75000,
-   "final": 37500,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처"
-   ],
-   "meta": 88,
-   "shops": [],
-   "ever_low": 37500,
-   "best": 37500
-  },
-  {
-   "appid": 1371980,
-   "name": "노 레스트 포 더 위키드",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/331de7e745f43867f0a220339153ac6019822ea4/header.jpg?t=1789377119",
-   "rank": 28,
-   "discount": 30,
-   "initial": 42000,
-   "final": 29400,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "RPG"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 25200,
-   "best": 29400
-  },
-  {
    "appid": 2651280,
    "name": "마블 스파이더맨 2",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/header.jpg?t=1763569811",
-   "rank": 29,
+   "rank": 28,
    "discount": 33,
    "initial": 62800,
    "final": 42080,
@@ -936,101 +924,101 @@
    "best": 37868
   },
   {
-   "appid": 4080220,
-   "name": "EA SPORTS FC™ 27",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1790973254",
-   "rank": 30,
-   "discount": 60,
-   "initial": 80000,
-   "final": 32000,
-   "low": true,
-   "ko": true,
-   "ko_voice": true,
-   "genres": [
-    "시뮬레이션",
-    "스포츠"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 32000,
-   "best": 32000
-  },
-  {
-   "appid": 1203620,
-   "name": "Enshrouded",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/98ca939f51b39bdd41e0e9198a9ccf8421148770/header_alt_assets_2.jpg?t=1792078032",
-   "rank": 31,
-   "discount": 20,
-   "initial": 42900,
-   "final": 34320,
+   "appid": 1371980,
+   "name": "노 레스트 포 더 위키드",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1371980/331de7e745f43867f0a220339153ac6019822ea4/header.jpg?t=1789377119",
+   "rank": 29,
+   "discount": 30,
+   "initial": 42000,
+   "final": 29400,
    "low": true,
    "ko": true,
    "ko_voice": false,
    "genres": [
     "액션",
     "어드벤처",
-    "인디"
+    "RPG"
    ],
    "meta": null,
-   "shops": [
-    {
-     "shop": "Humble Store",
-     "krw": 42997,
-     "cut": 20,
-     "url": "https://itad.link/01905ab4-e810-72a1-81de-db3017b81b8d/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 23250,
-   "best": 34320
+   "shops": [],
+   "ever_low": 25200,
+   "best": 29400
   },
   {
-   "appid": 2622380,
-   "name": "ELDEN RING 밤의 통치자",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/header.jpg?t=1791488960",
-   "rank": 32,
-   "discount": 30,
-   "initial": 49800,
-   "final": 34860,
+   "appid": 3489700,
+   "name": "스텔라 블레이드™",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3489700/header_koreana.jpg?t=1776466244",
+   "rank": 30,
+   "discount": 33,
+   "initial": 62800,
+   "final": 42080,
    "low": true,
    "ko": true,
-   "ko_voice": false,
+   "ko_voice": true,
    "genres": [
     "액션",
+    "어드벤처",
     "RPG"
    ],
    "meta": null,
    "shops": [
     {
+     "shop": "GamersGate",
+     "krw": 37868,
+     "cut": 40,
+     "url": "https://itad.link/01971744-2ac5-7213-b56b-45d5c1d4dfa4/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GreenManGaming",
+     "krw": 42100,
+     "cut": 33,
+     "url": "https://itad.link/0195056c-89d1-70de-a053-a5f5fc7e6de7/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "JoyBuggy",
+     "krw": 42863,
+     "cut": 33,
+     "url": "https://itad.link/01a1f922-f9e1-730a-9e25-91ce3aea1b47/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
      "shop": "GameBillet",
-     "krw": 32675,
-     "cut": 39,
-     "url": "https://itad.link/0195014b-53ab-729f-9d19-86e0766b8fdc/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Humble Store",
-     "krw": 51734,
-     "cut": 30,
-     "url": "https://itad.link/01954386-f133-7097-ae3f-b4088604e7f2/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Humble Store",
-     "krw": 53750,
-     "cut": 0,
-     "url": "https://itad.link/01954386-f132-73ee-a04b-4d010f43bbc5/?app=g6au43",
+     "krw": 48562,
+     "cut": 40,
+     "url": "https://itad.link/019716b1-cf01-72e6-97c8-1eaf5f38540c/?app=g6au43",
      "cur": "KRW"
     }
    ],
-   "ever_low": 32631,
-   "best": 32675
+   "ever_low": 42070,
+   "best": 37868
+  },
+  {
+   "appid": 814380,
+   "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+   "rank": 31,
+   "discount": 50,
+   "initial": 75000,
+   "final": 37500,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처"
+   ],
+   "meta": 88,
+   "shops": [],
+   "ever_low": 37500,
+   "best": 37500
   },
   {
    "appid": 227300,
    "name": "Euro Truck Simulator 2",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/d3c44cfff95e8223687121b05c80e594d35c4c53/header_alt_assets_9.jpg?t=1792055307",
-   "rank": 33,
+   "rank": 32,
    "discount": 75,
    "initial": 27000,
    "final": 6750,
@@ -1069,23 +1057,74 @@
    "best": 6750
   },
   {
-   "appid": 2138330,
-   "name": "사이버펑크 2077: 팬텀 리버티",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/1c4bb324f2f9fb9719da6fa3c393cc413e8db95f/header_koreana.jpg?t=1784713876",
-   "rank": 34,
-   "discount": 40,
-   "initial": 34900,
-   "final": 20940,
+   "appid": 4080220,
+   "name": "EA SPORTS FC™ 27",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1790973254",
+   "rank": 33,
+   "discount": 60,
+   "initial": 80000,
+   "final": 32000,
    "low": true,
    "ko": true,
    "ko_voice": true,
    "genres": [
-    "RPG"
+    "시뮬레이션",
+    "스포츠"
    ],
    "meta": null,
    "shops": [],
-   "ever_low": 20462,
-   "best": 20940
+   "ever_low": 32000,
+   "best": 32000
+  },
+  {
+   "appid": 1621690,
+   "name": "Core Keeper",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/4d3798fbb307f52d9e11ed5b5f665779097b2f55/header_alt_assets_12.jpg?t=1791454740",
+   "rank": 34,
+   "discount": 40,
+   "initial": 21500,
+   "final": 12900,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "meta": 86,
+   "shops": [
+    {
+     "shop": "GreenManGaming",
+     "krw": 10100,
+     "cut": 53,
+     "url": "https://itad.link/018d9386-425a-71b0-833e-c4346aab2ae3/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Gamesporium",
+     "krw": 10965,
+     "cut": 49,
+     "url": "https://itad.link/01a12fdc-54c3-7012-a27a-f847119e3f43/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GameBillet",
+     "krw": 11707,
+     "cut": 56,
+     "url": "https://itad.link/018d9386-425b-703f-89dd-43759727bb3e/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "IndieGala Store",
+     "krw": 12070,
+     "cut": 55,
+     "url": "https://itad.link/018d9584-f090-731e-8a44-2020fab92b1c/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 9800,
+   "best": 10100
   },
   {
    "appid": 1868140,
@@ -1138,59 +1177,174 @@
    "best": 9395
   },
   {
-   "appid": 394360,
-   "name": "Hearts of Iron IV",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1794491980",
+   "appid": 3357650,
+   "name": "PRAGMATA",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
    "rank": 36,
-   "discount": 70,
-   "initial": 55000,
-   "final": 16500,
+   "discount": 34,
+   "initial": 69800,
+   "final": 46070,
+   "low": true,
+   "ko": true,
+   "ko_voice": true,
+   "genres": [
+    "액션",
+    "어드벤처"
+   ],
+   "meta": null,
+   "shops": [
+    {
+     "shop": "Humble Store",
+     "krw": 53213,
+     "cut": 34,
+     "url": "https://itad.link/019b288e-55b8-70bb-b028-8e83eb5ecfe3/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GameBillet",
+     "krw": 80632,
+     "cut": 0,
+     "url": "https://itad.link/019b14b4-a0ae-7094-8c07-274e764c0726/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 45508,
+   "best": 46070
+  },
+  {
+   "appid": 2436940,
+   "name": "세피리아",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/cb7dc6f4ed2f0012eb557365966be9b69815f7ae/header.jpg?t=1795155791",
+   "rank": 37,
+   "discount": 25,
+   "initial": 19000,
+   "final": 14250,
    "low": true,
    "ko": true,
    "ko_voice": false,
    "genres": [
-    "시뮬레이션",
-    "전략"
+    "액션",
+    "어드벤처",
+    "인디"
    ],
-   "meta": 83,
+   "meta": null,
+   "shops": [],
+   "ever_low": 9900,
+   "best": 14250
+  },
+  {
+   "appid": 381210,
+   "name": "Dead by Daylight",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/23fed9f741423413769ad1617e41519d1a466cdc/header_alt_assets_10.jpg?t=1791302579",
+   "rank": 38,
+   "discount": 60,
+   "initial": 21500,
+   "final": 8600,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션"
+   ],
+   "meta": null,
    "shops": [
     {
+     "shop": "GreenManGaming",
+     "krw": 8600,
+     "cut": 60,
+     "url": "https://itad.link/018d9386-4927-706d-905d-8e17fdee4181/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
      "shop": "GameBillet",
-     "krw": 17083,
-     "cut": 75,
-     "url": "https://itad.link/018d9386-7215-71a1-86f9-633959e0d0f9/?app=g6au43",
+     "krw": 9073,
+     "cut": 66,
+     "url": "https://itad.link/0197f5cc-c01a-7156-aa12-dd53c5f56ae2/?app=g6au43",
      "cur": "KRW"
     },
     {
      "shop": "PlanetPlay",
-     "krw": 17981,
-     "cut": 73,
-     "url": "https://itad.link/019ae7ca-ec09-71f8-ac8b-8dae9bf43a31/?app=g6au43",
+     "krw": 9587,
+     "cut": 64,
+     "url": "https://itad.link/019a9a8a-9b55-7099-a229-13b515781e86/?app=g6au43",
      "cur": "KRW"
     },
     {
-     "shop": "GamersGate",
-     "krw": 18158,
-     "cut": 73,
-     "url": "https://itad.link/018d9386-7215-71a1-86f9-633954bdd37d/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Fanatical",
-     "krw": 18804,
-     "cut": 72,
-     "url": "https://itad.link/018d9386-7212-7169-9002-cb809c46e0ac/?app=g6au43",
+     "shop": "Gamer Thor",
+     "krw": 9678,
+     "cut": 64,
+     "url": "https://itad.link/01a26582-d749-73ec-b7db-0b1a2bc1699d/?app=g6au43",
      "cur": "KRW"
     }
    ],
-   "ever_low": 11000,
-   "best": 16500
+   "ever_low": 7520,
+   "best": 8600
+  },
+  {
+   "appid": 2138330,
+   "name": "사이버펑크 2077: 팬텀 리버티",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/1c4bb324f2f9fb9719da6fa3c393cc413e8db95f/header_koreana.jpg?t=1784713876",
+   "rank": 39,
+   "discount": 40,
+   "initial": 34900,
+   "final": 20940,
+   "low": true,
+   "ko": true,
+   "ko_voice": true,
+   "genres": [
+    "RPG"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 20462,
+   "best": 20940
+  },
+  {
+   "appid": 1477590,
+   "name": "EZ2ON REBOOT : R",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477590/086013aa26296d382101d15acd8ec2208212ab6c/header.jpg?t=1781689101",
+   "rank": 40,
+   "discount": 50,
+   "initial": 44800,
+   "final": 22400,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "캐주얼",
+    "스포츠"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 22400,
+   "best": 22400
+  },
+  {
+   "appid": 1426210,
+   "name": "It Takes Two",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_koreana.jpg?t=1777395376",
+   "rank": 41,
+   "discount": 80,
+   "initial": 44000,
+   "final": 8800,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처"
+   ],
+   "meta": 89,
+   "shops": [],
+   "ever_low": 8800,
+   "best": 8800
   },
   {
    "appid": 2322010,
    "name": "갓 오브 워 라그나로크",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
-   "rank": 37,
+   "rank": 42,
    "discount": 40,
    "initial": 62800,
    "final": 37680,
@@ -1237,207 +1391,59 @@
    "best": 33912
   },
   {
-   "appid": 3357650,
-   "name": "PRAGMATA",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
-   "rank": 38,
-   "discount": 34,
-   "initial": 69800,
-   "final": 46070,
+   "appid": 394360,
+   "name": "Hearts of Iron IV",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1794491980",
+   "rank": 43,
+   "discount": 70,
+   "initial": 55000,
+   "final": 16500,
    "low": true,
    "ko": true,
-   "ko_voice": true,
+   "ko_voice": false,
    "genres": [
-    "액션",
-    "어드벤처"
+    "시뮬레이션",
+    "전략"
    ],
-   "meta": null,
+   "meta": 83,
    "shops": [
     {
-     "shop": "Humble Store",
-     "krw": 53213,
-     "cut": 34,
-     "url": "https://itad.link/019b288e-55b8-70bb-b028-8e83eb5ecfe3/?app=g6au43",
+     "shop": "GameBillet",
+     "krw": 17083,
+     "cut": 75,
+     "url": "https://itad.link/018d9386-7215-71a1-86f9-633959e0d0f9/?app=g6au43",
      "cur": "KRW"
     },
     {
-     "shop": "GameBillet",
-     "krw": 80632,
-     "cut": 0,
-     "url": "https://itad.link/019b14b4-a0ae-7094-8c07-274e764c0726/?app=g6au43",
+     "shop": "PlanetPlay",
+     "krw": 17981,
+     "cut": 73,
+     "url": "https://itad.link/019ae7ca-ec09-71f8-ac8b-8dae9bf43a31/?app=g6au43",
      "cur": "KRW"
-    }
-   ],
-   "ever_low": 45508,
-   "best": 46070
-  },
-  {
-   "appid": 3489700,
-   "name": "스텔라 블레이드™",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3489700/header_koreana.jpg?t=1776466244",
-   "rank": 39,
-   "discount": 33,
-   "initial": 62800,
-   "final": 42080,
-   "low": true,
-   "ko": true,
-   "ko_voice": true,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "RPG"
-   ],
-   "meta": null,
-   "shops": [
+    },
     {
      "shop": "GamersGate",
-     "krw": 37868,
-     "cut": 40,
-     "url": "https://itad.link/01971744-2ac5-7213-b56b-45d5c1d4dfa4/?app=g6au43",
+     "krw": 18158,
+     "cut": 73,
+     "url": "https://itad.link/018d9386-7215-71a1-86f9-633954bdd37d/?app=g6au43",
      "cur": "KRW"
     },
     {
-     "shop": "GreenManGaming",
-     "krw": 42100,
-     "cut": 33,
-     "url": "https://itad.link/0195056c-89d1-70de-a053-a5f5fc7e6de7/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "JoyBuggy",
-     "krw": 42863,
-     "cut": 33,
-     "url": "https://itad.link/01a1f922-f9e1-730a-9e25-91ce3aea1b47/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GameBillet",
-     "krw": 48562,
-     "cut": 40,
-     "url": "https://itad.link/019716b1-cf01-72e6-97c8-1eaf5f38540c/?app=g6au43",
+     "shop": "Fanatical",
+     "krw": 18804,
+     "cut": 72,
+     "url": "https://itad.link/018d9386-7212-7169-9002-cb809c46e0ac/?app=g6au43",
      "cur": "KRW"
     }
    ],
-   "ever_low": 42070,
-   "best": 37868
-  },
-  {
-   "appid": 1621690,
-   "name": "Core Keeper",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/4d3798fbb307f52d9e11ed5b5f665779097b2f55/header_alt_assets_12.jpg?t=1791454740",
-   "rank": 40,
-   "discount": 40,
-   "initial": 21500,
-   "final": 12900,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "인디"
-   ],
-   "meta": 86,
-   "shops": [
-    {
-     "shop": "GreenManGaming",
-     "krw": 10100,
-     "cut": 53,
-     "url": "https://itad.link/018d9386-425a-71b0-833e-c4346aab2ae3/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Gamesporium",
-     "krw": 10965,
-     "cut": 49,
-     "url": "https://itad.link/01a12fdc-54c3-7012-a27a-f847119e3f43/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GameBillet",
-     "krw": 11707,
-     "cut": 56,
-     "url": "https://itad.link/018d9386-425b-703f-89dd-43759727bb3e/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "IndieGala Store",
-     "krw": 12070,
-     "cut": 55,
-     "url": "https://itad.link/018d9584-f090-731e-8a44-2020fab92b1c/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 9800,
-   "best": 10100
-  },
-  {
-   "appid": 2436940,
-   "name": "세피리아",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/cb7dc6f4ed2f0012eb557365966be9b69815f7ae/header.jpg?t=1795155791",
-   "rank": 41,
-   "discount": 25,
-   "initial": 19000,
-   "final": 14250,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "인디"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 9900,
-   "best": 14250
-  },
-  {
-   "appid": 2288340,
-   "name": "에이스 컴뱃 8: 시브의 날개 (ACE COMBAT 8: WINGS OF THEVE)",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1791286652",
-   "rank": 42,
-   "discount": 30,
-   "initial": 89800,
-   "final": 62860,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션"
-   ],
-   "meta": null,
-   "shops": [
-    {
-     "shop": "GameBillet",
-     "krw": 57245,
-     "cut": 39,
-     "url": "https://itad.link/019e8e2e-d44d-73c6-971f-d7cafcf8b08e/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamesPlanet US",
-     "krw": 59127,
-     "cut": 37,
-     "url": "https://itad.link/019e8c64-f150-7253-89fd-f7f7fb744b04/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Humble Store",
-     "krw": 65847,
-     "cut": 30,
-     "url": "https://itad.link/019faf9f-ff5e-72dd-a03d-8f873bfe6704/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 57168,
-   "best": 57245
+   "ever_low": 11000,
+   "best": 16500
   },
   {
    "appid": 2001120,
    "name": "Split Fiction",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg?t=1763484567",
-   "rank": 43,
+   "rank": 44,
    "discount": 40,
    "initial": 56000,
    "final": 33600,
@@ -1454,100 +1460,52 @@
    "best": 33600
   },
   {
-   "appid": 381210,
-   "name": "Dead by Daylight",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/23fed9f741423413769ad1617e41519d1a466cdc/header_alt_assets_10.jpg?t=1791302579",
-   "rank": 44,
-   "discount": 60,
-   "initial": 21500,
-   "final": 8600,
+   "appid": 2622380,
+   "name": "ELDEN RING 밤의 통치자",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/header.jpg?t=1791488960",
+   "rank": 45,
+   "discount": 30,
+   "initial": 49800,
+   "final": 34860,
    "low": true,
    "ko": true,
    "ko_voice": false,
    "genres": [
-    "액션"
+    "액션",
+    "RPG"
    ],
    "meta": null,
    "shops": [
     {
-     "shop": "GreenManGaming",
-     "krw": 8600,
-     "cut": 60,
-     "url": "https://itad.link/018d9386-4927-706d-905d-8e17fdee4181/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
      "shop": "GameBillet",
-     "krw": 9073,
-     "cut": 66,
-     "url": "https://itad.link/0197f5cc-c01a-7156-aa12-dd53c5f56ae2/?app=g6au43",
+     "krw": 32675,
+     "cut": 39,
+     "url": "https://itad.link/0195014b-53ab-729f-9d19-86e0766b8fdc/?app=g6au43",
      "cur": "KRW"
     },
     {
-     "shop": "PlanetPlay",
-     "krw": 9587,
-     "cut": 64,
-     "url": "https://itad.link/019a9a8a-9b55-7099-a229-13b515781e86/?app=g6au43",
+     "shop": "Humble Store",
+     "krw": 51734,
+     "cut": 30,
+     "url": "https://itad.link/01954386-f133-7097-ae3f-b4088604e7f2/?app=g6au43",
      "cur": "KRW"
     },
     {
-     "shop": "Gamer Thor",
-     "krw": 9678,
-     "cut": 64,
-     "url": "https://itad.link/01a26582-d749-73ec-b7db-0b1a2bc1699d/?app=g6au43",
+     "shop": "Humble Store",
+     "krw": 53750,
+     "cut": 0,
+     "url": "https://itad.link/01954386-f132-73ee-a04b-4d010f43bbc5/?app=g6au43",
      "cur": "KRW"
     }
    ],
-   "ever_low": 7520,
-   "best": 8600
-  },
-  {
-   "appid": 1477590,
-   "name": "EZ2ON REBOOT : R",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477590/086013aa26296d382101d15acd8ec2208212ab6c/header.jpg?t=1781689101",
-   "rank": 45,
-   "discount": 50,
-   "initial": 44800,
-   "final": 22400,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "캐주얼",
-    "스포츠"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 22400,
-   "best": 22400
-  },
-  {
-   "appid": 1145350,
-   "name": "Hades II",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/91ac334a2c137d08968ccc0bc474a02579602100/header.jpg?t=1779901265",
-   "rank": 46,
-   "discount": 40,
-   "initial": 32000,
-   "final": 19200,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "인디",
-    "RPG"
-   ],
-   "meta": 94,
-   "shops": [],
-   "ever_low": 19200,
-   "best": 19200
+   "ever_low": 32631,
+   "best": 32675
   },
   {
    "appid": 1817070,
    "name": "Marvel’s Spider-Man Remastered",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
-   "rank": 47,
+   "rank": 46,
    "discount": 60,
    "initial": 62800,
    "final": 25120,
@@ -1594,115 +1552,92 @@
    "best": 22608
   },
   {
-   "appid": 3764200,
-   "name": "BIOHAZARD requiem",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/46a28870620bab1c2bc4de903bdcbcf4e423c58b/header_koreana.jpg?t=1779840172",
-   "rank": 48,
-   "discount": 43,
-   "initial": 79800,
-   "final": 45490,
+   "appid": 3241660,
+   "name": "R.E.P.O.",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/1ea445e044a2d5b09cfa8291350b63ebed6e5741/header.jpg?t=1791817973",
+   "rank": 47,
+   "discount": 35,
+   "initial": 10700,
+   "final": 6950,
    "low": true,
-   "ko": true,
+   "ko": false,
    "ko_voice": false,
    "genres": [
     "액션",
-    "어드벤처"
+    "앞서 해보기"
    ],
-   "meta": 92,
-   "shops": [
-    {
-     "shop": "Humble Store",
-     "krw": 53616,
-     "cut": 43,
-     "url": "https://itad.link/019a366b-a64e-72bd-b98a-8f5ec103728f/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GameBillet",
-     "krw": 94073,
-     "cut": 0,
-     "url": "https://itad.link/019a7398-9936-736c-85c7-166f3490b29c/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 45480,
-   "best": 45490
-  },
-  {
-   "appid": 1426210,
-   "name": "It Takes Two",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_koreana.jpg?t=1777395376",
-   "rank": 49,
-   "discount": 80,
-   "initial": 44000,
-   "final": 8800,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처"
-   ],
-   "meta": 89,
+   "meta": null,
    "shops": [],
-   "ever_low": 8800,
-   "best": 8800
+   "ever_low": 6950,
+   "best": 6950
   },
   {
-   "appid": 1158310,
-   "name": "Crusader Kings III",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/c218ce511565fb3db082fc2ab438f9d5beadc6bc/header_alt_assets_13_koreana.jpg?t=1791471575",
-   "rank": 50,
-   "discount": 70,
-   "initial": 55000,
-   "final": 16500,
+   "appid": 2288340,
+   "name": "에이스 컴뱃 8: 시브의 날개 (ACE COMBAT 8: WINGS OF THEVE)",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1791286652",
+   "rank": 48,
+   "discount": 30,
+   "initial": 89800,
+   "final": 62860,
    "low": true,
    "ko": true,
    "ko_voice": false,
    "genres": [
-    "RPG",
-    "시뮬레이션",
-    "전략"
+    "액션"
    ],
-   "meta": 91,
+   "meta": null,
    "shops": [
     {
      "shop": "GameBillet",
-     "krw": 17083,
-     "cut": 75,
-     "url": "https://itad.link/018d9386-448e-7241-9acb-20dbb4f8a70d/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "PlanetPlay",
-     "krw": 17981,
-     "cut": 73,
-     "url": "https://itad.link/019ae7ca-eb3e-7125-9c87-e743d091da7c/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Fanatical",
-     "krw": 18804,
-     "cut": 72,
-     "url": "https://itad.link/018d9386-448e-7241-9acb-20dbb95512de/?app=g6au43",
+     "krw": 57245,
+     "cut": 39,
+     "url": "https://itad.link/019e8e2e-d44d-73c6-971f-d7cafcf8b08e/?app=g6au43",
      "cur": "KRW"
     },
     {
      "shop": "GamesPlanet US",
-     "krw": 19167,
-     "cut": 71,
-     "url": "https://itad.link/018d9386-448e-7241-9acb-20db9e9a050f/?app=g6au43",
+     "krw": 59127,
+     "cut": 37,
+     "url": "https://itad.link/019e8c64-f150-7253-89fd-f7f7fb744b04/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Humble Store",
+     "krw": 65847,
+     "cut": 30,
+     "url": "https://itad.link/019faf9f-ff5e-72dd-a03d-8f873bfe6704/?app=g6au43",
      "cur": "KRW"
     }
    ],
-   "ever_low": 16500,
-   "best": 16500
+   "ever_low": 57168,
+   "best": 57245
+  },
+  {
+   "appid": 1145350,
+   "name": "Hades II",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/91ac334a2c137d08968ccc0bc474a02579602100/header.jpg?t=1779901265",
+   "rank": 49,
+   "discount": 40,
+   "initial": 32000,
+   "final": 19200,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "인디",
+    "RPG"
+   ],
+   "meta": 94,
+   "shops": [],
+   "ever_low": 19200,
+   "best": 19200
   },
   {
    "appid": 4001890,
    "name": "낚시 방법",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1792508550",
-   "rank": 51,
+   "rank": 50,
    "discount": 38,
    "initial": 8400,
    "final": 5210,
@@ -1720,516 +1655,10 @@
    "best": 5210
   },
   {
-   "appid": 5266240,
-   "name": "Potato Please",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266240/e289442aa6b3756109bc65b427556ea538efb849/header.jpg?t=1793717995",
-   "rank": 52,
-   "discount": 10,
-   "initial": 11000,
-   "final": 9900,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "캐주얼",
-    "인디",
-    "시뮬레이션"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 9900,
-   "best": 9900
-  },
-  {
-   "appid": 949230,
-   "name": "Cities: Skylines II",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/0e2be17432f758217c3b58feb293777e54e75f25/header_alt_assets_9_koreana.jpg?t=1794506466",
-   "rank": 53,
-   "discount": 30,
-   "initial": 55000,
-   "final": 38500,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "시뮬레이션"
-   ],
-   "meta": null,
-   "shops": [
-    {
-     "shop": "GameBillet",
-     "krw": 39919,
-     "cut": 41,
-     "url": "https://itad.link/018d9386-3dc3-7000-8a67-ab0e050a6bc4/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "PlanetPlay",
-     "krw": 41957,
-     "cut": 37,
-     "url": "https://itad.link/019ae793-4c0e-72d4-9615-27417c619157/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamersGate",
-     "krw": 42357,
-     "cut": 37,
-     "url": "https://itad.link/018d9386-3dc3-7000-8a67-ab0e03cb97d5/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Fanatical",
-     "krw": 42997,
-     "cut": 36,
-     "url": "https://itad.link/018d9386-3dc3-7000-8a67-ab0e0ffca516/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 38500,
-   "best": 38500
-  },
-  {
-   "appid": 990080,
-   "name": "호그와트 레거시",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
-   "rank": 54,
-   "discount": 90,
-   "initial": 79800,
-   "final": 7980,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "RPG"
-   ],
-   "meta": 83,
-   "shops": [
-    {
-     "shop": "GameBillet",
-     "krw": 6640,
-     "cut": 92,
-     "url": "https://itad.link/018d9386-759a-73d4-80de-6b945cbc4320/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GreenManGaming",
-     "krw": 7100,
-     "cut": 91,
-     "url": "https://itad.link/018d9386-759a-73d4-80de-6b9452d3f3b2/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "IndieGala Store",
-     "krw": 7110,
-     "cut": 91,
-     "url": "https://itad.link/018d9587-898f-718b-81d0-16845a2d6ee6/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "PlanetPlay",
-     "krw": 7182,
-     "cut": 91,
-     "url": "https://itad.link/01a12887-e585-70f2-9c66-1154f40be1be/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 6400,
-   "best": 6640
-  },
-  {
-   "appid": 3768760,
-   "name": "007 퍼스트 라이트",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/c5b553fd05ba41aefa6daeddac95849a10c93022/header_alt_assets_4.jpg?t=1791886607",
-   "rank": 55,
-   "discount": 50,
-   "initial": 79000,
-   "final": 39500,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처"
-   ],
-   "meta": 84,
-   "shops": [
-    {
-     "shop": "GamersGate",
-     "krw": 71100,
-     "cut": 10,
-     "url": "https://itad.link/019ac499-b264-718c-9750-c340c10cd864/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "IndieGala Store",
-     "krw": 94073,
-     "cut": 0,
-     "url": "https://itad.link/019ae520-7b43-7256-abe5-859c6b9c4bcb/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 39500,
-   "best": 39500
-  },
-  {
-   "appid": 289070,
-   "name": "Sid Meier’s Civilization® VI",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg?t=1792718069",
-   "rank": 56,
-   "discount": 90,
-   "initial": 65000,
-   "final": 6500,
-   "low": true,
-   "ko": true,
-   "ko_voice": true,
-   "genres": [
-    "전략"
-   ],
-   "meta": 88,
-   "shops": [
-    {
-     "shop": "GamersGate",
-     "krw": 5850,
-     "cut": 91,
-     "url": "https://itad.link/018d9386-c7ec-733e-9a3a-4e4f07cda6a6/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GreenManGaming",
-     "krw": 6500,
-     "cut": 90,
-     "url": "https://itad.link/018d9386-c7eb-73ea-8d79-fdcc1c2fe291/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GameBillet",
-     "krw": 6788,
-     "cut": 92,
-     "url": "https://itad.link/018d9386-c7ec-733e-9a3a-4e4f1062a7ab/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Fanatical",
-     "krw": 6841,
-     "cut": 92,
-     "url": "https://itad.link/01a1547a-b978-72b2-b9e3-e30a0a017629/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 2860,
-   "best": 5850
-  },
-  {
-   "appid": 2161700,
-   "name": "페르소나3 리로드",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg?t=1764776430",
-   "rank": 57,
-   "discount": 70,
-   "initial": 69800,
-   "final": 20940,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "어드벤처",
-    "RPG",
-    "전략"
-   ],
-   "meta": 89,
-   "shops": [
-    {
-     "shop": "GameBillet",
-     "krw": 20995,
-     "cut": 74,
-     "url": "https://itad.link/018d9386-ab69-7259-a00d-8e369e32e2d5/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Humble Store",
-     "krw": 24194,
-     "cut": 70,
-     "url": "https://itad.link/018d9386-ab69-7259-a00d-8e36992e9dd7/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Humble Store",
-     "krw": 28226,
-     "cut": 70,
-     "url": "https://itad.link/018d9386-ab69-7259-a00d-8e36ae7f3ab5/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Humble Store",
-     "krw": 36290,
-     "cut": 70,
-     "url": "https://itad.link/018d9386-ab6a-7327-ad4b-eb25cd38ee75/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 20940,
-   "best": 20940
-  },
-  {
-   "appid": 261550,
-   "name": "Mount & Blade II: Bannerlord",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1764252300",
-   "rank": 58,
-   "discount": 60,
-   "initial": 60000,
-   "final": 24000,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "인디",
-    "RPG"
-   ],
-   "meta": 77,
-   "shops": [
-    {
-     "shop": "Gamesporium",
-     "krw": 20400,
-     "cut": 66,
-     "url": "https://itad.link/01a27406-d7fb-728b-a989-9f4ceffa5d11/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamersGate",
-     "krw": 21600,
-     "cut": 64,
-     "url": "https://itad.link/018d9386-9bd1-7021-a7b9-e408e90ecf32/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GameBillet",
-     "krw": 22791,
-     "cut": 66,
-     "url": "https://itad.link/019a1188-4c3b-739f-bb99-d4e90cf1efc1/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "PlanetPlay",
-     "krw": 23975,
-     "cut": 64,
-     "url": "https://itad.link/019a0f5a-050b-714a-8f77-5098d5952527/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 15725,
-   "best": 20400
-  },
-  {
-   "appid": 1888160,
-   "name": "아머드 코어 VI 루비콘의 화염",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
-   "rank": 59,
-   "discount": 50,
-   "initial": 69800,
-   "final": 34900,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션"
-   ],
-   "meta": 86,
-   "shops": [
-    {
-     "shop": "GameBillet",
-     "krw": 35027,
-     "cut": 57,
-     "url": "https://itad.link/018d9386-267b-71c7-aa47-478076fad524/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamesPlanet US",
-     "krw": 36667,
-     "cut": 55,
-     "url": "https://itad.link/018d9386-267b-71c7-aa47-47807532b6d6/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamesPlanet FR",
-     "krw": 39101,
-     "cut": 55,
-     "url": "https://itad.link/018d9386-267b-71c7-aa47-4780749c58cc/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamesPlanet DE",
-     "krw": 39101,
-     "cut": 55,
-     "url": "https://itad.link/018d9386-267b-71c7-aa47-478073a53998/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 34900,
-   "best": 34900
-  },
-  {
-   "appid": 4225980,
-   "name": "하늘의 궤적 the 2nd",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/bbb125533001618ca3cc9f3d1f56041a50411b3d/header_koreana.jpg?t=1790979567",
-   "rank": 60,
-   "discount": 20,
-   "initial": 85900,
-   "final": 68720,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "RPG"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 68720,
-   "best": 68720
-  },
-  {
-   "appid": 2988580,
-   "name": "용과 같이0 맹세의 장소 Director's Cut",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988580/f00efe7eeaf39fe5a09afc003853daa0e251aaaa/header_koreana.jpg?t=1783041339",
-   "rank": 61,
-   "discount": 60,
-   "initial": 54800,
-   "final": 21920,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "RPG"
-   ],
-   "meta": null,
-   "shops": [
-    {
-     "shop": "GameBillet",
-     "krw": 23333,
-     "cut": 65,
-     "url": "https://itad.link/019afef6-5166-70f0-a4b0-0bc640d98d5a/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Humble Store",
-     "krw": 26882,
-     "cut": 60,
-     "url": "https://itad.link/019afef4-477f-730f-af8d-cd63baddd799/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 21920,
-   "best": 21920
-  },
-  {
-   "appid": 2215430,
-   "name": "Ghost of Tsushima 디렉터스 컷",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
-   "rank": 62,
-   "discount": 50,
-   "initial": 62800,
-   "final": 31400,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처"
-   ],
-   "meta": null,
-   "shops": [
-    {
-     "shop": "GamersGate",
-     "krw": 28260,
-     "cut": 55,
-     "url": "https://itad.link/01939829-2c83-732a-9e24-9f3c380814cd/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GreenManGaming",
-     "krw": 31400,
-     "cut": 50,
-     "url": "https://itad.link/018e1668-e2bc-739c-8fa4-05acbc1244cc/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GameBillet",
-     "krw": 34261,
-     "cut": 58,
-     "url": "https://itad.link/018e7549-b78a-705a-8c2c-60869de2c05b/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Fanatical",
-     "krw": 37083,
-     "cut": 54,
-     "url": "https://itad.link/01939826-5bd2-725a-a66c-eeade48fe243/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 31400,
-   "best": 28260
-  },
-  {
-   "appid": 3527290,
-   "name": "PEAK",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/31bac6b2eccf09b368f5e95ce510bae2baf3cfcd/header.jpg?t=1790591892",
-   "rank": 63,
-   "discount": 38,
-   "initial": 8400,
-   "final": 5210,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "인디"
-   ],
-   "meta": null,
-   "shops": [
-    {
-     "shop": "Gamesporium",
-     "krw": 5653,
-     "cut": 47,
-     "url": "https://itad.link/01a12125-271c-7333-9d63-b77a731e01d0/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamesPlanet US",
-     "krw": 5780,
-     "cut": 46,
-     "url": "https://itad.link/019975e9-9486-71ea-ba15-541f0d846616/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamesPlanet DE",
-     "krw": 5805,
-     "cut": 46,
-     "url": "https://itad.link/019975e9-80b4-7292-a22a-3ee4fba67821/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamesPlanet FR",
-     "krw": 5805,
-     "cut": 46,
-     "url": "https://itad.link/019975e9-6cdd-72ab-a696-b095bbb8bebf/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 4200,
-   "best": 5210
-  },
-  {
    "appid": 4356430,
    "name": "NBA 2K27",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/9152438fde7de9f4c20b4fd9072ba69f844dacab/header.jpg?t=1790702884",
-   "rank": 64,
+   "rank": 51,
    "discount": 60,
    "initial": 84800,
    "final": 33920,
@@ -2274,548 +1703,10 @@
    "best": 29600
   },
   {
-   "appid": 1285190,
-   "name": "보더랜드® 4",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/986a88d1b0e1420b00183def2a7034508353afa3/header.jpg?t=1793396913",
-   "rank": 65,
-   "discount": 67,
-   "initial": 84800,
-   "final": 27980,
-   "low": true,
-   "ko": true,
-   "ko_voice": true,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "RPG"
-   ],
-   "meta": 81,
-   "shops": [
-    {
-     "shop": "GreenManGaming",
-     "krw": 23800,
-     "cut": 72,
-     "url": "https://itad.link/01977d67-b1a5-72de-95a2-399819b112df/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GameBillet",
-     "krw": 25094,
-     "cut": 73,
-     "url": "https://itad.link/01979d69-b55d-70b8-8a7c-ad52a85cca17/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Fanatical",
-     "krw": 26801,
-     "cut": 72,
-     "url": "https://itad.link/019d1b5b-5443-726e-a1bd-798963c8c97c/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamersGate",
-     "krw": 27984,
-     "cut": 67,
-     "url": "https://itad.link/0197a235-b770-7374-bdf0-2b6c645ea1ce/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 23800,
-   "best": 23800
-  },
-  {
-   "appid": 1256670,
-   "name": "Library Of Ruina",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1256670/header.jpg?t=1670980516",
-   "rank": 66,
-   "discount": 66,
-   "initial": 31000,
-   "final": 10540,
-   "low": true,
-   "ko": true,
-   "ko_voice": true,
-   "genres": [
-    "인디",
-    "RPG",
-    "전략"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 10540,
-   "best": 10540
-  },
-  {
-   "appid": 1326470,
-   "name": "Sons Of The Forest",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
-   "rank": 67,
-   "discount": 73,
-   "initial": 32000,
-   "final": 8640,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "인디"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 8640,
-   "best": 8640
-  },
-  {
-   "appid": 4744690,
-   "name": "DJMAX RESPECT V - V LIBERTY V PACK",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4744690/2c563f8761fb3ead2b1996173646c7ceaf9aa009/header.jpg?t=1782968102",
-   "rank": 68,
-   "discount": 35,
-   "initial": 29800,
-   "final": 19370,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "캐주얼",
-    "레이싱"
-   ],
-   "meta": null,
-   "shops": [
-    {
-     "shop": "Gamesporium",
-     "krw": 25330,
-     "cut": 15,
-     "url": "https://itad.link/01a19d24-9c9d-7368-99e1-7d666833a144/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "PlanetPlay",
-     "krw": 26820,
-     "cut": 10,
-     "url": "https://itad.link/01a1424d-96a2-7308-b7da-52c37040f3b4/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Gamer Thor",
-     "krw": 29812,
-     "cut": 0,
-     "url": "https://itad.link/01a26582-d9e9-70dd-b732-a576a260bb34/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GameBillet",
-     "krw": 33387,
-     "cut": 17,
-     "url": "https://itad.link/019fe0d2-a571-70e9-abfa-e17d45950d54/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 19370,
-   "best": 19370
-  },
-  {
-   "appid": 534380,
-   "name": "Dying Light 2 Stay Human: Reloaded Edition",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg?t=1788258144",
-   "rank": 69,
-   "discount": 90,
-   "initial": 66000,
-   "final": 6600,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "RPG"
-   ],
-   "meta": null,
-   "shops": [
-    {
-     "shop": "Gamesporium",
-     "krw": 5610,
-     "cut": 92,
-     "url": "https://itad.link/01a1683f-6256-71d1-ad60-7f8f7af3a033/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamersGate",
-     "krw": 5940,
-     "cut": 91,
-     "url": "https://itad.link/01a06e87-bf41-7020-abf1-c11db4aac1de/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Gamer Thor",
-     "krw": 6599,
-     "cut": 90,
-     "url": "https://itad.link/01a26582-db04-70bc-9409-4e379068de33/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "PlanetPlay",
-     "krw": 7193,
-     "cut": 91,
-     "url": "https://itad.link/01a093b8-477d-7352-b720-f82e2a3a846c/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 6559,
-   "best": 5610
-  },
-  {
-   "appid": 2456740,
-   "name": "inZOI (인조이)",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456740/89acee5c3d965af802002617d6c130e5e03bd240/header.jpg?t=1796200258",
-   "rank": 70,
-   "discount": 20,
-   "initial": 44800,
-   "final": 35840,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "어드벤처",
-    "캐주얼",
-    "시뮬레이션"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 35840,
-   "best": 35840
-  },
-  {
-   "appid": 4348910,
-   "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/b241a3bc1cb144e70a4840157e127212738ea5b3/header_alt_assets_3.jpg?t=1793194696",
-   "rank": 71,
-   "discount": 10,
-   "initial": 19900,
-   "final": 17910,
-   "low": true,
-   "ko": false,
-   "ko_voice": false,
-   "genres": [
-    "인디",
-    "RPG",
-    "시뮬레이션"
-   ],
-   "meta": null,
-   "shops": [
-    {
-     "shop": "GreenManGaming",
-     "krw": 18000,
-     "cut": 10,
-     "url": "https://itad.link/01a163dc-464e-70fe-a1d8-502a94daa8ff/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GameBillet",
-     "krw": 21438,
-     "cut": 20,
-     "url": "https://itad.link/01a18bc1-e2da-7084-b34d-caf63ef26d97/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Fanatical",
-     "krw": 21492,
-     "cut": 20,
-     "url": "https://itad.link/01a17e07-5e29-7115-b878-7d45e13c891e/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamersGate",
-     "krw": 21770,
-     "cut": 19,
-     "url": "https://itad.link/01a182ab-d113-71cd-8c0b-b9bab83f8c59/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 14800,
-   "best": 17910
-  },
-  {
-   "appid": 4656000,
-   "name": "BOMBANANA!",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/99c086faba625a8d3bc459bab444087d257ccbe1/header.jpg?t=1791542068",
-   "rank": 72,
-   "discount": 40,
-   "initial": 8700,
-   "final": 5220,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "캐주얼",
-    "인디"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 5220,
-   "best": 5220
-  },
-  {
-   "appid": 5458210,
-   "name": "How They Built the Pyramids",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/e8525d1cf30149534fbc6b2ee780a2dddc2f328b/header.jpg?t=1794589252",
-   "rank": 73,
-   "discount": 25,
-   "initial": 6700,
-   "final": 5020,
-   "low": false,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "캐주얼",
-    "인디",
-    "시뮬레이션"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 4690,
-   "best": 5020
-  },
-  {
-   "appid": 2384580,
-   "name": "진・삼국무쌍: ORIGINS",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2384580/header_koreana.jpg?t=1790733210",
-   "rank": 74,
-   "discount": 30,
-   "initial": 79800,
-   "final": 55860,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "RPG",
-    "전략"
-   ],
-   "meta": 84,
-   "shops": [
-    {
-     "shop": "GameBillet",
-     "krw": 56855,
-     "cut": 47,
-     "url": "https://itad.link/019caae1-b56b-700b-9348-0bab90e71830/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Humble Store",
-     "krw": 65847,
-     "cut": 30,
-     "url": "https://itad.link/019475ec-fc1d-73a6-98ab-036470d3a236/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamesPlanet UK",
-     "krw": 68559,
-     "cut": 38,
-     "url": "https://itad.link/01938807-92fe-71b0-9e09-9ece01e03085/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamesPlanet FR",
-     "krw": 70218,
-     "cut": 39,
-     "url": "https://itad.link/01938807-8514-7082-b269-e7bfe88a81f9/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 55860,
-   "best": 55860
-  },
-  {
-   "appid": 892970,
-   "name": "Valheim",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/1888731b59362fca6c026cdbafa3dfffd45c3146/header_alt_assets_6.jpg?t=1791544831",
-   "rank": 75,
-   "discount": 20,
-   "initial": 32000,
-   "final": 25600,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "인디"
-   ],
-   "meta": 89,
-   "shops": [
-    {
-     "shop": "GreenManGaming",
-     "krw": 23100,
-     "cut": 28,
-     "url": "https://itad.link/01a0630c-56f0-70ee-b0f3-8b013241d6e5/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GameBillet",
-     "krw": 28028,
-     "cut": 30,
-     "url": "https://itad.link/01a075e6-3089-708c-ad60-4bde83290122/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "PlanetPlay",
-     "krw": 28766,
-     "cut": 28,
-     "url": "https://itad.link/01a06561-ed24-73df-ab3c-1a88314d6072/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamesPlanet UK",
-     "krw": 30223,
-     "cut": 25,
-     "url": "https://itad.link/01a06295-037c-72e8-9c1e-f6768f4c751c/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 10250,
-   "best": 23100
-  },
-  {
-   "appid": 1142710,
-   "name": "토탈워: 워해머 3",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/header.jpg?t=1790321531",
-   "rank": 76,
-   "discount": 90,
-   "initial": 60000,
-   "final": 6000,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "전략"
-   ],
-   "meta": 86,
-   "shops": [
-    {
-     "shop": "GameBillet",
-     "krw": 10470,
-     "cut": 87,
-     "url": "https://itad.link/018d9386-e3d3-723f-925b-0d3287ee9c5b/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Humble Store",
-     "krw": 12097,
-     "cut": 85,
-     "url": "https://itad.link/018d9386-e3d3-723f-925b-0d3275956aa0/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 6000,
-   "best": 6000
-  },
-  {
-   "appid": 881020,
-   "name": "Granblue Fantasy: Relink",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/header.jpg?t=1792403376",
-   "rank": 77,
-   "discount": 50,
-   "initial": 49800,
-   "final": 24900,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "RPG"
-   ],
-   "meta": 82,
-   "shops": [],
-   "ever_low": 24900,
-   "best": 24900
-  },
-  {
-   "appid": 361420,
-   "name": "ASTRONEER",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1770767049",
-   "rank": 78,
-   "discount": 90,
-   "initial": 32000,
-   "final": 3200,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "어드벤처",
-    "인디"
-   ],
-   "meta": null,
-   "shops": [
-    {
-     "shop": "Fanatical",
-     "krw": 8656,
-     "cut": 79,
-     "url": "https://itad.link/01944fff-3b56-7359-b661-1c32f2b17582/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamesPlanet US",
-     "krw": 9113,
-     "cut": 77,
-     "url": "https://itad.link/01934ac5-2fa5-73cb-9f11-c9579a3babd2/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamesPlanet DE",
-     "krw": 9718,
-     "cut": 77,
-     "url": "https://itad.link/01934ac5-2222-72f6-ab80-ffaea1c72408/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamesPlanet FR",
-     "krw": 9718,
-     "cut": 77,
-     "url": "https://itad.link/01934ac5-01a2-72b7-92d2-6b11132b2ffa/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 3200,
-   "best": 3200
-  },
-  {
-   "appid": 105600,
-   "name": "Terraria",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1769844435",
-   "rank": 79,
-   "discount": 50,
-   "initial": 11000,
-   "final": 5500,
-   "low": true,
-   "ko": false,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "인디"
-   ],
-   "meta": 83,
-   "shops": [
-    {
-     "shop": "Humble Store",
-     "krw": 13427,
-     "cut": 0,
-     "url": "https://itad.link/018d9386-dd01-716e-9ac0-19e9314808ad/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 5417,
-   "best": 5500
-  },
-  {
    "appid": 1782120,
    "name": "ZERO Sievert",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782120/header.jpg?t=1788990111",
-   "rank": 80,
+   "rank": 52,
    "discount": 50,
    "initial": 21500,
    "final": 10750,
@@ -2862,10 +1753,512 @@
    "best": 10750
   },
   {
-   "appid": 1888930,
-   "name": "The Last of Us™ Part I",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/header.jpg?t=1750959031",
-   "rank": 81,
+   "appid": 990080,
+   "name": "호그와트 레거시",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+   "rank": 53,
+   "discount": 90,
+   "initial": 79800,
+   "final": 7980,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "meta": 83,
+   "shops": [
+    {
+     "shop": "GameBillet",
+     "krw": 6640,
+     "cut": 92,
+     "url": "https://itad.link/018d9386-759a-73d4-80de-6b945cbc4320/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GreenManGaming",
+     "krw": 7100,
+     "cut": 91,
+     "url": "https://itad.link/018d9386-759a-73d4-80de-6b9452d3f3b2/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "IndieGala Store",
+     "krw": 7110,
+     "cut": 91,
+     "url": "https://itad.link/018d9587-898f-718b-81d0-16845a2d6ee6/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "PlanetPlay",
+     "krw": 7182,
+     "cut": 91,
+     "url": "https://itad.link/01a12887-e585-70f2-9c66-1154f40be1be/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 6400,
+   "best": 6640
+  },
+  {
+   "appid": 2988580,
+   "name": "용과 같이0 맹세의 장소 Director's Cut",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2988580/f00efe7eeaf39fe5a09afc003853daa0e251aaaa/header_koreana.jpg?t=1783041339",
+   "rank": 54,
+   "discount": 60,
+   "initial": 54800,
+   "final": 21920,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "meta": null,
+   "shops": [
+    {
+     "shop": "GameBillet",
+     "krw": 23333,
+     "cut": 65,
+     "url": "https://itad.link/019afef6-5166-70f0-a4b0-0bc640d98d5a/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Humble Store",
+     "krw": 26882,
+     "cut": 60,
+     "url": "https://itad.link/019afef4-477f-730f-af8d-cd63baddd799/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 21920,
+   "best": 21920
+  },
+  {
+   "appid": 3527290,
+   "name": "PEAK",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/31bac6b2eccf09b368f5e95ce510bae2baf3cfcd/header.jpg?t=1790591892",
+   "rank": 55,
+   "discount": 38,
+   "initial": 8400,
+   "final": 5210,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "meta": null,
+   "shops": [
+    {
+     "shop": "Gamesporium",
+     "krw": 5653,
+     "cut": 47,
+     "url": "https://itad.link/01a12125-271c-7333-9d63-b77a731e01d0/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet US",
+     "krw": 5780,
+     "cut": 46,
+     "url": "https://itad.link/019975e9-9486-71ea-ba15-541f0d846616/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet DE",
+     "krw": 5802,
+     "cut": 46,
+     "url": "https://itad.link/019975e9-80b4-7292-a22a-3ee4fba67821/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet FR",
+     "krw": 5802,
+     "cut": 46,
+     "url": "https://itad.link/019975e9-6cdd-72ab-a696-b095bbb8bebf/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 4200,
+   "best": 5210
+  },
+  {
+   "appid": 261550,
+   "name": "Mount & Blade II: Bannerlord",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/261550/header.jpg?t=1764252300",
+   "rank": 56,
+   "discount": 60,
+   "initial": 60000,
+   "final": 24000,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "인디",
+    "RPG"
+   ],
+   "meta": 77,
+   "shops": [
+    {
+     "shop": "Gamesporium",
+     "krw": 20400,
+     "cut": 66,
+     "url": "https://itad.link/01a27406-d7fb-728b-a989-9f4ceffa5d11/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamersGate",
+     "krw": 21600,
+     "cut": 64,
+     "url": "https://itad.link/018d9386-9bd1-7021-a7b9-e408e90ecf32/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GameBillet",
+     "krw": 22791,
+     "cut": 66,
+     "url": "https://itad.link/019a1188-4c3b-739f-bb99-d4e90cf1efc1/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "PlanetPlay",
+     "krw": 23975,
+     "cut": 64,
+     "url": "https://itad.link/019a0f5a-050b-714a-8f77-5098d5952527/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 15725,
+   "best": 20400
+  },
+  {
+   "appid": 5266240,
+   "name": "Potato Please",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266240/e289442aa6b3756109bc65b427556ea538efb849/header.jpg?t=1793717995",
+   "rank": 57,
+   "discount": 10,
+   "initial": 11000,
+   "final": 9900,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 9900,
+   "best": 9900
+  },
+  {
+   "appid": 1326470,
+   "name": "Sons Of The Forest",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+   "rank": 58,
+   "discount": 73,
+   "initial": 32000,
+   "final": 8640,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 8640,
+   "best": 8640
+  },
+  {
+   "appid": 1142710,
+   "name": "토탈워: 워해머 3",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/header.jpg?t=1790321531",
+   "rank": 59,
+   "discount": 90,
+   "initial": 60000,
+   "final": 6000,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "전략"
+   ],
+   "meta": 86,
+   "shops": [
+    {
+     "shop": "GameBillet",
+     "krw": 10470,
+     "cut": 87,
+     "url": "https://itad.link/018d9386-e3d3-723f-925b-0d3287ee9c5b/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Humble Store",
+     "krw": 12097,
+     "cut": 85,
+     "url": "https://itad.link/018d9386-e3d3-723f-925b-0d3275956aa0/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 6000,
+   "best": 6000
+  },
+  {
+   "appid": 2161700,
+   "name": "페르소나3 리로드",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg?t=1764776430",
+   "rank": 60,
+   "discount": 70,
+   "initial": 69800,
+   "final": 20940,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "어드벤처",
+    "RPG",
+    "전략"
+   ],
+   "meta": 89,
+   "shops": [
+    {
+     "shop": "GameBillet",
+     "krw": 20995,
+     "cut": 74,
+     "url": "https://itad.link/018d9386-ab69-7259-a00d-8e369e32e2d5/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Humble Store",
+     "krw": 24194,
+     "cut": 70,
+     "url": "https://itad.link/018d9386-ab69-7259-a00d-8e36992e9dd7/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Humble Store",
+     "krw": 28226,
+     "cut": 70,
+     "url": "https://itad.link/018d9386-ab69-7259-a00d-8e36ae7f3ab5/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Humble Store",
+     "krw": 36290,
+     "cut": 70,
+     "url": "https://itad.link/018d9386-ab6a-7327-ad4b-eb25cd38ee75/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 20940,
+   "best": 20940
+  },
+  {
+   "appid": 4348910,
+   "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/b241a3bc1cb144e70a4840157e127212738ea5b3/header_alt_assets_3.jpg?t=1793194696",
+   "rank": 61,
+   "discount": 10,
+   "initial": 19900,
+   "final": 17910,
+   "low": true,
+   "ko": false,
+   "ko_voice": false,
+   "genres": [
+    "인디",
+    "RPG",
+    "시뮬레이션"
+   ],
+   "meta": null,
+   "shops": [
+    {
+     "shop": "GreenManGaming",
+     "krw": 18000,
+     "cut": 10,
+     "url": "https://itad.link/01a163dc-464e-70fe-a1d8-502a94daa8ff/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GameBillet",
+     "krw": 21438,
+     "cut": 20,
+     "url": "https://itad.link/01a18bc1-e2da-7084-b34d-caf63ef26d97/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Fanatical",
+     "krw": 21492,
+     "cut": 20,
+     "url": "https://itad.link/01a17e07-5e29-7115-b878-7d45e13c891e/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamersGate",
+     "krw": 21770,
+     "cut": 19,
+     "url": "https://itad.link/01a182ab-d113-71cd-8c0b-b9bab83f8c59/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 14800,
+   "best": 17910
+  },
+  {
+   "appid": 5458210,
+   "name": "How They Built the Pyramids",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/e8525d1cf30149534fbc6b2ee780a2dddc2f328b/header.jpg?t=1794589252",
+   "rank": 62,
+   "discount": 25,
+   "initial": 6700,
+   "final": 5020,
+   "low": false,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 4690,
+   "best": 5020
+  },
+  {
+   "appid": 4656000,
+   "name": "BOMBANANA!",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/99c086faba625a8d3bc459bab444087d257ccbe1/header.jpg?t=1791542068",
+   "rank": 63,
+   "discount": 40,
+   "initial": 8700,
+   "final": 5220,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "캐주얼",
+    "인디"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 5220,
+   "best": 5220
+  },
+  {
+   "appid": 289070,
+   "name": "Sid Meier’s Civilization® VI",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg?t=1792718069",
+   "rank": 64,
+   "discount": 90,
+   "initial": 65000,
+   "final": 6500,
+   "low": true,
+   "ko": true,
+   "ko_voice": true,
+   "genres": [
+    "전략"
+   ],
+   "meta": 88,
+   "shops": [
+    {
+     "shop": "GamersGate",
+     "krw": 5850,
+     "cut": 91,
+     "url": "https://itad.link/018d9386-c7ec-733e-9a3a-4e4f07cda6a6/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GreenManGaming",
+     "krw": 6500,
+     "cut": 90,
+     "url": "https://itad.link/018d9386-c7eb-73ea-8d79-fdcc1c2fe291/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GameBillet",
+     "krw": 6788,
+     "cut": 92,
+     "url": "https://itad.link/018d9386-c7ec-733e-9a3a-4e4f1062a7ab/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Fanatical",
+     "krw": 6841,
+     "cut": 92,
+     "url": "https://itad.link/01a1547a-b978-72b2-b9e3-e30a0a017629/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 2860,
+   "best": 5850
+  },
+  {
+   "appid": 1158310,
+   "name": "Crusader Kings III",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/c218ce511565fb3db082fc2ab438f9d5beadc6bc/header_alt_assets_13_koreana.jpg?t=1791471575",
+   "rank": 65,
+   "discount": 70,
+   "initial": 55000,
+   "final": 16500,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "RPG",
+    "시뮬레이션",
+    "전략"
+   ],
+   "meta": 91,
+   "shops": [
+    {
+     "shop": "GameBillet",
+     "krw": 17083,
+     "cut": 75,
+     "url": "https://itad.link/018d9386-448e-7241-9acb-20dbb4f8a70d/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "PlanetPlay",
+     "krw": 17981,
+     "cut": 73,
+     "url": "https://itad.link/019ae7ca-eb3e-7125-9c87-e743d091da7c/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Fanatical",
+     "krw": 18804,
+     "cut": 72,
+     "url": "https://itad.link/018d9386-448e-7241-9acb-20dbb95512de/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet US",
+     "krw": 19167,
+     "cut": 71,
+     "url": "https://itad.link/018d9386-448e-7241-9acb-20db9e9a050f/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 16500,
+   "best": 16500
+  },
+  {
+   "appid": 2215430,
+   "name": "Ghost of Tsushima 디렉터스 컷",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+   "rank": 66,
    "discount": 50,
    "initial": 62800,
    "final": 31400,
@@ -2882,59 +2275,949 @@
      "shop": "GamersGate",
      "krw": 28260,
      "cut": 55,
-     "url": "https://itad.link/018d9386-89c4-71dd-b17f-8af971c0390c/?app=g6au43",
+     "url": "https://itad.link/01939829-2c83-732a-9e24-9f3c380814cd/?app=g6au43",
      "cur": "KRW"
     },
     {
      "shop": "GreenManGaming",
      "krw": 31400,
      "cut": 50,
-     "url": "https://itad.link/018d9386-89c4-71dd-b17f-8af96e2b48b2/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "JoyBuggy",
-     "krw": 31989,
-     "cut": 50,
-     "url": "https://itad.link/01a1f922-fdb0-7079-95fd-9c8a144c0213/?app=g6au43",
+     "url": "https://itad.link/018e1668-e2bc-739c-8fa4-05acbc1244cc/?app=g6au43",
      "cur": "KRW"
     },
     {
      "shop": "GameBillet",
-     "krw": 34610,
-     "cut": 57,
-     "url": "https://itad.link/018d9386-89c4-71dd-b17f-8af97521c6eb/?app=g6au43",
+     "krw": 34261,
+     "cut": 58,
+     "url": "https://itad.link/018e7549-b78a-705a-8c2c-60869de2c05b/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Fanatical",
+     "krw": 37083,
+     "cut": 54,
+     "url": "https://itad.link/01939826-5bd2-725a-a66c-eeade48fe243/?app=g6au43",
      "cur": "KRW"
     }
    ],
-   "ever_low": 26700,
+   "ever_low": 31400,
    "best": 28260
   },
   {
-   "appid": 3241660,
-   "name": "R.E.P.O.",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/1ea445e044a2d5b09cfa8291350b63ebed6e5741/header.jpg?t=1791817973",
-   "rank": 82,
+   "appid": 361420,
+   "name": "ASTRONEER",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1770767049",
+   "rank": 67,
+   "discount": 90,
+   "initial": 32000,
+   "final": 3200,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "어드벤처",
+    "인디"
+   ],
+   "meta": null,
+   "shops": [
+    {
+     "shop": "Fanatical",
+     "krw": 8656,
+     "cut": 79,
+     "url": "https://itad.link/01944fff-3b56-7359-b661-1c32f2b17582/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet US",
+     "krw": 9113,
+     "cut": 77,
+     "url": "https://itad.link/01934ac5-2fa5-73cb-9f11-c9579a3babd2/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet DE",
+     "krw": 9713,
+     "cut": 77,
+     "url": "https://itad.link/01934ac5-2222-72f6-ab80-ffaea1c72408/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet FR",
+     "krw": 9713,
+     "cut": 77,
+     "url": "https://itad.link/01934ac5-01a2-72b7-92d2-6b11132b2ffa/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 3200,
+   "best": 3200
+  },
+  {
+   "appid": 534380,
+   "name": "Dying Light 2 Stay Human: Reloaded Edition",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg?t=1788258144",
+   "rank": 68,
+   "discount": 90,
+   "initial": 66000,
+   "final": 6600,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "meta": null,
+   "shops": [
+    {
+     "shop": "Gamesporium",
+     "krw": 5610,
+     "cut": 92,
+     "url": "https://itad.link/01a1683f-6256-71d1-ad60-7f8f7af3a033/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamersGate",
+     "krw": 5940,
+     "cut": 91,
+     "url": "https://itad.link/01a06e87-bf41-7020-abf1-c11db4aac1de/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Gamer Thor",
+     "krw": 6599,
+     "cut": 90,
+     "url": "https://itad.link/01a26582-db04-70bc-9409-4e379068de33/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "PlanetPlay",
+     "krw": 7193,
+     "cut": 91,
+     "url": "https://itad.link/01a093b8-477d-7352-b720-f82e2a3a846c/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 6559,
+   "best": 5610
+  },
+  {
+   "appid": 3768760,
+   "name": "007 퍼스트 라이트",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/c5b553fd05ba41aefa6daeddac95849a10c93022/header_alt_assets_4.jpg?t=1791886607",
+   "rank": 69,
+   "discount": 50,
+   "initial": 79000,
+   "final": 39500,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처"
+   ],
+   "meta": 84,
+   "shops": [
+    {
+     "shop": "GamersGate",
+     "krw": 71100,
+     "cut": 10,
+     "url": "https://itad.link/019ac499-b264-718c-9750-c340c10cd864/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "IndieGala Store",
+     "krw": 94073,
+     "cut": 0,
+     "url": "https://itad.link/019ae520-7b43-7256-abe5-859c6b9c4bcb/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 39500,
+   "best": 39500
+  },
+  {
+   "appid": 4744690,
+   "name": "DJMAX RESPECT V - V LIBERTY V PACK",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4744690/2c563f8761fb3ead2b1996173646c7ceaf9aa009/header.jpg?t=1782968102",
+   "rank": 70,
    "discount": 35,
-   "initial": 10700,
-   "final": 6950,
+   "initial": 29800,
+   "final": 19370,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "캐주얼",
+    "레이싱"
+   ],
+   "meta": null,
+   "shops": [
+    {
+     "shop": "Gamesporium",
+     "krw": 25330,
+     "cut": 15,
+     "url": "https://itad.link/01a19d24-9c9d-7368-99e1-7d666833a144/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "PlanetPlay",
+     "krw": 26820,
+     "cut": 10,
+     "url": "https://itad.link/01a1424d-96a2-7308-b7da-52c37040f3b4/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Gamer Thor",
+     "krw": 29812,
+     "cut": 0,
+     "url": "https://itad.link/01a26582-d9e9-70dd-b732-a576a260bb34/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GameBillet",
+     "krw": 33387,
+     "cut": 17,
+     "url": "https://itad.link/019fe0d2-a571-70e9-abfa-e17d45950d54/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 19370,
+   "best": 19370
+  },
+  {
+   "appid": 5245810,
+   "name": "ForgeTax",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5245810/f7f624422d8033d03706758d5f03fe197b48257c/header.jpg?t=1795505635",
+   "rank": 71,
+   "discount": 20,
+   "initial": 3300,
+   "final": 2640,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 2640,
+   "best": 2640
+  },
+  {
+   "appid": 105600,
+   "name": "Terraria",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1769844435",
+   "rank": 72,
+   "discount": 50,
+   "initial": 11000,
+   "final": 5500,
    "low": true,
    "ko": false,
    "ko_voice": false,
    "genres": [
     "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "meta": 83,
+   "shops": [
+    {
+     "shop": "Humble Store",
+     "krw": 13427,
+     "cut": 0,
+     "url": "https://itad.link/018d9386-dd01-716e-9ac0-19e9314808ad/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 5417,
+   "best": 5500
+  },
+  {
+   "appid": 892970,
+   "name": "Valheim",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/1888731b59362fca6c026cdbafa3dfffd45c3146/header_alt_assets_6.jpg?t=1791544831",
+   "rank": 73,
+   "discount": 20,
+   "initial": 32000,
+   "final": 25600,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "meta": 89,
+   "shops": [
+    {
+     "shop": "GreenManGaming",
+     "krw": 23100,
+     "cut": 28,
+     "url": "https://itad.link/01a0630c-56f0-70ee-b0f3-8b013241d6e5/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GameBillet",
+     "krw": 28028,
+     "cut": 30,
+     "url": "https://itad.link/01a075e6-3089-708c-ad60-4bde83290122/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "PlanetPlay",
+     "krw": 28766,
+     "cut": 28,
+     "url": "https://itad.link/01a06561-ed24-73df-ab3c-1a88314d6072/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "krw": 30223,
+     "cut": 25,
+     "url": "https://itad.link/01a06295-037c-72e8-9c1e-f6768f4c751c/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 10250,
+   "best": 23100
+  },
+  {
+   "appid": 1285190,
+   "name": "보더랜드® 4",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1285190/986a88d1b0e1420b00183def2a7034508353afa3/header.jpg?t=1793396913",
+   "rank": 74,
+   "discount": 67,
+   "initial": 84800,
+   "final": 27980,
+   "low": true,
+   "ko": true,
+   "ko_voice": true,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "meta": 81,
+   "shops": [
+    {
+     "shop": "GreenManGaming",
+     "krw": 23800,
+     "cut": 72,
+     "url": "https://itad.link/01977d67-b1a5-72de-95a2-399819b112df/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GameBillet",
+     "krw": 25094,
+     "cut": 73,
+     "url": "https://itad.link/01979d69-b55d-70b8-8a7c-ad52a85cca17/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Fanatical",
+     "krw": 26801,
+     "cut": 72,
+     "url": "https://itad.link/019d1b5b-5443-726e-a1bd-798963c8c97c/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamersGate",
+     "krw": 27984,
+     "cut": 67,
+     "url": "https://itad.link/0197a235-b770-7374-bdf0-2b6c645ea1ce/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 23800,
+   "best": 23800
+  },
+  {
+   "appid": 728880,
+   "name": "Overcooked! 2",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/9305414f49b2f7aee7f7198dc507d6b66383fdd6/header.jpg?t=1789548883",
+   "rank": 75,
+   "discount": 75,
+   "initial": 26000,
+   "final": 6500,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "캐주얼",
+    "인디"
+   ],
+   "meta": 81,
+   "shops": [
+    {
+     "shop": "Gamesporium",
+     "krw": 2421,
+     "cut": 79,
+     "url": "https://itad.link/01a12125-2474-70a4-ba1e-e027539c0e9e/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Playsum",
+     "krw": 3496,
+     "cut": 69,
+     "url": "https://itad.link/01941e05-9788-722e-a000-862ba43b40ac/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamersGate",
+     "krw": 3498,
+     "cut": 69,
+     "url": "https://itad.link/018d9386-a7ed-7225-8c09-7e759749ab73/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "JoyBuggy",
+     "krw": 3884,
+     "cut": 66,
+     "url": "https://itad.link/01a1f922-f076-712d-8080-58626f8eab72/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 2794,
+   "best": 2421
+  },
+  {
+   "appid": 1256670,
+   "name": "Library Of Ruina",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1256670/header.jpg?t=1670980516",
+   "rank": 76,
+   "discount": 66,
+   "initial": 31000,
+   "final": 10540,
+   "low": true,
+   "ko": true,
+   "ko_voice": true,
+   "genres": [
+    "인디",
+    "RPG",
+    "전략"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 10540,
+   "best": 10540
+  },
+  {
+   "appid": 2399830,
+   "name": "ARK: Survival Ascended",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/d934813ca531af0fce69fe36bc972f1c90d1aa19/header.jpg?t=1779293241",
+   "rank": 77,
+   "discount": 75,
+   "initial": 61000,
+   "final": 15250,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 15250,
+   "best": 15250
+  },
+  {
+   "appid": 1478500,
+   "name": "Big Walk",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/header.jpg?t=1785911674",
+   "rank": 78,
+   "discount": 25,
+   "initial": 21800,
+   "final": 16350,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "어드벤처"
+   ],
+   "meta": 91,
+   "shops": [],
+   "ever_low": 16350,
+   "best": 16350
+  },
+  {
+   "appid": 949230,
+   "name": "Cities: Skylines II",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/0e2be17432f758217c3b58feb293777e54e75f25/header_alt_assets_9_koreana.jpg?t=1794506466",
+   "rank": 79,
+   "discount": 30,
+   "initial": 55000,
+   "final": 38500,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "시뮬레이션"
+   ],
+   "meta": null,
+   "shops": [
+    {
+     "shop": "GameBillet",
+     "krw": 39919,
+     "cut": 41,
+     "url": "https://itad.link/018d9386-3dc3-7000-8a67-ab0e050a6bc4/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "PlanetPlay",
+     "krw": 41957,
+     "cut": 37,
+     "url": "https://itad.link/019ae793-4c0e-72d4-9615-27417c619157/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamersGate",
+     "krw": 42357,
+     "cut": 37,
+     "url": "https://itad.link/018d9386-3dc3-7000-8a67-ab0e03cb97d5/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Fanatical",
+     "krw": 42997,
+     "cut": 36,
+     "url": "https://itad.link/018d9386-3dc3-7000-8a67-ab0e0ffca516/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 38500,
+   "best": 38500
+  },
+  {
+   "appid": 529340,
+   "name": "Victoria 3",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/header.jpg?t=1791467998",
+   "rank": 80,
+   "discount": 70,
+   "initial": 55000,
+   "final": 16500,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "시뮬레이션",
+    "전략"
+   ],
+   "meta": null,
+   "shops": [
+    {
+     "shop": "GameBillet",
+     "krw": 17083,
+     "cut": 75,
+     "url": "https://itad.link/018d9386-ef28-7116-9cb7-33bc662bf227/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "PlanetPlay",
+     "krw": 17981,
+     "cut": 73,
+     "url": "https://itad.link/019ae793-4c5c-701a-9f1d-48ab488b4d5f/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamersGate",
+     "krw": 18158,
+     "cut": 73,
+     "url": "https://itad.link/018d9386-ef28-7116-9cb7-33bc694bb208/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Fanatical",
+     "krw": 18804,
+     "cut": 72,
+     "url": "https://itad.link/018d9386-ef28-7116-9cb7-33bc78ee9acd/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 16500,
+   "best": 16500
+  },
+  {
+   "appid": 5228920,
+   "name": "Brick by Brick: Tidy Up the Small Town!",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/8c57f18ab6a1940b328584fe5556f4c87839e1a0/header.jpg?t=1792069395",
+   "rank": 81,
+   "discount": 38,
+   "initial": 8700,
+   "final": 5390,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 5390,
+   "best": 5390
+  },
+  {
+   "appid": 4954910,
+   "name": "Scam With Your Friends",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4954910/128effac3212fc1b92b4f6cd8891995df0d4b199/header.jpg?t=1792088818",
+   "rank": 82,
+   "discount": 20,
+   "initial": 10500,
+   "final": 8400,
+   "low": true,
+   "ko": true,
+   "ko_voice": true,
+   "genres": [
+    "액션",
+    "캐주얼",
+    "인디"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 8300,
+   "best": 8400
+  },
+  {
+   "appid": 3764200,
+   "name": "BIOHAZARD requiem",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/46a28870620bab1c2bc4de903bdcbcf4e423c58b/header_koreana.jpg?t=1779840172",
+   "rank": 83,
+   "discount": 43,
+   "initial": 79800,
+   "final": 45490,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처"
+   ],
+   "meta": 92,
+   "shops": [
+    {
+     "shop": "Humble Store",
+     "krw": 53616,
+     "cut": 43,
+     "url": "https://itad.link/019a366b-a64e-72bd-b98a-8f5ec103728f/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GameBillet",
+     "krw": 94073,
+     "cut": 0,
+     "url": "https://itad.link/019a7398-9936-736c-85c7-166f3490b29c/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 45480,
+   "best": 45490
+  },
+  {
+   "appid": 4225980,
+   "name": "하늘의 궤적 the 2nd",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/bbb125533001618ca3cc9f3d1f56041a50411b3d/header_koreana.jpg?t=1790979567",
+   "rank": 84,
+   "discount": 20,
+   "initial": 85900,
+   "final": 68720,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 68720,
+   "best": 68720
+  },
+  {
+   "appid": 250900,
+   "name": "The Binding of Isaac: Rebirth",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg?t=1731977365",
+   "rank": 85,
+   "discount": 67,
+   "initial": 15500,
+   "final": 5110,
+   "low": true,
+   "ko": false,
+   "ko_voice": false,
+   "genres": [
+    "액션"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 1550,
+   "best": 5110
+  },
+  {
+   "appid": 5335510,
+   "name": "Moon Sweepers",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/41e1e802dfc069cc245b91043e451a2f9ffa80e3/header.jpg?t=1792738801",
+   "rank": 86,
+   "discount": 20,
+   "initial": 9650,
+   "final": 7720,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "캐주얼"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 7720,
+   "best": 7720
+  },
+  {
+   "appid": 322330,
+   "name": "Don't Starve Together",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/050ea9c51a4e96f707309d33b7cdd38e0a6cbfff/header_alt_assets_51.jpg?t=1792687779",
+   "rank": 87,
+   "discount": 67,
+   "initial": 15500,
+   "final": 5110,
+   "low": true,
+   "ko": true,
+   "ko_voice": true,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "meta": 83,
+   "shops": [
+    {
+     "shop": "PlanetPlay",
+     "krw": 4743,
+     "cut": 69,
+     "url": "https://itad.link/01a11332-bc21-7162-9774-36dd61709f6f/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "krw": 6141,
+     "cut": 67,
+     "url": "https://itad.link/018d9386-50bc-70b3-b7a5-c2ddc1e43251/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamersGate",
+     "krw": 6174,
+     "cut": 69,
+     "url": "https://itad.link/01a111b8-d523-71d7-b0ff-1187a0500c66/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Gamesporium",
+     "krw": 6214,
+     "cut": 71,
+     "url": "https://itad.link/01a12125-3ad8-7182-9129-0dff28a0f735/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 1550,
+   "best": 4743
+  },
+  {
+   "appid": 2344520,
+   "name": "디아블로® IV",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/80f21a42e378b93e8fbb68ee43103be8ab84891b/header.jpg?t=1789491624",
+   "rank": 88,
+   "discount": 40,
+   "initial": 62400,
+   "final": 37440,
+   "low": true,
+   "ko": true,
+   "ko_voice": true,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "캐주얼"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 15600,
+   "best": 37440
+  },
+  {
+   "appid": 5185890,
+   "name": "Zombies Aren't Real",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185890/cd54755b9d15a2cad33471464fb630d6a5363ff0/header.jpg?t=1794682323",
+   "rank": 89,
+   "discount": 20,
+   "initial": 11000,
+   "final": 8800,
+   "low": true,
+   "ko": false,
+   "ko_voice": false,
+   "genres": [
+    "전략",
     "앞서 해보기"
    ],
    "meta": null,
    "shops": [],
-   "ever_low": 6950,
-   "best": 6950
+   "ever_low": 8800,
+   "best": 8800
+  },
+  {
+   "appid": 2456740,
+   "name": "inZOI (인조이)",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456740/89acee5c3d965af802002617d6c130e5e03bd240/header.jpg?t=1796200258",
+   "rank": 90,
+   "discount": 20,
+   "initial": 44800,
+   "final": 35840,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "어드벤처",
+    "캐주얼",
+    "시뮬레이션"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 35840,
+   "best": 35840
+  },
+  {
+   "appid": 1888160,
+   "name": "아머드 코어 VI 루비콘의 화염",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
+   "rank": 91,
+   "discount": 50,
+   "initial": 69800,
+   "final": 34900,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션"
+   ],
+   "meta": 86,
+   "shops": [
+    {
+     "shop": "GameBillet",
+     "krw": 35027,
+     "cut": 57,
+     "url": "https://itad.link/018d9386-267b-71c7-aa47-478076fad524/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet US",
+     "krw": 36667,
+     "cut": 55,
+     "url": "https://itad.link/018d9386-267b-71c7-aa47-47807532b6d6/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet FR",
+     "krw": 39083,
+     "cut": 55,
+     "url": "https://itad.link/018d9386-267b-71c7-aa47-4780749c58cc/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet DE",
+     "krw": 39083,
+     "cut": 55,
+     "url": "https://itad.link/018d9386-267b-71c7-aa47-478073a53998/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 34900,
+   "best": 34900
+  },
+  {
+   "appid": 3717340,
+   "name": "용과 같이 극2",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717340/9e6cf821c08cf0379b38bced0b4ddef63c3092ea/header_koreana.jpg?t=1781258352",
+   "rank": 92,
+   "discount": 90,
+   "initial": 32000,
+   "final": 3200,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "meta": null,
+   "shops": [],
+   "ever_low": 3200,
+   "best": 3200
+  },
+  {
+   "appid": 3681010,
+   "name": "Nioh 3",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/a21264e9fd476dcb2901c2432b598107d024c5a8/header.jpg?t=1772090941",
+   "rank": 93,
+   "discount": 59,
+   "initial": 79800,
+   "final": 32720,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "RPG"
+   ],
+   "meta": 85,
+   "shops": [
+    {
+     "shop": "GameBillet",
+     "krw": 33804,
+     "cut": 64,
+     "url": "https://itad.link/019ca9bc-9a72-71e2-8ab9-43d2f9653eee/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Humble Store",
+     "krw": 38575,
+     "cut": 59,
+     "url": "https://itad.link/019a0e51-1ccd-7263-a74e-073940b00200/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "krw": 40326,
+     "cut": 64,
+     "url": "https://itad.link/019a4929-4f22-7111-908f-d833cfb3b87b/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet FR",
+     "krw": 41375,
+     "cut": 64,
+     "url": "https://itad.link/019a4929-5a91-73cf-8113-79e13bf779e8/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 32720,
+   "best": 32720
   },
   {
    "appid": 1627720,
    "name": "P의 거짓 (Lies of P)",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg?t=1764565054",
-   "rank": 83,
+   "rank": 94,
    "discount": 50,
    "initial": 64800,
    "final": 32400,
@@ -2981,186 +3264,10 @@
    "best": 32400
   },
   {
-   "appid": 4019220,
-   "name": "Dressmaker",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1792401675",
-   "rank": 84,
-   "discount": 20,
-   "initial": 16000,
-   "final": 12800,
-   "low": true,
-   "ko": false,
-   "ko_voice": false,
-   "genres": [
-    "캐주얼",
-    "시뮬레이션"
-   ],
-   "meta": null,
-   "shops": [
-    {
-     "shop": "Fanatical",
-     "krw": 14704,
-     "cut": 27,
-     "url": "https://itad.link/01a115cc-ccb2-72d6-9880-aec5ee766fb8/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Humble Store",
-     "krw": 16116,
-     "cut": 20,
-     "url": "https://itad.link/01a10c5d-af17-739d-b5a1-e1051cb51f12/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 12800,
-   "best": 12800
-  },
-  {
-   "appid": 1867240,
-   "name": "WARDOGS",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867240/59d4daf753bd5d982e6675f7eee363bc817c574e/header.jpg?t=1790774170",
-   "rank": 85,
-   "discount": 20,
-   "initial": 47270,
-   "final": 37820,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "인디",
-    "대규모 멀티플레이어"
-   ],
-   "meta": null,
-   "shops": [
-    {
-     "shop": "Playsum",
-     "krw": 24181,
-     "cut": 28,
-     "url": "https://itad.link/01a08c1d-ceb7-71c5-90e2-15a012d6b20e/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "JoyBuggy",
-     "krw": 26868,
-     "cut": 20,
-     "url": "https://itad.link/01a1f923-02e7-7191-9edb-7f44669fc77d/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Gamesporium",
-     "krw": 28538,
-     "cut": 15,
-     "url": "https://itad.link/01a12126-4f90-72cd-8cb9-37ce9f58d60c/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamersGate",
-     "krw": 28799,
-     "cut": 28,
-     "url": "https://itad.link/01a08c1c-dd51-7058-8005-616c1d248294/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 26977,
-   "best": 24181
-  },
-  {
-   "appid": 529340,
-   "name": "Victoria 3",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/529340/header.jpg?t=1791467998",
-   "rank": 86,
-   "discount": 70,
-   "initial": 55000,
-   "final": 16500,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "시뮬레이션",
-    "전략"
-   ],
-   "meta": null,
-   "shops": [
-    {
-     "shop": "GameBillet",
-     "krw": 17083,
-     "cut": 75,
-     "url": "https://itad.link/018d9386-ef28-7116-9cb7-33bc662bf227/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "PlanetPlay",
-     "krw": 17981,
-     "cut": 73,
-     "url": "https://itad.link/019ae793-4c5c-701a-9f1d-48ab488b4d5f/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GamersGate",
-     "krw": 18158,
-     "cut": 73,
-     "url": "https://itad.link/018d9386-ef28-7116-9cb7-33bc694bb208/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Fanatical",
-     "krw": 18804,
-     "cut": 72,
-     "url": "https://itad.link/018d9386-ef28-7116-9cb7-33bc78ee9acd/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 16500,
-   "best": 16500
-  },
-  {
-   "appid": 2399830,
-   "name": "ARK: Survival Ascended",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/d934813ca531af0fce69fe36bc972f1c90d1aa19/header.jpg?t=1779293241",
-   "rank": 87,
-   "discount": 75,
-   "initial": 61000,
-   "final": 15250,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "인디"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 15250,
-   "best": 15250
-  },
-  {
-   "appid": 2344520,
-   "name": "디아블로® IV",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/80f21a42e378b93e8fbb68ee43103be8ab84891b/header.jpg?t=1789491624",
-   "rank": 88,
-   "discount": 40,
-   "initial": 62400,
-   "final": 37440,
-   "low": true,
-   "ko": true,
-   "ko_voice": true,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "캐주얼"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 15600,
-   "best": 37440
-  },
-  {
    "appid": 1687950,
    "name": "페르소나 5 더 로열",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/header_koreana.jpg?t=1783356822",
-   "rank": 89,
+   "rank": 95,
    "discount": 70,
    "initial": 69800,
    "final": 20940,
@@ -3191,254 +3298,60 @@
    "best": 20940
   },
   {
-   "appid": 5335510,
-   "name": "Moon Sweepers",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/41e1e802dfc069cc245b91043e451a2f9ffa80e3/header.jpg?t=1792738801",
-   "rank": 90,
-   "discount": 20,
-   "initial": 9650,
-   "final": 7720,
+   "appid": 477160,
+   "name": "Human Fall Flat",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/477160/9258286b309480a3ce438c07cb51fadf3ea2f1d1/header_alt_assets_27.jpg?t=1793018738",
+   "rank": 96,
+   "discount": 70,
+   "initial": 20500,
+   "final": 6150,
    "low": true,
    "ko": true,
    "ko_voice": false,
    "genres": [
-    "액션",
     "어드벤처",
-    "캐주얼"
+    "캐주얼",
+    "인디"
    ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 7720,
-   "best": 7720
-  },
-  {
-   "appid": 3008130,
-   "name": "Dying Light: The Beast",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/474a86847984d68aa1485734e450c0a86ada03b3/header.jpg?t=1789646537",
-   "rank": 91,
-   "discount": 55,
-   "initial": 65800,
-   "final": 29610,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "RPG"
-   ],
-   "meta": null,
+   "meta": 70,
    "shops": [
+    {
+     "shop": "Fortuna Digital",
+     "krw": 4859,
+     "cut": 76,
+     "url": "https://itad.link/01a0e8f2-d56f-70ad-8292-7b8d1642b68d/?app=g6au43",
+     "cur": "KRW"
+    },
     {
      "shop": "Gamesporium",
-     "krw": 25169,
-     "cut": 62,
-     "url": "https://itad.link/01a16828-fca6-73aa-bf2f-eb59e90da4c5/?app=g6au43",
+     "krw": 5228,
+     "cut": 74,
+     "url": "https://itad.link/01a12125-24a3-7057-9cd0-67297e4947e0/?app=g6au43",
      "cur": "KRW"
     },
     {
      "shop": "GamersGate",
-     "krw": 26649,
-     "cut": 60,
-     "url": "https://itad.link/01a276aa-9f41-72ff-bd6a-1a3af319ed68/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "Gamer Thor",
-     "krw": 29624,
-     "cut": 55,
-     "url": "https://itad.link/01a26582-db18-7181-8534-5f78a8b7acf9/?app=g6au43",
+     "krw": 5535,
+     "cut": 73,
+     "url": "https://itad.link/0193a186-ca09-7260-9b79-9a7645de27de/?app=g6au43",
      "cur": "KRW"
     },
     {
      "shop": "GameBillet",
-     "krw": 30780,
-     "cut": 62,
-     "url": "https://itad.link/01a0a95b-eaeb-734f-9d9f-7e4069b1844d/?app=g6au43",
+     "krw": 6371,
+     "cut": 76,
+     "url": "https://itad.link/018d9386-7799-72a9-a418-d67e4e49c295/?app=g6au43",
      "cur": "KRW"
     }
    ],
-   "ever_low": 29436,
-   "best": 25169
-  },
-  {
-   "appid": 2406770,
-   "name": "Bodycam",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/b533bca55927692f0cf812ebb91c6e6e8f5cb4a6/header_alt_assets_4.jpg?t=1794590337",
-   "rank": 92,
-   "discount": 25,
-   "initial": 37500,
-   "final": 28120,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "인디",
-    "대규모 멀티플레이어"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 28120,
-   "best": 28120
-  },
-  {
-   "appid": 5228920,
-   "name": "Brick by Brick: Tidy Up the Small Town!",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/8c57f18ab6a1940b328584fe5556f4c87839e1a0/header.jpg?t=1792069395",
-   "rank": 93,
-   "discount": 38,
-   "initial": 8700,
-   "final": 5390,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "캐주얼",
-    "인디",
-    "시뮬레이션"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 5390,
-   "best": 5390
-  },
-  {
-   "appid": 1593500,
-   "name": "God of War",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg?t=1763059412",
-   "rank": 94,
-   "discount": 60,
-   "initial": 52800,
-   "final": 21120,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "RPG"
-   ],
-   "meta": 93,
-   "shops": [
-    {
-     "shop": "GamersGate",
-     "krw": 19008,
-     "cut": 64,
-     "url": "https://itad.link/018d9386-6c96-73a3-8151-d9e689bdd641/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GreenManGaming",
-     "krw": 21200,
-     "cut": 60,
-     "url": "https://itad.link/018d9386-6c96-73a3-8151-d9e67e77ab17/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "JoyBuggy",
-     "krw": 21519,
-     "cut": 60,
-     "url": "https://itad.link/01a1f922-e523-707d-a070-23a5b7b866ab/?app=g6au43",
-     "cur": "KRW"
-    },
-    {
-     "shop": "GameBillet",
-     "krw": 23858,
-     "cut": 64,
-     "url": "https://itad.link/018d9386-6c96-73a3-8151-d9e693be79a5/?app=g6au43",
-     "cur": "KRW"
-    }
-   ],
-   "ever_low": 18100,
-   "best": 19008
-  },
-  {
-   "appid": 2536520,
-   "name": "디아블로 II 레저렉션 - 지옥불 에디션",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2536520/5f37d1ee85f877e28ff9eb1e848c3610a8fd200e/header_koreana.jpg?t=1774399170",
-   "rank": 95,
-   "discount": 35,
-   "initial": 44900,
-   "final": 29180,
-   "low": true,
-   "ko": true,
-   "ko_voice": true,
-   "genres": [
-    "액션",
-    "RPG",
-    "전략"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 29180,
-   "best": 29180
-  },
-  {
-   "appid": 4459590,
-   "name": "슬롯바운드 - Slotbound",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4459590/560f439f789caa08634fbf9ff462c73bf06fbf41/header.jpg?t=1794535601",
-   "rank": 96,
-   "discount": 10,
-   "initial": 12000,
-   "final": 10800,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "인디",
-    "전략"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 10800,
-   "best": 10800
-  },
-  {
-   "appid": 3717340,
-   "name": "용과 같이 극2",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717340/9e6cf821c08cf0379b38bced0b4ddef63c3092ea/header_koreana.jpg?t=1781258352",
-   "rank": 97,
-   "discount": 90,
-   "initial": 32000,
-   "final": 3200,
-   "low": true,
-   "ko": true,
-   "ko_voice": false,
-   "genres": [
-    "액션",
-    "어드벤처",
-    "RPG"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 3200,
-   "best": 3200
-  },
-  {
-   "appid": 2000950,
-   "name": "Call of Duty®: Modern Warfare®",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2000950/header.jpg?t=1778886798",
-   "rank": 98,
-   "discount": 75,
-   "initial": 83900,
-   "final": 20970,
-   "low": true,
-   "ko": true,
-   "ko_voice": true,
-   "genres": [
-    "액션"
-   ],
-   "meta": null,
-   "shops": [],
-   "ever_low": 7500,
-   "best": 20970
+   "ever_low": 2745,
+   "best": 4859
   },
   {
    "appid": 1808500,
    "name": "ARC Raiders",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/29e8af9fbf06833558758f94cfb406746f338c45/header_alt_assets_8.jpg?t=1791401542",
-   "rank": 99,
+   "rank": 97,
    "discount": 50,
    "initial": 60900,
    "final": 30450,
@@ -3483,25 +3396,146 @@
    "best": 30450
   },
   {
-   "appid": 5245810,
-   "name": "ForgeTax",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5245810/f7f624422d8033d03706758d5f03fe197b48257c/header.jpg?t=1795505635",
-   "rank": 100,
-   "discount": 20,
-   "initial": 3300,
-   "final": 2640,
+   "appid": 1888930,
+   "name": "The Last of Us™ Part I",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/header.jpg?t=1750959031",
+   "rank": 98,
+   "discount": 50,
+   "initial": 62800,
+   "final": 31400,
    "low": true,
    "ko": true,
    "ko_voice": false,
    "genres": [
-    "캐주얼",
-    "인디",
-    "시뮬레이션"
+    "액션",
+    "어드벤처"
    ],
    "meta": null,
-   "shops": [],
-   "ever_low": 2640,
-   "best": 2640
+   "shops": [
+    {
+     "shop": "GamersGate",
+     "krw": 28260,
+     "cut": 55,
+     "url": "https://itad.link/018d9386-89c4-71dd-b17f-8af971c0390c/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GreenManGaming",
+     "krw": 31400,
+     "cut": 50,
+     "url": "https://itad.link/018d9386-89c4-71dd-b17f-8af96e2b48b2/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "JoyBuggy",
+     "krw": 31989,
+     "cut": 50,
+     "url": "https://itad.link/01a1f922-fdb0-7079-95fd-9c8a144c0213/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GameBillet",
+     "krw": 34610,
+     "cut": 57,
+     "url": "https://itad.link/018d9386-89c4-71dd-b17f-8af97521c6eb/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 26700,
+   "best": 28260
+  },
+  {
+   "appid": 2384580,
+   "name": "진・삼국무쌍: ORIGINS",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2384580/header_koreana.jpg?t=1790733210",
+   "rank": 99,
+   "discount": 30,
+   "initial": 79800,
+   "final": 55860,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "RPG",
+    "전략"
+   ],
+   "meta": 84,
+   "shops": [
+    {
+     "shop": "GameBillet",
+     "krw": 56855,
+     "cut": 47,
+     "url": "https://itad.link/019caae1-b56b-700b-9348-0bab90e71830/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Humble Store",
+     "krw": 65847,
+     "cut": 30,
+     "url": "https://itad.link/019475ec-fc1d-73a6-98ab-036470d3a236/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet UK",
+     "krw": 68559,
+     "cut": 38,
+     "url": "https://itad.link/01938807-92fe-71b0-9e09-9ece01e03085/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GamesPlanet FR",
+     "krw": 70186,
+     "cut": 39,
+     "url": "https://itad.link/01938807-8514-7082-b269-e7bfe88a81f9/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 55860,
+   "best": 55860
+  },
+  {
+   "appid": 3883570,
+   "name": "인보키어: 마의 주사위",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883570/a530e27568455a1679083384b813480fe81fca93/header_koreana.jpg?t=1791547174",
+   "rank": 100,
+   "discount": 25,
+   "initial": 11900,
+   "final": 8920,
+   "low": true,
+   "ko": true,
+   "ko_voice": false,
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "meta": null,
+   "shops": [
+    {
+     "shop": "Gamesporium",
+     "krw": 7586,
+     "cut": 36,
+     "url": "https://itad.link/01a26501-5929-7207-bd21-38b1954ef926/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "GreenManGaming",
+     "krw": 9000,
+     "cut": 24,
+     "url": "https://itad.link/01a15dda-9a90-7162-bf3b-2fc81b34d7d3/?app=g6au43",
+     "cur": "KRW"
+    },
+    {
+     "shop": "Humble Store",
+     "krw": 17460,
+     "cut": 0,
+     "url": "https://itad.link/01a14102-d4be-7358-961e-fd63235081ad/?app=g6au43",
+     "cur": "KRW"
+    }
+   ],
+   "ever_low": 8920,
+   "best": 7586
   }
  ],
  "shops_status": "ok",
