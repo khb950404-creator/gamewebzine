@@ -106778,7 +106778,7 @@
   "written": 1797640936.2926693,
   "img": null,
   "video_v": 1,
-  "deep_try": 2,
+  "deep_try": 3,
   "img_v": 2
  },
  {
@@ -107457,7 +107457,7 @@
   "appid": 388860,
   "img_src": "Steam 스토어",
   "video_v": 1,
-  "deep_try": 2
+  "deep_try": 3
  },
  {
   "title": "'포르자 호라이즌 6' 첫 확장팩 오키나와 무대… 2027년 1월 21일 출시",
@@ -107911,7 +107911,8 @@
   "img_v": 2,
   "img_hd": "https://images.igdb.com/igdb/image/upload/t_1080p/ar3nks.jpg",
   "img_src": "IGDB",
-  "video_v": 1
+  "video_v": 1,
+  "deep_try": 1
  },
  {
   "title": "'팬텀 블레이드 제로', 2027년 PS5 실물 디스크 패키지 정식 발매",
@@ -107991,6 +107992,224 @@
   "img_v": 2,
   "img_hd": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/b2ebc232d3d88eafa8546f65b90d8dc8d2ece0b4/ss_b2ebc232d3d88eafa8546f65b90d8dc8d2ece0b4.1920x1080.jpg?t=1793261976",
   "appid": 4115450,
+  "img_src": "Steam 스토어",
+  "video_v": 1
+ },
+ {
+  "title": "포켓몬 컴퍼니, '포켓몬 유나이트' 2027년 3월 22일 서비스 종료",
+  "tldr": [
+   "무료 MOBA 게임 '포켓몬 유나이트'가 2027년 3월 23일 오전 10시 정식 서비스를 종료한다.",
+   "유료 재화인 에오스 젬 판매는 즉시 중단됐으며, 서비스 종료 후 미사용 잔여분은 환불 처리된다.",
+   "기존 이용자는 서비스 종료 이후에도 '라이브러리' 기능을 통해 수집 현황과 플레이 통계를 열람할 수 있다."
+  ],
+  "why": "2021년 출시 이후 5년 넘게 운영되어 온 포켓몬 기반 무료 MOBA가 콘솔과 모바일 모든 플랫폼에서 서비스를 완전히 정리한다.",
+  "body": [
+   "포켓몬 컴퍼니가 서비스 중인 무료 MOBA 게임 '포켓몬 유나이트'의 서비스를 종료한다고 공식 발표했다. 서비스 종료 일시는 북미 동부 표준시 기준 2027년 3월 22일 오후 9시(한국 시간 2027년 3월 23일 오전 10시)다. 종료 시점 이후 닌텐도 스위치와 모바일(안드로이드 및 iOS)을 포함한 모든 지원 플랫폼에서 게임 접속과 플레이가 불가능해진다.",
+   "서비스 종료 발표와 함께 유료 재화인 '에오스 젬'의 판매는 즉시 중단됐다. 이용자가 보유 중인 멤버십은 유효 기간이 만료될 때까지 혜택이 유지되지만 추가 갱신은 불가능하다. 포켓몬 컴퍼니 측은 서비스가 최종 종료된 이후 계정에 남아 있는 미사용 유료 구매 에오스 젬에 대해 환불 절차를 진행할 계획이라고 밝혔으나, 구체적인 서비스 종료 사유는 공개하지 않았다.",
+   "마지막 공식 e스포츠 대회인 '포켓몬 유나이트 에오스 크라운 2027'은 예정대로 개최된다. 대회의 결승전이 서비스 종료 전날 치러지면서 참가 선수와 팬들이 마지막으로 경쟁을 치르는 무대가 된다. 앞서 11월 12일 적용된 마지막 콘텐츠 업데이트에서는 과거 놓친 라이선스와 홀로웨어 의상을 획득할 수 있는 특별 이벤트가 마련됐다.",
+   "기존 이용자의 데이터를 보존하기 위한 장치도 마련됐다. 게임 내 상점에서는 배틀패스 보상과 이벤트 한정 홀로웨어 등 과거 미판매 품목이 대폭 할인된 가격으로 제공된다. 또한 새롭게 도입된 '라이브러리' 기능을 이용하면 2027년 3월 정식 서비스 종료 이후에도 본인이 획득한 수집품과 플레이 통계를 자유롭게 확인할 수 있다."
+  ],
+  "category": "업계",
+  "platforms": [
+   "Switch"
+  ],
+  "games": [
+   "포켓몬 유나이트"
+  ],
+  "games_en": [
+   "Pokémon Unite"
+  ],
+  "hook": "포켓몬 MOBA 섭종",
+  "title_en": "Pokémon Unite to Shut Down Permanently in March 2027",
+  "tldr_en": [
+   "Pokémon Unite will officially end service on March 22, 2027, across all platforms.",
+   "Paid Aeos Gems are no longer available for purchase, and unused purchased Gems will be refunded.",
+   "Players can access their stats and unlocked cosmetics via the Library feature after server closure."
+  ],
+  "hook_en": "Pokémon Unite Shutting Down",
+  "check": [
+   {
+    "k": "서비스 종료 일시",
+    "v": "2027년 3월 23일(화) 오전 10시 KST"
+   },
+   {
+    "k": "플랫폼",
+    "v": "닌텐도 스위치, 안드로이드, iOS"
+   },
+   {
+    "k": "유료 재화 조치",
+    "v": "판매 즉시 중단, 종료 후 잔여 유료 젬 환불"
+   },
+   {
+    "k": "데이터 보존",
+    "v": "종료 후 라이브러리 기능으로 통계 및 해금 내역 확인 가능"
+   }
+  ],
+  "takeaway": "남은 유료 젬은 서비스 종료 후 환불되므로 소장품을 채우려면 할인 중인 상점 품목을 확인하면 된다.",
+  "subject": "포켓몬 유나이트 서비스 종료",
+  "video_q": null,
+  "trust": "공식",
+  "fixes": [
+   "근거 없는 추측·해석성 서술('~될 전망이다')을 출처 사실에 맞게 수정"
+  ],
+  "status": "published",
+  "id": "269d7ac064",
+  "sources": [
+   {
+    "name": "Polygon",
+    "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+    "link": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
+    "official": false
+   }
+  ],
+  "ts": 1797732916.0,
+  "written": 1797748695.2566116,
+  "img": "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ar1gd4.jpg",
+  "img_v": 2,
+  "img_hd": "https://images.igdb.com/igdb/image/upload/t_1080p/ar1gd4.jpg",
+  "img_src": "IGDB",
+  "video_v": 1
+ },
+ {
+  "title": "거래 ID 악용한 PSN 계정 탈취 기승… 소니 내부 유출 조사 착수",
+  "tldr": [
+   "최근 결제 거래 ID를 도용한 소셜 엔지니어링 수법으로 플레이스테이션 계정이 탈취되는 사건이 잇따르고 있다.",
+   "소니 보안팀 관계자는 내부 지원 직원을 통해 거래 정보가 유출됐을 가능성을 인정하고 조사 중이라고 밝혔다.",
+   "해커들은 이메일 변경 후 무료 콘텐츠를 대량 결제해 피해자의 합법적 거래 내역을 밀어내는 수법을 사용했다."
+  ],
+  "why": "이메일이나 비밀번호 보안과 무관하게 내부 지원 시스템의 결제 정보 유출 의혹으로 계정이 영구 탈취되는 취약점이 드러났다.",
+  "body": [
+   "플레이스테이션 네트워크(PSN) 이용자의 결제 거래 번호(Transaction ID)를 도용한 소셜 엔지니어링 계정 탈취 피해가 잇따르고 있다. 플레이스테이션 전문 매체 푸시 스퀘어(Push Square) 보도에 따르면 유명 인플루언서와 일반 이용자를 가리지 않고 계정이 강제로 탈취되는 사례가 지속적으로 보고되고 있다. 이번 피해는 계정 비밀번호나 이메일 인증 절차를 우회해 고객지원 인증망을 공략하는 방식으로 이뤄졌다.",
+   "해커들은 소니 고객지원 창구에 특정 계정의 최근 결제 거래 ID를 제시하며 계정 소유권을 주장하는 방식을 취했다. 유튜버 스폰포인트(SpawnPoiint)는 자신이 소셜 미디어 등에 결제 번호를 공개한 적이 없음에도 계정을 탈취당했다고 밝혔다. 이와 관련해 소니 보안팀 관계자는 해당 거래 ID가 고객지원을 담당하는 다른 에이전트로부터 유출되었을 가능성이 있으며 현재 내부 조사를 진행 중이라고 피해자에게 설명했다.",
+   "탈취범들은 피해자가 계정을 되찾지 못하도록 치밀한 방해 수법을 동원했다. 계정의 연동 이메일을 무단 변경한 직후 수백 개의 무료 게임과 추가 다운로드 콘텐츠(DLC)를 연속 결제하는 방식이다. 이로 인해 계정 내 거래 내역이 무료 상품 결제로 뒤덮이면서 기존 이용자가 보유하고 있던 정상적인 구매 영수증 번호가 '과거 내역'으로 밀려나 고객지원을 통한 소유권 입증이 차단됐다.",
+   "푸시 스퀘어는 지난 여름 팟캐스트 진행자 콜린 모리아티를 비롯해 여러 유명 커뮤니티 이용자들이 동일한 피해를 겪었음에도 6개월 이상 유사한 보안 사고가 반복되고 있다고 지적했다. 결제 영수증 번호만으로 고객지원 인증을 통과시키는 현행 절차와 내부 인력의 데이터 유출 가능성에 대해 소니 인터랙티브 엔터테인먼트 차원의 근본적인 시스템 개선이 요구된다."
+  ],
+  "category": "업계",
+  "platforms": [
+   "PS5"
+  ],
+  "games": [],
+  "games_en": [],
+  "hook": "내부자 유출 의혹 터졌다",
+  "title_en": "Sony Investigates Potential Inside Leak Behind PSN Account Theft",
+  "tldr_en": [
+   "PlayStation accounts are being stolen via social engineering using recent transaction IDs.",
+   "A Sony security representative admitted transaction IDs may have leaked from internal support agents.",
+   "Attackers purchased hundreds of free items to overwrite transaction history and block recovery."
+  ],
+  "hook_en": "PSN Account Hack Crisis",
+  "check": [
+   {
+    "k": "피해 방식",
+    "v": "최근 결제 거래 ID를 도용한 고객지원 우회 탈취"
+   },
+   {
+    "k": "방해 수법",
+    "v": "무료 게임·DLC 대량 결제로 과거 정상 거래 ID 밀어내기"
+   },
+   {
+    "k": "소니 보안팀 대응",
+    "v": "내부 에이전트를 통한 거래 정보 유출 가능성 조사 중"
+   }
+  ],
+  "takeaway": "거래 영수증 번호 노출을 철저히 차단하고 계정에 의심스러운 이메일 변경 알림이 발생하는지 주기적으로 확인해야 한다.",
+  "subject": "PSN 계정 탈취 스캔들",
+  "video_q": null,
+  "trust": "보도",
+  "fixes": [
+   "체크리스트에서 공식 성명이 아닌 보안팀 관계자 답변 내용을 '소니 공식 입장'으로 표기한 오류 수정"
+  ],
+  "status": "published",
+  "id": "6c1618b877",
+  "sources": [
+   {
+    "name": "Push Square",
+    "title": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day",
+    "link": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
+    "official": false
+   }
+  ],
+  "ts": 1797705000.0,
+  "written": 1797748695.25769,
+  "img": null,
+  "img_v": 2,
+  "video_v": 1
+ },
+ {
+  "title": "'RuneScape: Dragonwilds RuneScape: 드래곤와일즈', 스위치 2 성능 개선 담은 1.1.1 패치 1월 배포",
+  "tldr": [
+   "재맥스가 오픈월드 생존 게임 'RuneScape: Dragonwilds RuneScape: 드래곤와일즈'의 1.1.1 업데이트를 2027년 1월 배포한다.",
+   "원거리 사물 폴리곤 수동 경량화와 식생 재질 개선으로 스위치 2와 Xbox 시리즈 S 성능을 대폭 향상한다.",
+   "엄브럴 샌즈 지역의 신규 퀘스트와 다양한 게임 편의성 수정 사항이 패치에 함께 포함된다."
+  ],
+  "why": "콘솔 출시 초기 완성도가 미흡했던 스위치 2 버전의 그래픽 선명도와 안정성을 본격적으로 끌어올리는 대형 최적화 작업이 진행된다.",
+  "body": [
+   "재맥스(Jagex)가 자사의 오픈월드 생존 게임 'RuneScape: Dragonwilds RuneScape: 드래곤와일즈'의 콘솔 성능을 대폭 개선하는 1.1.1 업데이트를 2027년 1월 중 배포한다고 공식 발표했다. 지난 9월 스위치 2 버전 출시 이후 최적화 면에서 아쉬움을 남겼던 완성도를 체계적으로 끌어올리기 위한 조치다. 개발진은 연말 결산 및 1월 업데이트 프리뷰 공지를 통해 구체적인 개선 방향을 공개했다.",
+   "이번 최적화의 핵심은 원거리 오브젝트를 대체 표시하는 정밀도 단계(HLOD) 데이터의 전면 재작업이다. 개발팀은 원거리 배경에 배치되는 저사양 모델링의 폴리곤(트라이앵글)을 수작업으로 다시 구축해 렌더링 부하를 대폭 줄였다. 이와 함께 원경의 식생 재질을 손보고 시각적 왜곡 요소를 수정해 휴대 모드와 독 모드 모두에서 해상도 선명도와 프레임 유지력을 향상시켰다.",
+   "성능 향상 효과는 스위치 2뿐만 아니라 저사양 기기인 엑스박스 시리즈 S를 비롯한 기기 전반에 폭넓게 적용된다. 개발팀은 오브젝트 밀도가 높거나 넓은 시야가 노출되는 지점, 특정 시간대의 광원 연산에서도 프레임 드랍을 막기 위한 추가 조정을 이어가고 있다고 설명했다.",
+   "1.1.1 업데이트에는 그래픽 최적화 외에도 다양한 게임 내 콘텐츠가 더해진다. 게임 내 편의성을 개선하는 여러 편의 기능 수정 사항과 함께 '엄브럴 샌즈(Umbral Sands)' 지역을 배경으로 하는 신규 퀘스트가 새롭게 추가된다. 구체적인 패치 배포 일정과 상세 변경 사항은 출시 시점에 맞춰 공식 웹사이트를 통해 순차 공개될 예정이다."
+  ],
+  "category": "업데이트",
+  "platforms": [
+   "Switch",
+   "Xbox"
+  ],
+  "games": [
+   "RuneScape: Dragonwilds 룬스케이프: 드래곤와일즈"
+  ],
+  "games_en": [
+   "RuneScape: Dragonwilds"
+  ],
+  "hook": "스위치2 성능 개선 패치",
+  "title_en": "RuneScape: Dragonwilds to Get Switch 2 Performance Boost in January",
+  "tldr_en": [
+   "Jagex will release update 1.1.1 for RuneScape: Dragonwilds in January 2027.",
+   "The patch improves performance on Switch 2 and Xbox Series S by rebuilding distant HLOD assets.",
+   "Quality of life fixes and a brand-new quest in Umbral Sands are also included."
+  ],
+  "hook_en": "Switch 2 Performance Update",
+  "check": [
+   {
+    "k": "업데이트 버전",
+    "v": "1.1.1 패치"
+   },
+   {
+    "k": "배포 시기",
+    "v": "2027년 1월 예정"
+   },
+   {
+    "k": "최적화 대상 플랫폼",
+    "v": "닌텐도 스위치 2, Xbox Series S"
+   },
+   {
+    "k": "추가 콘텐츠",
+    "v": "엄브럴 샌즈 신규 퀘스트, 편의성 개선"
+   }
+  ],
+  "takeaway": "스위치 2 버전의 휴대 및 거치 모드 프레임이 아쉬웠던 이용자는 내년 1월 배포될 1.1.1 패치를 확인해볼 만하다.",
+  "subject": "룬스케이프: 드래곤와일즈 패치",
+  "video_q": null,
+  "trust": "공식",
+  "fixes": [
+   "출처의 장르 표기('open-world survival game')에 맞춰 '오픈월드 생존 게임'으로 수정",
+   "게임명 표기 '룬스케이프: 드래곤와일즈' → 'RuneScape: Dragonwilds 룬스케이프: 드래곤와일즈'"
+  ],
+  "status": "published",
+  "id": "0bc11838f5",
+  "sources": [
+   {
+    "name": "Nintendo Life",
+    "title": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
+    "link": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+    "official": false
+   }
+  ],
+  "ts": 1797688800.0,
+  "written": 1797748695.2580488,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374490/3e27915a647dbf05e17f2ff98d33c9a0765da539/header.jpg?t=1791278745",
+  "img_v": 2,
+  "img_hd": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374490/8f802b85a8f1002967f4943f76e1d645d1ffb061/ss_8f802b85a8f1002967f4943f76e1d645d1ffb061.1920x1080.jpg?t=1791278745",
+  "appid": 1374490,
   "img_src": "Steam 스토어",
   "video_v": 1
  }
