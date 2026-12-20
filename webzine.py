@@ -407,6 +407,18 @@ def deepen(drafts, checked):
 GENERIC_T = {"스위치", "리메이크", "ps5", "pc", "콘솔", "xbox", "엑스박스", "정식", "dlc", "버전", "패치", "얼리", "액세스",
              "출시일", "신작", "개발", "개발사", "시리즈"}
 
+# 게임 영문명 비교용 키: 소문자·공백/기호 제거, 'grand theft auto'→'gta', 끝의 로마 숫자→아라비아 숫자
+_ROMAN = {"ii": "2", "iii": "3", "iv": "4", "v": "5", "vi": "6", "vii": "7", "viii": "8", "ix": "9"}
+
+
+def game_key(name):
+    s = re.sub(r"[™®:'’\-]", " ", (name or "").lower())
+    s = re.sub(r"\bgrand theft auto\b", "gta", s)
+    words = s.split()
+    if len(words) > 1 and words[-1] in _ROMAN:
+        words[-1] = _ROMAN[words[-1]]
+    return "".join(words)
+
 
 def deepen_pending(articles):
     """체크포인트 없는 최근 기사를 실행 맨 앞에서 검색 보강. 출처가 많은(큰) 소식부터 4건, 기사당 3번까지."""
@@ -1048,7 +1060,8 @@ def run():
             # 2주치 시험: 새로 잡힌 6쌍 모두 실제 재탕(GTA 6 프리로드 11월 10일, 와우 포에버 최다 동접 등), 오탐 0
             # 게임 이름은 한글·영문 표기가 섞인다 ('그랜드 테프트 오토 6'/'GTA 6', '아크 레이더스'/'Arc Raiders'):
             # 영문 공식명(games_en)이 하나라도 같으면 같은 게임. 12월 첫 주 이 차이로 재탕 3쌍이 샜다
-            en_a, en_x = ({g.lower() for g in (y.get("games_en") or [])} for y in (a, x))
+            # 표기 정규화: 'GTA 6'·'Grand Theft Auto VI'·'Grand Theft Auto 6'를 같은 게임으로 (12/16~19 재탕 3쌍이 이 차이로 샜다)
+            en_a, en_x = ({game_key(g) for g in (y.get("games_en") or [])} for y in (a, x))
             ga, gx = (title_tokens(" ".join(y.get("games") or [])) for y in (a, x))
             # 여러 게임을 묶은 정리 기사(종료 타이틀 5종 등)는 한 게임만 겹친다고 재탕이 아니다: 큰 쪽의 절반 이상 겹쳐야
             en_same = en_a and en_x and len(en_a & en_x) >= 0.5 * max(len(en_a), len(en_x))

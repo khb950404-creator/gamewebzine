@@ -440,6 +440,22 @@ def free_hook(items, fallback):
     return f"{top['orig']:,}원 게임이 이번 주 공짜", fallback, [top] + [x for x in items if x is not top]
 
 
+def chk_hook(items, fallback):
+    """'놓치면 손해' 릴스 첫 화면: 가장 먼저 오는 날짜의 항목을 앞세운다 ("디아블로 4 시즌 / 12/23 시작").
+    일반 문구('이번 주 놓치면 손해')는 4회 평균 시청 3.3초로 뉴스 릴스 중앙값 4.2초보다 짧았다 (2026-12-20 주간 점검).
+    → (훅, 보조 한 줄, 그 항목을 맨 앞으로 옮긴 목록)."""
+    def first_date(x):
+        m = re.match(r"(\d{1,2})/(\d{1,2})", x.get("chip", ""))
+        return (int(m.group(1)), int(m.group(2))) if m else None
+    dated = [x for x in items if first_date(x)]
+    if not dated:
+        return fallback, None, items
+    today = datetime.now()
+    # 12월에 1/3 같은 날짜는 해를 넘긴 것: 월이 오늘보다 작으면 뒤로 보낸다
+    top = min(dated, key=lambda x: (first_date(x)[0] < today.month, first_date(x)))
+    return f"{top['name']} {top['chip']}", f"{fallback} {len(items)}개", [top] + [x for x in items if x is not top]
+
+
 def rebuild_deal(q):
     import deals_carousel as dc
     if q.get("hl") == "release":
@@ -628,6 +644,8 @@ def prepare_deals(queue, posted):
         sub = None
         if tkey == "free":
             hook, sub, items = free_hook(items, hook)
+        elif tkey == "chk":
+            hook, sub, items = chk_hook(items, hook)
         render_tips(items, SITE / IGDIR / k_ / "reel.mp4", hook, key=k_, hook_sub=sub)
         queue.append({"id": k_, "kind": "reel", "files": ["reel.mp4"], "hook": hook, "hook_sub": sub, "tips": items, "made": time.time(),
                       "caption": cap})

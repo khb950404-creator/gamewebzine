@@ -106,6 +106,10 @@ PROMPT = """너는 한국 게임 매체 '알트탭'의 인스타그램 편집자
 - 요약(tldr)은 3문장, "~다" 체.
 - 새 기사(id "new")는 body 에 사이트 기사 본문 4~6문단("~다" 체, 문단마다 2~3문장)을 쓴다. 기존 기사를 고르면 body 는 빈 배열.
 - 날짜는 한국 시간, 가격은 원화가 있으면 원화.
+- 체크 포인트(check)는 독자가 '그래서 무엇이·언제·얼마에·몇 개'를 한눈에 보는 표 2~6줄 [{{"k": 항목, "v": 값}}].
+  출처에서 확인한 구체적 값만 (수상 부문 목록, 판매량·매출 숫자, 날짜, 플랫폼, 가격, 당사자 입장). 예) {{"k": "수상 부문", "v": "올해의 게임, 게임 디렉션, 각본 등 8개"}}
+  광고 문구·추측·'미정'만 있는 줄은 넣지 않는다. 쓸 값이 없으면 빈 배열.
+- 정리 한 줄(takeaway)은 독자에게 남는 결론 한 문장("~다" 체). 없으면 "".
 
 ## 사실 확인 (가장 중요)
 - 각 기사는 웹 검색으로 **서로 다른 언론·공식 출처 2곳 이상**에서 확인한 사실만 쓴다. 출처(sources)에 그 URL을 넣는다.
@@ -140,7 +144,7 @@ SCHEMA = {
     "properties": {"picks": {"type": "array", "items": {
         "type": "object", "additionalProperties": False,
         "required": ["id", "why", "title", "hook", "tldr", "ig_body", "body", "sources",
-                     "category", "games", "games_en", "steam_appid", "image_url"],
+                     "category", "games", "games_en", "steam_appid", "image_url", "check", "takeaway"],
         "properties": {
             "id": {"type": "string"},
             "why": {"type": "string", "description": "편이 갈리는 지점 한 줄 (내부 기록용)"},
@@ -152,6 +156,10 @@ SCHEMA = {
             "category": {"type": "string"},
             "games": {"type": "array", "items": {"type": "string"}},
             "games_en": {"type": "array", "items": {"type": "string"}},
+            "check": {"type": "array", "items": {
+                "type": "object", "additionalProperties": False, "required": ["k", "v"],
+                "properties": {"k": {"type": "string"}, "v": {"type": "string"}}}},
+            "takeaway": {"type": "string"},
             "steam_appid": {"type": "integer"},
             "image_url": {"type": "string"},
             "sources": {"type": "array", "items": {
@@ -259,9 +267,15 @@ def apply(pick, arts, queue):
     have = {s.get("link") for s in a.get("sources", [])}
     a.setdefault("sources", [])
     a["sources"] += [{**s, "official": False} for s in pick["sources"] if s["link"] not in have]
-    # 기존 기사의 정보 블록·저장 문구는 Codex 가 확인한 내용이 아니라서 인스타 캡션에서 뺀다
+    # 기존 기사의 정보 블록·저장 문구는 Codex 가 확인한 내용이 아니라서 인스타 캡션에서 뺀다.
+    # 대신 Codex 가 같은 출처로 확인한 체크 포인트를 넣는다 (빼기만 하자 12/14~20 Codex 기사 8건이 체크 포인트 없이 나감)
     a.pop("check", None)
     a.pop("ig_save", None)
+    chk = [c for c in pick.get("check") or [] if c.get("k", "").strip() and c.get("v", "").strip()]
+    if len(chk) >= 2:
+        a["check"] = [{"k": c["k"].strip(), "v": c["v"].strip()} for c in chk[:6]]
+    if (pick.get("takeaway") or "").strip():
+        a["takeaway"] = pick["takeaway"].strip()
     a["codex"] = time.time()
     a["edited"] = time.time()
     a.setdefault("fixes", []).append(f"[Codex] 인스타 이슈 선정·사실 확인: {pick['why']}")

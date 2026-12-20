@@ -174,13 +174,16 @@ def upcoming(a):
 def chip_of(a):
     """칩: 오늘 이후 가장 먼저 챙길 날짜 + 무엇 (예: '11/12 프리로드', '11/2 마감')."""
     today = datetime.now().date()
-    keys = ("마감", "프리로드", "시작", "기간", "출시", "발매", "배포")
+    keys = ("마감", "프리로드", "시작", "기간", "출시", "발매", "배포", "업데이트")  # 업데이트: '12/23까지'로 잘못 나오던 것 (2026-12-20)
     hits = []
     for c in a.get("check") or []:
         ds = [d for d in _dates(c["v"]) if d >= today]
         if ds and any(k in c["k"] for k in keys):
             k = next(k for k in keys if k in c["k"])
-            hits.append((ds[0], '시작' if k == '기간' else k))
+            if k == "기간":
+                # '12/18 ~ 12/21' 처럼 시작일이 이미 지났으면 남은 날짜는 끝나는 날이다 (2026-12-20: 진행 중 체험이 '12/21 시작'으로 나옴)
+                k = "마감" if len(ds) < len(_dates(c["v"])) else "시작"
+            hits.append((ds[0], k))
     if hits:
         d, k = min(hits)  # 가장 먼저 오는 날 (출시보다 프리로드가 먼저)
         return f"{d.month}/{d.day} {k}"
