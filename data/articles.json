@@ -106311,7 +106311,7 @@
   "video_v": 1
  },
  {
-  "title": "2026 플레이스테이션 블로그 GOTY 수상작 발표… 'GTA 6' 주요 부문 석권",
+  "title": "‘GTA 6’, PS 이용자 투표 9관왕… 루시아·제이슨은 캐릭터 부문 1·2위",
   "tjl": [
    "플레이스테이션 블로그는 유저 투표로 선정된 '2026 올해의 게임(GOTY)' 및 각 부문 수상작 명단을 공식 발표했다.",
    "최고의 신규 캐릭터 부문에서는 'GTA 6'의 루시아 카미노스가 플래티넘 트로피를, 제이슨 두발이 골드 트로피를 차지했다.",
@@ -106341,7 +106341,7 @@
    "007 First Light",
    "Pragmata"
   ],
-  "hook": "PS 블로그 2026 GOTY 결과 발표",
+  "hook": "GTA 6, 팬 투표 9관왕",
   "title_en": "PlayStation Blog Game of the Year 2026 Winners Announced",
   "tldr_en": [
    "PlayStation Blog has revealed the winners of the user-voted 2026 Game of the Year awards across 19 categories.",
@@ -106349,29 +106349,20 @@
    "007 First Light secured the Gold Trophy for Game of the Year, alongside wins for Control Resonant and Pragmata."
   ],
   "hook_en": "PS Blog GOTY 2026 Winners",
-  "check": [
-   {
-    "k": "GOTY 플래티넘",
-    "v": "Grand Theft Auto VI"
-   },
-   {
-    "k": "GOTY 골드",
-    "v": "007 First Light"
-   },
-   {
-    "k": "최고의 신규 캐릭터",
-    "v": "루시아 카미노스 (플래티넘), 제이슨 두발 (골드)"
-   }
-  ],
   "takeaway": "2026 플레이스테이션 블로그 GOTY 수상작 명단에서 GTA 6가 주요 부문을 석권했다.",
   "subject": "PS 블로그 GOTY 2026",
   "video_q": "PlayStation Blog GOTY 2026 winners recap",
   "trust": "공식",
   "fixes": [
-   "팩트체크 미완료"
+   "팩트체크 미완료",
+   "[Codex] 인스타 이슈 선정·사실 확인: GTA 6 미국 매출 기록·중국 방송 차단·에픽 AI 발언과 쵸비 수상은 최근 게시물과 중복. 이번에는 TGA 심사 결과와 구별되는 플레이스테이션 이용자 투표에서 GTA 6가 9개 부문을 석권하고 두 주인공이 나란히 1·2위를 차지한 결과에 초점."
   ],
   "force_review": true,
-  "tldr": [],
+  "tldr": [
+   "‘GTA 6’가 2026 플레이스테이션 블로그 올해의 게임 시상에서 9관왕에 올랐다.",
+   "최고의 PS5 게임과 그래픽, 아트 디렉션 등에서 1위를 차지했다.",
+   "최고의 신규 캐릭터 부문에서는 루시아와 제이슨이 각각 1위와 2위에 올랐다."
+  ],
   "status": "published",
   "id": "9aebc97b4d",
   "sources": [
@@ -106381,6 +106372,12 @@
     "link": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/",
     "official": true,
     "img": "https://blog.playstation.com/tachyon/2026/12/f6ff0d87efac0c1b9fc54b684f0fe915525a00e7.jpg"
+   },
+   {
+    "name": "Beebom",
+    "title": "GTA 6 Wins 9 Platinum Trophies at PlayStation Blog GOTY Awards 2026",
+    "link": "https://beebom.com/gta-6-wins-9-platinum-trophies-at-ps-blog-goty-awards-2026/",
+    "official": false
    }
   ],
   "ts": 1797598909.0,
@@ -106390,7 +106387,15 @@
   "img_hd": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/ef374e5e4ede8c71f32d455652bc00f2fa7c035e/ss_ef374e5e4ede8c71f32d455652bc00f2fa7c035e.1920x1080.jpg?t=1791886607",
   "appid": 3768760,
   "img_src": "Steam 스토어",
-  "video_v": 1
+  "video_v": 1,
+  "ig_body": [
+   "‘GTA 6’가 플레이스테이션 이용자 투표에서도 9관왕에 올랐습니다.",
+   "소니가 공개한 ‘2026 플레이스테이션 블로그 올해의 게임’ 투표 결과에서 ‘GTA 6’는 최고의 PS5 게임을 비롯해 그래픽, 아트 디렉션 등 9개 부문에서 플래티넘 트로피를 받았습니다.",
+   "최고의 신규 캐릭터 부문에서는 두 주인공이 나란히 1·2위를 차지했습니다. 루시아 카미노스가 플래티넘, 제이슨 듀발이 골드 트로피를 받았습니다.",
+   "이번 시상은 이용자 투표로 순위를 결정했습니다. 부문별 최다 득표작에 플래티넘을, 2~4위에는 각각 골드·실버·브론즈 트로피를 수여했습니다."
+  ],
+  "codex": 1797745295.9556127,
+  "edited": 1797745295.9556127
  },
  {
   "title": "밸브, 스팀 넥스트 페스트 취소 이어 외부 대체 행사도 불허",
