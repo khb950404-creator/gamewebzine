@@ -108444,7 +108444,8 @@
   "img_v": 2,
   "img_hd": "https://images.igdb.com/igdb/image/upload/t_1080p/ar12py.jpg",
   "img_src": "IGDB",
-  "video_v": 1
+  "video_v": 1,
+  "deep_try": 1
  },
  {
   "title": "에픽스토어 연말 프로모션, '그레이브야드 키퍼' 24시간 한정 무료 배포",
@@ -108634,6 +108635,235 @@
   "written": 1797791938.389859,
   "img": null,
   "img_v": 2,
+  "video_v": 1,
+  "deep_try": 1
+ },
+ {
+  "title": "엑스박스 게임패스, 12월 31일 '하우스 플리퍼' 등 8종 서비스 종료",
+  "tldr": [
+   "마이크로소프트가 오는 12월 31일 엑스박스 게임패스에서 '하우스 플리퍼'를 포함한 총 8종의 게임 서비스를 종료한다.",
+   "라인업 중 '알케론'은 서비스 종료와 함께 12월 31일 당일 게임 서버 자체가 영구 폐쇄될 예정이다.",
+   "12월 15일 6종이 이탈한 데 이어 이번 8종을 끝으로 2026년 게임패스 이탈 일정이 모두 마무리된다."
+  ],
+  "why": "12월 31일을 기점으로 '하우스 플리퍼'와 서버가 종료되는 '알케론' 등 8개 타이틀이 엑스박스 게임패스 카탈로그에서 내려간다.",
+  "body": [
+   "마이크로소프트의 게임 구독 서비스 엑스박스 게임패스에서 2026년 12월 31일을 끝으로 8개 타이틀이 카탈로그에서 제외된다.",
+   "외신 퓨어 엑스박스(Pure Xbox) 보도에 따르면, 마이크로소프트는 이번 12월 퇴출 예정작을 사전에 일괄 공지했다. 지난 12월 15일 6종의 게임이 서비스를 마쳤으며, 12월 31일에는 당초 예정됐던 7종에 서버 종료 타이틀 1종이 추가되어 총 8개 작품이 라이브러리를 떠난다.",
+   "이번 이탈 목록에는 시뮬레이션 인기작 '하우스 플리퍼'를 비롯해 일본식 RPG(JRPG) 팬층의 영향을 받는 타이틀들이 다수 포함됐다. 특히 8번째 타이틀인 '알케론(Arkheron)'은 게임패스 제외와 동시에 12월 31일부로 공식 서버가 완전히 폐쇄될 예정이다.",
+   "엑스박스 게임패스는 현재 연말을 맞아 신규 타이틀 추가가 잠시 소강상태에 접어들었으며, 마이크로소프트는 2027년 1월 새로운 라인업 추가를 이어갈 예정이다. 이용 중인 게임패스 회원은 서비스 제외 전까지 타이틀을 구매하거나 플레이를 마무리할 것을 권장한다."
+  ],
+  "category": "업계",
+  "platforms": [
+   "PC",
+   "Xbox"
+  ],
+  "games": [
+   "하우스 플리퍼",
+   "알케론"
+  ],
+  "games_en": [
+   "House Flipper",
+   "Arkheron"
+  ],
+  "hook": "게임패스 8종 퇴출",
+  "title_en": "Xbox Game Pass to Remove 8 Titles on December 31",
+  "tldr_en": [
+   "Xbox Game Pass is set to lose eight games on December 31, including House Flipper.",
+   "Multiplayer title Arkheron will depart alongside a permanent server shutdown on the same day.",
+   "This marks the final departure wave of 2026 following the exit of six titles on December 15."
+  ],
+  "hook_en": "8 Games Leaving Game Pass",
+  "check": [
+   {
+    "k": "서비스 종료일",
+    "v": "2026년 12월 31일"
+   },
+   {
+    "k": "주요 이탈작",
+    "v": "House Flipper, Arkheron 외 6종"
+   },
+   {
+    "k": "특이사항",
+    "v": "Arkheron 12월 31일 서버 종료"
+   }
+  ],
+  "takeaway": "플레이 중인 이용자는 12월 31일 전까지 플레이를 완료하거나 서비스 제외 전 구매를 고려해야 한다.",
+  "subject": "엑스박스 게임패스 12월 퇴출작",
+  "video_q": null,
+  "trust": "확인",
+  "fixes": [
+   "본문 및 요약(takeaway)에 언급된 '20% 할인 혜택'은 원문 출처에 구체적인 수치가 명시되어 있지 않아 근거 없는 정보이므로 삭제 및 수정했습니다.",
+   "게임명 표기 '아케론' → '알케론'"
+  ],
+  "status": "published",
+  "id": "9d565cc826",
+  "sources": [
+   {
+    "name": "Steam News",
+    "title": "Xbox Game Pass Is Losing 8 Games on December 31",
+    "link": "https://store.steampowered.com/news/group/1450625/view/240543238432228626",
+    "official": false
+   },
+   {
+    "name": "Pure Xbox",
+    "title": "Reminder: Eight Games Disappear From Xbox Game Pass At The End Of The Year",
+    "link": "https://www.purexbox.com/news/2026/12/reminder-eight-games-disappear-from-xbox-game-pass-at-the-end-of-the-year",
+    "official": false
+   }
+  ],
+  "ts": 1797804759.0,
+  "written": 1797806085.9272256,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/header_koreana.jpg?t=1790844381",
+  "img_v": 2,
+  "img_hd": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/613100/ss_66b4628cedb499f8c72661125cc9c800eef17ae1.1920x1080.jpg?t=1790844381",
+  "appid": 613100,
+  "img_src": "Steam 스토어",
+  "video_v": 1
+ },
+ {
+  "title": "젠틀 메이츠, '프로젝트 블렌더' 페이즈 3 우승… 개막전 코지 결장 변수",
+  "tldr": [
+   "발로란트 e스포츠 팀 젠틀 메이츠가 아인트라흐트 프랑크푸르트를 3-1로 꺾고 '프로젝트 블렌더 2026 페이즈 3' 정상에 올랐다.",
+   "듀얼리스트 코지 선수가 맹활약했으나 2월 22일 17번째 생일 전까지는 나이 제한에 걸려 VCT 2027 EMEA 킥오프 초반 결장이 확정됐다.",
+   "젠틀 메이츠는 대체 선수가 공식 실전 없이 개막전에 나서야 하는 전력 공백 과제를 안게 됐다."
+  ],
+  "why": "새 로스터로 프리시즌 대회 우승을 차지했으나 에이스 코지의 VCT 나이 제한 결장으로 개막 전력 누수가 발생했다.",
+  "body": [
+   "유럽 발로란트 프로팀 젠틀 메이츠(Gentle Mates)가 '프로젝트 블렌더 2026 페이즈 3(Project Blender 2026 Phase 3)' 결승에서 승리하며 프리시즌 대회 트로피를 차지했다.",
+   "인사이더 게이밍(Insider Gaming) 보도에 따르면 젠틀 메이츠는 5판 3선승제로 치러진 결승전에서 아인트라흐트 프랑크푸르트를 세트 스코어 3-1로 제압했다. 젠틀 메이츠는 1세트 로터스(13-3), 3세트 코로드(13-8), 4세트 바인드(13-4)를 따내며 2세트 서밋(7-13) 패배를 딛고 우승을 확정했다. 앞서 BBL과 팀 리퀴드를 꺾고 결승에 오른 기세를 이어갔다.",
+   "이번 대회에서는 팀의 신예 듀얼리스트 코지(kozzy)의 활약이 돋보였다. 코지는 레이즈와 네온을 기용한 1세트와 3세트에서 눈부신 활약을 펼쳤고, 4세트에서도 알파예르(Alfajer)와 대등한 교전력을 선보였다. 이니시에이터 포지션으로 전환한 오더 보스터(Boaster) 역시 유틸리티 활용과 에임에서 안정적인 기량을 보여줬다.",
+   "하지만 젠틀 메이츠는 VCT 2027 EMEA 킥오프 개막전을 풀 전력으로 치를 수 없게 됐다. 코지가 규정상 출전 연령(만 17세)을 채우지 못해 2027년 2월 22일 생일 전까지 공식 VCT 경기에 나설 수 없기 때문이다. 아직 대체 선수가 공식 발표되지 않은 가운데 실전 합을 맞추지 못하고 시즌을 시작해야 하는 점이 불안 요소로 지적된다."
+  ],
+  "category": "e스포츠",
+  "platforms": [
+   "PC"
+  ],
+  "games": [
+   "발로란트"
+  ],
+  "games_en": [
+   "VALORANT"
+  ],
+  "hook": "우승했지만 개막전 결장?",
+  "title_en": "Gentle Mates Wins Project Blender Phase 3 Ahead of VCT 2027",
+  "tldr_en": [
+   "Gentle Mates secured the Project Blender 2026 Phase 3 title with a 3-1 Grand Final victory.",
+   "Star Duelist kozzy led the team to victory but is ineligible for the start of VCT 2027 due to age rules.",
+   "The team must utilize an unannounced stand-in for the upcoming VCT EMEA Kickoff tournament."
+  ],
+  "hook_en": "Champion faces roster crisis",
+  "check": [
+   {
+    "k": "대회 결과",
+    "v": "젠틀 메이츠 3-1 아인트라흐트 프랑크푸르트"
+   },
+   {
+    "k": "결장 사유",
+    "v": "코지 만 17세 미만 규정 (2027년 2월 22일 해제)"
+   },
+   {
+    "k": "차기 일정",
+    "v": "VCT 2027 EMEA 킥오프"
+   }
+  ],
+  "takeaway": "젠틀 메이츠는 2027년 2월 22일 코지의 만 17세 달성 전까지 VCT 킥오프를 대체 선수 체제로 소화해야 한다.",
+  "subject": "젠틀 메이츠 발로란트 팀",
+  "video_q": null,
+  "trust": "보도",
+  "fixes": [
+   "요약(tldr)의 코지 선수 출생연도(2009년생)는 출처에 없는 추측 정보이므로 '2월 22일 17세가 되기 전까지'로 수정했습니다.",
+   "본문에서 출처에 없는 '우승 상금을 확정했다'는 표현을 '우승을 확정했다'로 수정했습니다.",
+   "본문에서 '팀 내 최다 킬을 기록했고'라는 구체적인 킬 수치 주장은 출처에 없는 내용(원문: 서버 내 최고의 활약)이므로 출처에 맞게 다듬었습니다."
+  ],
+  "status": "published",
+  "id": "2f8257523e",
+  "sources": [
+   {
+    "name": "Insider Gaming",
+    "title": "Gentle Mates Win Project Blender 2026 Phase 3",
+    "link": "https://insider-gaming.com/gentle-mates-win-project-blender-2026-phase-3/",
+    "official": false
+   }
+  ],
+  "ts": 1797801883.0,
+  "written": 1797806085.9400332,
+  "img": null,
+  "img_v": 2,
+  "video_v": 1
+ },
+ {
+  "title": "에픽게임즈, 약관 개정으로 자사 게임 콘텐츠 '생성형 AI 학습' 전면 금지",
+  "tldr": [
+   "에픽게임즈가 2027년 1월 21일부터 포트나이트 등 자사 게임의 코드와 콘텐츠를 생성형 AI 학습 데이터로 사용하는 것을 금지한다.",
+   "개정된 이용약관에는 오디오, 시각, 텍스트 등 전 영역에서 AI 프롬프트 기반 입력 및 학습용 추출 행위를 막는 조항이 신설됐다.",
+   "동시에 미성년자 계정의 정상 결제를 포함한 모든 활동 책임을 보호자에게 일임하는 규정도 함께 적용된다."
+  ],
+  "why": "게임 개발 과정에서 AI 도입을 추진해 온 에픽게임즈가 자사 지식재산권의 AI 학습 데이터 무단 활용에는 빗장을 걸었다.",
+  "body": [
+   "에픽게임즈가 2027년 1월부터 자사 게임의 모든 코드와 에셋을 생성형 AI의 학습 데이터로 활용하지 못하도록 이용약관(ToS)을 전격 개정한다.",
+   "폴리곤(Polygon) 보도에 따르면 에픽게임즈는 최근 이용자들에게 약관 개정 안내 메일을 발송했다. 이번 약관은 '포트나이트', '로켓 리그', '폴 가이즈' 등 에픽게임즈가 서비스하는 모든 타이틀에 적용되며 2027년 1월 21일부터 발효된다.",
+   "공개된 이용약관 제3조 프리뷰에 따르면, 라이선스 제품에서 추출된 코드나 콘텐츠를 생성형 AI 프로그램의 훈련 입력 데이터로 사용하거나, 해당 데이터가 모델 훈련에 쓰이는 프롬프트 기반 입력으로 투입하는 행위가 전면 금지된다. 에픽게임즈는 생성형 AI 프로그램을 텍스트, 이미지, 음성 등 신규 콘텐츠 제작을 돕거나 자동화하는 모든 머신러닝·신경망 기술로 정의했다.",
+   "한편 이번 개정안에는 미성년자 계정 관리 규정도 강화됐다. 부모나 법정대리인은 사기성 거래가 아닌 이상 미성년자 자녀의 계정 이용 및 인게임 결제 등 계정 내 모든 활동에 대해 전적인 책임을 져야 한다."
+  ],
+  "category": "업계",
+  "platforms": [
+   "PC"
+  ],
+  "games": [
+   "포트나이트",
+   "로켓 리그",
+   "폴 가이즈"
+  ],
+  "games_en": [
+   "Fortnite",
+   "Rocket League",
+   "Fall Guys"
+  ],
+  "hook": "내 게임은 학습 금지?",
+  "title_en": "Epic Games Updates Terms to Ban AI Training on Its Content",
+  "tldr_en": [
+   "Epic Games will ban the use of its game code and content for generative AI training starting January 21, 2027.",
+   "The updated terms cover major titles such as Fortnite, Rocket League, and Fall Guys.",
+   "New clauses also make legal guardians fully liable for all minor account activity and purchases."
+  ],
+  "hook_en": "Epic bans AI training",
+  "check": [
+   {
+    "k": "약관 시행일",
+    "v": "2027년 1월 21일"
+   },
+   {
+    "k": "적용 대상",
+    "v": "포트나이트, 로켓 리그, 폴 가이즈 등 자사 게임 전반"
+   },
+   {
+    "k": "주요 변경",
+    "v": "생성형 AI 학습용 데이터 추출 및 투입 금지, 보호자 결제 책임 강화"
+   }
+  ],
+  "takeaway": "에픽 계정 이용자는 2027년 1월 21일 전까지 자녀 계정 결제 설정을 확인하고 보호자 책임 조항을 숙지해야 한다.",
+  "subject": "에픽게임즈 신규 이용약관",
+  "video_q": null,
+  "trust": "보도",
+  "fixes": [
+   "요약(tldr)에서 '비정상 결제를 포함한'은 원문의 'non-fraudulent purchases(사기성이 아닌 정상적인 구매)'를 오역한 것이므로 '사기성이 아닌 정상 결제를 포함한'으로 바로잡았습니다."
+  ],
+  "status": "published",
+  "id": "39974dd879",
+  "sources": [
+   {
+    "name": "Polygon",
+    "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
+    "link": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+    "official": false
+   }
+  ],
+  "ts": 1797800631.0,
+  "written": 1797806085.9403317,
+  "img": "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ar6aet.jpg",
+  "img_v": 2,
+  "img_hd": "https://images.igdb.com/igdb/image/upload/t_1080p/ar6aet.jpg",
+  "img_src": "IGDB",
   "video_v": 1
  }
 ]
