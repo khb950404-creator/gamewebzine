@@ -112332,11 +112332,11 @@
   "edited": 1798069950.5987399
  },
  {
-  "title": "'브로테이토', AI 악성 모드 급증에 스팀 창작마당 지원 일시 중단",
+  "title": "AI 악용한 악성 모드 급증… 밸브, ‘브로테이토’ 스팀 창작마당 신규 등록 중단",
   "tldr": [
-   "인기 아레나 슈터 '브로테이토'가 AI로 제작된 악성코드 모드의 급증으로 스팀 창작마당 지원을 일시 중단했다.",
-   "개발진은 이용자 보안을 보호하기 위해 임시 폐쇄를 결정했으며, 향후 개발자 사전 승인제를 도입해 창작마당을 재개할 방침이다.",
-   "스팀에서 '압도적으로 긍정적' 평가를 유지 중인 본작은 검수 체계 구축이 완료되는 대로 배포를 정상화한다."
+   "밸브가 브로테이토의 스팀 창작마당 신규 모드 등록을 일시 중단했다.",
+   "개발진은 AI의 발달로 악성 모드 제작이 쉬워지면서 이용자 안전이 위협받고 있다고 밝혔다.",
+   "창작마당은 개발진이 모드를 사전 승인하는 방식으로 재개될 예정이다."
   ],
   "why": "생성형 AI로 제작된 악성 바이러스 모드가 다수 유포되자 '브로테이토' 개발진이 이용자 보안을 위해 스팀 창작마당을 긴급 차단했다.",
   "body": [
@@ -112355,7 +112355,7 @@
   "games_en": [
    "Brotato"
   ],
-  "hook": "AI 악성 모드에 창작마당 폐쇄",
+  "hook": "악성 모드에 창작마당 중단",
   "title_en": "Brotato Suspends Steam Workshop Over Malicious AI Mods",
   "tldr_en": [
    "Brotato developer temporarily suspended Steam Workshop support due to an influx of malicious AI-generated mods.",
@@ -112363,22 +112363,13 @@
    "Workshop access will resume once a new review process is established for the game's mod community."
   ],
   "hook_en": "Brotato Workshop Closed",
-  "check": [
-   {
-    "k": "대상 플랫폼",
-    "v": "PC (스팀)"
-   },
-   {
-    "k": "조치 내용",
-    "v": "스팀 창작마당 일시 중단 및 향후 개발자 사전 승인제 도입"
-   }
-  ],
-  "takeaway": "브로테이토 모드 다운로드가 당분간 제한되며 개발사 검수 시스템 구축 후 재개된다.",
+  "takeaway": "브로테이토는 악성코드 유포를 막기 위해 창작마당에 개발진 사전 승인제를 도입한다.",
   "subject": "브로테이토 스팀 창작마당",
   "video_q": null,
   "trust": "공식",
   "fixes": [
-   "출처에 없는 사실인 '구체적인 일정은 추후 발표할 계획'이라는 문장을 출처 내용(사전 승인제 도입 후 재개)에 맞게 수정했습니다."
+   "출처에 없는 사실인 '구체적인 일정은 추후 발표할 계획'이라는 문장을 출처 내용(사전 승인제 도입 후 재개)에 맞게 수정했습니다.",
+   "[Codex] 인스타 이슈 선정·사실 확인: 스팀 창작마당의 자유로운 모드 배포와 이용자 보안이 충돌해 밸브가 직접 신규 등록을 중단한 사례다."
   ],
   "status": "published",
   "id": "25c700849b",
@@ -112394,6 +112385,18 @@
     "title": "Brotato devs say they were forced to suspend their workshop due to rise of ‘malicious’ virus mods thanks to AI",
     "link": "https://www.destructoid.com/brotato-devs-forced-suspend-workshop-malicious-mods-ai/",
     "official": false
+   },
+   {
+    "name": "이블 엠파이어·스팀 공식 공지",
+    "title": "A word about the Workshop",
+    "link": "https://steamcommunity.com/app/1942280/allnews//1000?l=koreana",
+    "official": false
+   },
+   {
+    "name": "게임메카",
+    "title": "AI 악성 모드 확산 여파, 브로테이토 창작마당 일시 중단",
+    "link": "https://www.gamemeca.com/view.php?gid=1786291",
+    "official": false
    }
   ],
   "ts": 1798055319.0,
@@ -112403,7 +112406,37 @@
   "img_hd": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/ss_79be0eea0299da76bc50cef160fb669509f74e0b.1920x1080.jpg?t=1793641955",
   "appid": 1942280,
   "img_src": "Steam 스토어",
-  "video_v": 1
+  "video_v": 1,
+  "ig_body": [
+   "스팀 창작마당에 악성코드를 심은 모드가 잇따라 올라오자 밸브가 ‘브로테이토’의 신규 모드 등록을 일시 중단했습니다.",
+   "개발사 이블 엠파이어는 12월 23일 악성코드 자체를 모드로 위장하거나 외부 서버와 통신하는 악성 파일을 포함한 사례가 발견됐다고 밝혔습니다.",
+   "개발진은 AI의 발달로 악성 모드 제작이 쉬워지면서 매일 올라오는 악성 모드가 이용자 안전을 위협하는 수준에 이르렀다고 설명했습니다.",
+   "창작마당이 재개되면 개발진의 사전 승인을 받은 모드만 다운로드할 수 있습니다. 개발진은 장기적인 해결책을 마련하기 전까지 이 방식을 임시로 적용할 계획입니다."
+  ],
+  "check": [
+   {
+    "k": "개발진 공지",
+    "v": "2026년 12월 23일"
+   },
+   {
+    "k": "조치 주체",
+    "v": "밸브"
+   },
+   {
+    "k": "중단 범위",
+    "v": "브로테이토 스팀 창작마당 신규 모드 등록"
+   },
+   {
+    "k": "재개 후 등록 방식",
+    "v": "개발진 사전 승인제"
+   },
+   {
+    "k": "수정 가능 항목",
+    "v": "모드 이름·이미지·설명"
+   }
+  ],
+  "codex": 1798249329.63915,
+  "edited": 1798249329.63915
  },
  {
   "id": "cx-0aa4d0f04b",
@@ -113643,11 +113676,11 @@
   "video_v": 1
  },
  {
-  "title": "젠지, 인천시와 맞손… 본사·선수단 경제자유구역 이전 추진",
+  "title": "젠지, 인천으로 옮기나… 본사·선수단 이전 협의 본격화",
   "tldr": [
-   "젠지 이스포츠가 인천시와 업무협약을 맺고 글로벌 이스포츠 허브 구축과 본사 이전을 논의한다.",
-   "인천 출신인 LoL 종목 'Chovy' 정지훈과 'Siwoo' 전시우를 비롯해 발로란트 선수단이 협약식에 참석했다.",
-   "인천시는 문학경기장에 6,200억 원을 들여 최대 3만 9,000석 규모 복합돔 건립을 추진하고 있다."
+   "젠지 이스포츠가 12월 24일 인천시와 업무협약을 체결했다.",
+   "본사와 선수단의 인천경제자유구역 이전을 위한 협의에 나선다.",
+   "인천시는 6,200억 원 규모의 e스포츠·공연 복합돔 조성도 추진 중이다."
   ],
   "why": "젠지가 인천경제자유구역으로 본사와 선수단 이전을 검토하며 지자체 연계 대형 e스포츠 거점 구축에 나섰다.",
   "body": [
@@ -113668,7 +113701,7 @@
    "League of Legends",
    "VALORANT"
   ],
-  "hook": "젠지 본사 인천 이전 추진",
+  "hook": "젠지, 인천 이전 추진",
   "title_en": "Gen.G Esports Signs MOU With Incheon to Relocate HQ and Roster",
   "tldr_en": [
    "Gen.G Esports signed an MOU with Incheon Metropolitan City to build a global esports hub.",
@@ -113676,27 +113709,14 @@
    "Discussions have begun to relocate Gen.G's headquarters and team rosters to the Incheon Free Economic Zone."
   ],
   "hook_en": "Gen.G Relocating to Incheon",
-  "check": [
-   {
-    "k": "협약일",
-    "v": "24일 오후"
-   },
-   {
-    "k": "주요 논의",
-    "v": "본사 및 선수단 IFEZ 이전, 국내외 대회 유치, 교육기관 설립"
-   },
-   {
-    "k": "사업 개시",
-    "v": "내년부터 단계적 전개"
-   }
-  ],
-  "takeaway": "젠지와 인천시의 실무협의체 논의에 따라 본사 및 선수단의 인천경제자유구역 이전이 구체화될 예정이다.",
+  "takeaway": "젠지와 인천시가 업무협약을 체결했으며 본사와 선수단 이전은 세부 협의를 거쳐야 한다.",
   "subject": "젠지 인천시 업무협약",
   "video_q": null,
   "trust": "보도",
   "fixes": [
    "출처에 '2026년 12월' 및 '어제'라는 표현이 없으므로 '24일'로 수정했습니다.",
-   "사업 개시 시점이 출처에는 '내년부터'로 되어 있으나 기사 본문과 check에 '2027년부터'로 잘못 적혀 있어 출처대로 '내년부터'로 수정했습니다."
+   "사업 개시 시점이 출처에는 '내년부터'로 되어 있으나 기사 본문과 check에 '2027년부터'로 잘못 적혀 있어 출처대로 '내년부터'로 수정했습니다.",
+   "[Codex] 인스타 이슈 선정·사실 확인: LCK 대표 구단 젠지의 인천 이전 가능성을 두고 팬들의 관심이 집중됐다. 본사·선수단 이전 추진과 실제 확정 여부가 핵심이다."
   ],
   "status": "published",
   "id": "d63e94b375",
@@ -113706,13 +113726,67 @@
     "title": "젠지, 인천시와 ‘글로벌 이스포츠 허브’ 구축 ‘맞손’",
     "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311713",
     "official": false
+   },
+   {
+    "name": "게임조선",
+    "title": "젠지 이스포츠, 인천광역시와 업무협약 체결… 본사 및 선수단 이전 협의 본격화",
+    "link": "https://www.gamechosun.co.kr/webzine/article/view.php?from=articlelist&no=229603",
+    "official": false
+   },
+   {
+    "name": "연합뉴스",
+    "title": "인천시, e스포츠 구단 젠지와 'e스포츠 활성화' 업무협약",
+    "link": "https://www.yna.co.kr/view/AKR20261224155000065?section=local%2Fincheon%2Findex",
+    "official": false
+   },
+   {
+    "name": "인천게릴라뉴스",
+    "title": "인천시·젠지, e스포츠 대회 유치와 인재 양성 협력…본사 이전은 협의 예정",
+    "link": "https://www.ingnews.kr/news/articleView.html?idxno=20284",
+    "official": false
+   },
+   {
+    "name": "인천일보 인터넷신문 더인천",
+    "title": "인천·젠지, e스포츠 산업 협력… 본사·선수단 이전도 협의",
+    "link": "https://www.theicn.co.kr/news/articleView.html?idxno=12380",
+    "official": false
    }
   ],
   "ts": 1798189845.2388473,
   "written": 1798190130.1419442,
   "img": null,
   "img_v": 2,
-  "video_v": 1
+  "video_v": 1,
+  "ig_body": [
+   "LCK 대표 구단 젠지 이스포츠가 본사와 선수단의 인천 이전을 추진합니다.",
+   "젠지는 12월 24일 인천시와 e스포츠 산업 활성화를 위한 업무협약을 체결했습니다. 협약식에는 인천 출신인 ‘쵸비’ 정지훈과 ‘시우’ 전시우도 참석했습니다.",
+   "젠지는 인천경제자유구역청과 이전 부지와 행정 지원 방안을 협의할 예정입니다. 구체적인 이전 장소와 일정은 아직 확정되지 않았습니다.",
+   "인천시는 문학주경기장 부지에 6,200억 원을 투입해 기본 3만 석 규모의 공연·e스포츠 복합돔을 조성하는 사업도 추진하고 있습니다."
+  ],
+  "check": [
+   {
+    "k": "협약 체결",
+    "v": "2026년 12월 24일"
+   },
+   {
+    "k": "이전 추진 대상",
+    "v": "젠지 본사·선수단"
+   },
+   {
+    "k": "이전 협의 지역",
+    "v": "인천경제자유구역(IFEZ)"
+   },
+   {
+    "k": "복합돔 사업비",
+    "v": "6,200억 원 계획"
+   },
+   {
+    "k": "복합돔 규모",
+    "v": "기본 3만 석 계획"
+   }
+  ],
+  "codex": 1798249329.63915,
+  "edited": 1798249329.63915
  },
  {
   "title": "파이널 판타지 14, 2027년 1월 '제95회 프로듀서 레터 라이브' 및 '천성절' 이벤트 개최",
