@@ -67,6 +67,8 @@ def epic_free():
         else:
             lines.append("받으면 영구 소장")
         out.append({"name": e["title"], "img": img, "chip": "무료", "orig": orig,
+                    "until": datetime.fromisoformat(free[0]["endDate"].replace("Z", "+00:00")).timestamp(),
+                    "steam_price": re.sub(r"[^0-9,]", "", (info or {}).get("price") or ""),
                     "appid": (info or {}).get("appid"), "lines": lines})
     return out
 

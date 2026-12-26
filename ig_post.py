@@ -9,7 +9,7 @@
           IG_PER_RUN(기본 1), IG_DAILY(기본 4)
 """
 import hashlib, json, os, re, shutil, sys, time, urllib.error, urllib.parse, urllib.request
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -431,8 +431,22 @@ def price_hook(deals, fallback):
 
 
 def free_hook(items, fallback):
-    """공짜 게임 릴스 첫 화면: 정가가 확인된 무료 배포작이 있으면 그 정가를 앞세운다 ("33,000원 게임이 이번 주 공짜").
-    PS 플러스는 구독자 조건부라 대상에서 뺀다. → (훅, 보조 한 줄, 그 게임을 맨 앞으로 옮긴 목록)."""
+    """공짜 게임 릴스 첫 화면. → (훅, 보조 한 줄, 그 게임을 맨 앞으로 옮긴 목록).
+    ① 이틀 안에 끝나는 배포작이 있으면 게임 이름과 마감 시각 ("Sea of Stars 26일 새벽 1시까지 공짜").
+       에픽 연말 배포는 24시간짜리인데 "이번 주 공짜 게임 1개"로 나가 마감이 안 보였다 (12/25, 평균 시청 2.2초).
+       '오늘·내일'은 게시가 밀리면 틀린 말이 되므로 날짜로 쓴다.
+    ② 정가가 확인된 배포작이 있으면 그 정가 ("33,000원 게임이 이번 주 공짜").
+    PS 플러스는 구독자 조건부라 대상에서 뺀다."""
+    now = time.time()
+    ending = [x for x in items if x.get("chip") == "무료" and 0 < (x.get("until") or 0) - now <= 48 * 3600]
+    if ending:
+        top = min(ending, key=lambda x: x["until"])
+        end = datetime.fromtimestamp(top["until"], timezone(timedelta(hours=9)))
+        name = re.sub(r":?\s+\w+ Edition$", "", top["name"])
+        # 스팀 가격은 판이 다를 수 있어 큰 글씨로 쓰지 않고 '스팀'이라고 밝힌다
+        sub = "에픽게임즈 무료 배포" + (f" · 스팀 {top['steam_price']}원" if top.get("steam_price") else "")
+        when = sale_end_text(end).split(" ", 1)[1]  # '12월 26일(토) 새벽 1시까지' → '26일(토) 새벽 1시까지'
+        return f"{name} {when} 공짜", sub, [top] + [x for x in items if x is not top]
     paid = [x for x in items if x.get("chip") == "무료" and (x.get("orig") or 0) >= 10000]
     if not paid:
         return fallback, None, items
@@ -557,9 +571,13 @@ def prepare_deals(queue, posted):
                      sub=f"{until} · 한국어 지원 위주" if until else "역대 최저가 · 한국어 지원 위주로 골랐습니다")
         slides, deals = dc.build(10, **cover)
         key = f"sale-{sale[0]}"
-        head = f"🔥 스팀 {sale[1]} 시작! 지금 사야 할 게임 {len(deals)}" + (f"\n⏰ {until} (한국 시간)" if until else "")
-        queue.append({"id": key, "kind": "deal", "cover": cover, "files": save_slides(key, slides), "appids": [x["appid"] for x in deals],
-                      "caption": deal_caption(deals, head)})
+        ends = {"until": sale[2].replace(tzinfo=timezone(timedelta(hours=9))).timestamp()} if sale[2] else {}  # 마감 뒤 게시 방지
+        def head(n):
+            return f"🔥 스팀 {sale[1]}, 지금 사야 할 게임 {n}" + (f"\n⏰ {until} (한국 시간)" if until else "")
+        # 세일 마감을 시각까지 적었으면 게임별 날짜는 뺀다 (원본이 해외 날짜라 '1월 4일까지'로 하루 어긋나 보였다)
+        cap_deals = [{**x, "expiry": ""} for x in deals] if until else deals
+        queue.append({"id": key, "kind": "deal", **ends, "cover": cover, "files": save_slides(key, slides), "appids": [x["appid"] for x in deals],
+                      "caption": deal_caption(cap_deals, head(len(deals)))})
         # 같은 세일을 릴스로도: 사진 카드는 도달 4~6, 릴스는 100 이상 (12/6 성장 보고). 첫 화면은 가격, 끝 화면은 마감 시각
         from reels import render_deals
         rk = key + "-reel"
@@ -567,8 +585,8 @@ def prepare_deals(queue, posted):
         end_text = (until.replace("까지", " 종료"), "저장해두세요") if until else None
         (SITE / IGDIR / rk).mkdir(parents=True, exist_ok=True)
         render_deals(order, SITE / IGDIR / rk / "reel.mp4", hook, key=rk, hook_sub=sub, end_text=end_text)
-        queue.append({"id": rk, "kind": "reel", "files": ["reel.mp4"], "appids": [x["appid"] for x in order],
-                      "hook": hook, "hook_sub": sub, "end_text": end_text, "caption": deal_caption(deals[:5], head)})
+        queue.append({"id": rk, "kind": "reel", **ends, "files": ["reel.mp4"], "appids": [x["appid"] for x in order],
+                      "hook": hook, "hook_sub": sub, "end_text": end_text, "caption": deal_caption(cap_deals[:5], head(len(deals[:5])))})
         print(f"인스타 준비: 대형 세일 특집 {sale[1]} (카드 + 릴스)")
     # ② 주간 역대 최저가 (금요일 17시 이후, 주 1회)
     wk = f"deals-{now.isocalendar()[0]}-{now.isocalendar()[1]:02d}"
@@ -1280,6 +1298,10 @@ def _publish():
     arts = {a["id"]: a for a in load(DATA / "articles.json", [])}
     today = datetime.now().strftime("%Y-%m-%d")
     def fresh(q):
+        # 마감이 있는 게시물(세일 특집·무료 배포): 끝났거나 3시간도 안 남았으면 올리지 않는다
+        ends = [q["until"]] if q.get("until") else [x["until"] for x in q.get("tips") or [] if x.get("until")]
+        if ends and min(ends) - time.time() < 3 * 3600:
+            return False
         if q.get("feature"):
             return True
         if q.get("tips"):  # 꿀팁 릴스는 만든 주 안에서만 (3일 지나면 날짜가 틀어진다)
@@ -1288,7 +1310,7 @@ def _publish():
             return q["id"].endswith(today) or q["id"].endswith(today.replace("-", ""))
         # 주간 시리즈(deals-2026-46 등): 그 주가 지나면 '이번 주'가 틀린 말이 된다. 기사가 없는 항목이라 아래 30시간
         # 규칙에 안 걸려 4주 전 할인 카드가 대기열에 남아 있었다 (2026-12-13). 다음 주 월요일까지만 둔다
-        wk = re.search(r"-(\d{4})-(\d{2})$", q["id"])
+        wk = re.search(r"-(\d{4})-(\d{2})(?:-reel)?$", q["id"])
         if wk:
             week_start = datetime.strptime(f"{wk[1]}-{wk[2]}-1", "%G-%V-%u")
             return datetime.now() - week_start < timedelta(days=8)
@@ -1301,10 +1323,14 @@ def _publish():
     order = {"reel": 0, "series": 1, "deal": 2, "news": 3}
     # 꿀팁 릴스(수·금)는 2주 연속 특집(젤다·프래그먼터리 오더)에 밀려 한 번도 못 올라갔다 (11-04 chk 3일 대기 후 폐기)
     # → 특집과 같은 첫 단계로 올리고, 만든 지 20시간이 지나면 같은 단계(GTA·젤다) 특집보다 먼저. 롤드컵(0단계)은 그대로 위
-    queue.sort(key=lambda q: (not (q.get("feature") or q.get("tips")), not q.get("breaking"),
-                              min(1, priority(arts.get(q["id"]) or {"title": q.get("caption", "")[:80]})) if q.get("tips")
+    # 시즌 세일 특집 릴스(세일당 한 번)도 첫 단계로: Codex 지정 기사가 하루 3건을 다 채워 겨울 세일 릴스가
+    # 12/19부터 일주일 동안 한 번도 못 나갔다 (2026-12-26)
+    def sale_reel(q):
+        return q.get("kind") == "reel" and q["id"].startswith("sale-")
+    queue.sort(key=lambda q: (not (q.get("feature") or q.get("tips") or sale_reel(q)), not q.get("breaking"),
+                              min(1, priority(arts.get(q["id"]) or {"title": q.get("caption", "")[:80]})) if q.get("tips") or sale_reel(q)
                               else priority(arts.get(q["id"]) or {"title": q.get("caption", "")[:80]}),
-                              not (q.get("tips") and time.time() - q.get("made", time.time()) > 20 * 3600),
+                              not (sale_reel(q) or (q.get("tips") and time.time() - q.get("made", time.time()) > 20 * 3600)),
                               order.get(q.get("kind", "news"), 4)))  # 속보 > 롤드컵 > GTA 6 > 나머지
     budget = int(os.environ.get("IG_PUBLISH_MAX", 99))  # 시간대 실행에서는 2건씩
     # 인사이트 학습: 반응 좋은 시간대엔 1건 더, 약한 시간대엔 1건 덜 (강제 게시 땐 그대로)
