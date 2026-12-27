@@ -467,7 +467,10 @@ def chk_hook(items, fallback):
     today = datetime.now()
     # 12월에 1/3 같은 날짜는 해를 넘긴 것: 월이 오늘보다 작으면 뒤로 보낸다
     top = min(dated, key=lambda x: (first_date(x)[0] < today.month, first_date(x)))
-    return f"{top['name']} {top['chip']}", f"{fallback} {len(items)}개", [top] + [x for x in items if x is not top]
+    name, word = top["name"], top["chip"].split()[-1]
+    if name.endswith(" " + word):  # '아이온 2 업데이트 12/23 업데이트'처럼 같은 말이 두 번 나오던 것 (12/24)
+        name = name[:-len(word)].rstrip()
+    return f"{name} {top['chip']}", f"{fallback} {len(items)}개", [top] + [x for x in items if x is not top]
 
 
 def rebuild_deal(q):
@@ -556,6 +559,12 @@ def steam_price(appid):
         return None
 
 
+def sale_covered(posted, days=10):
+    """시즌 세일 릴스가 최근 나갔나. 세일 중의 '주간 최저가'와 세일 카드는 같은 게임·같은 가격이라 반복이 된다
+    (12/26 세일 릴스 5개와 대기 중이던 주간 할인 릴스 5개 중 2개가 같은 게임)."""
+    return any(k.startswith("sale-") and time.time() - v.get("ts", 0) < days * 86400 for k, v in posted.items())
+
+
 def prepare_deals(queue, posted):
     if not (DATA / "deals.json").exists():
         return
@@ -591,7 +600,7 @@ def prepare_deals(queue, posted):
     # ② 주간 역대 최저가 (금요일 17시 이후, 주 1회)
     wk = f"deals-{now.isocalendar()[0]}-{now.isocalendar()[1]:02d}"
     force = os.environ.get("IG_FORCE") == "1"  # 수동 즉시 게시 (요일·시간 조건 무시)
-    if (force or (now.weekday() == 4 and now.hour >= 17)) and wk not in keys:
+    if (force or (now.weekday() == 4 and now.hour >= 17)) and wk not in keys and not sale_covered(posted):
         slides, deals = dc.build(7, skip=skip)
         queue.append({"id": wk, "kind": "deal", "files": save_slides(wk, slides), "appids": [x["appid"] for x in deals],
                       "caption": deal_caption(deals, f"[알트탭 주간 할인] 이번 주 Steam 역대 최저가 {len(deals)}")})
@@ -613,9 +622,11 @@ def prepare_deals(queue, posted):
         from reels import render_tips as _rt
         arts = [a for a in load(DATA / "articles.json", []) if a.get("img") and a.get("trust") != "루머"
                 and time.time() - a.get("written", a["ts"]) < 7 * 86400]
+        from webzine import game_key
         top, used = [], set()
         for a in sorted(arts, key=lambda a: -popularity(a)):
-            gs = {g.lower() for g in (a.get("games_en") or [])} or {a["id"]}
+            # 'GTA 6'와 'Grand Theft Auto VI'를 다른 게임으로 봐서 12/27 TOP5에 GTA가 두 번 들어갔다
+            gs = {game_key(g) for g in (a.get("games_en") or []) + (a.get("games") or [])} or {a["id"]}
             if gs & used:
                 continue
             top.append(a)
@@ -626,14 +637,16 @@ def prepare_deals(queue, posted):
             # 항목마다 무슨 일인지(제목) + 핵심 숫자·날짜 한 줄. 이름만 나열하면 겉핥기
             items = [{"name": a.get("subject") or (a.get("games") or [a["title"]])[0], "img": a.get("img_hd") or a["img"],
                       "chip": f"TOP {i}", "appid": a.get("appid"), "art": a["id"], "id": a["id"],
-                      "lines": [a["title"]] + (_tips.lines_of(a, 1) if a.get("check") else [])}
+                      "lines": [a["title"]] + _tips.news_line(a)}
                      for i, a in enumerate(top, 1)]
             hook = f"이번 주 게임 뉴스 TOP{len(items)}"
             (SITE / IGDIR / tk).mkdir(parents=True, exist_ok=True)
-            _rt(items, SITE / IGDIR / tk / "reel.mp4", hook, key=tk)
+            end_text = ("이번 주 게임 뉴스", "여기까지")  # '놓치기 전에 저장'은 뉴스 정리에 맞지 않는 말이었다
+            _rt(items, SITE / IGDIR / tk / "reel.mp4", hook, key=tk, end_text=end_text)
             queue.append({"id": tk, "kind": "reel", "files": ["reel.mp4"], "hook": hook, "tips": items, "made": time.time(),
+                          "end_text": end_text,
                           "caption": _tips.caption(f"[알트탭 주간 TOP{len(items)}] {hook}", items,
-                                                   ["게임뉴스", "주간게임뉴스", "알트탭", "gamingnews", "gaming"])})
+                                                   ["게임뉴스", "주간게임뉴스", "알트탭", "gamingnews", "gaming"], closing="")})
             print("인스타 준비: 주간 TOP5 릴스")
     # ⑥ 실전 꿀팁 릴스 (저장 유도): 수요일 18시 '이번 주 놓치면 손해', 금요일 9시 '이번 주 공짜 게임'
     import tips
@@ -894,7 +907,8 @@ def regen_one(q, arts):
             render(a, folder / "reel.mp4", lang=PROFILE, handle=HANDLE_P)
         elif q.get("tips"):  # 꿀팁 릴스
             from reels import render_tips
-            render_tips(q["tips"], folder / "reel.mp4", q["hook"], key=q["id"], hook_sub=q.get("hook_sub"))
+            render_tips(q["tips"], folder / "reel.mp4", q["hook"], key=q["id"], hook_sub=q.get("hook_sub"),
+                        **({"end_text": q["end_text"]} if q.get("end_text") else {}))
         elif q.get("appids"):  # 할인 릴스
             rebuild_deal(q)
     elif kind == "series":
@@ -1302,6 +1316,11 @@ def _publish():
         ends = [q["until"]] if q.get("until") else [x["until"] for x in q.get("tips") or [] if x.get("until")]
         if ends and min(ends) - time.time() < 3 * 3600:
             return False
+        if q["id"].startswith(("deals-", "sale-")) and sale_covered(posted):
+            return False
+        # Codex 뉴스: 고른 지 사흘이 지나면 새 소식이 아니다 (12/23에 고른 디플러스 기아 기사가 12/27에 나갔다)
+        if q.get("codex") and time.time() - q.get("made", time.time()) > 72 * 3600:
+            return False
         if q.get("feature"):
             return True
         if q.get("tips"):  # 꿀팁 릴스는 만든 주 안에서만 (3일 지나면 날짜가 틀어진다)
@@ -1327,7 +1346,10 @@ def _publish():
     # 12/19부터 일주일 동안 한 번도 못 나갔다 (2026-12-26)
     def sale_reel(q):
         return q.get("kind") == "reel" and q["id"].startswith("sale-")
-    queue.sort(key=lambda q: (not (q.get("feature") or q.get("tips") or sale_reel(q)), not q.get("breaking"),
+    # 하루 넘게 기다린 Codex 뉴스는 맨 앞: 새 GTA 소식이 계속 앞질러 다른 이슈가 나흘 밀렸다
+    def waited(q):
+        return bool(q.get("codex")) and time.time() - q.get("made", time.time()) > 24 * 3600
+    queue.sort(key=lambda q: (not waited(q), not (q.get("feature") or q.get("tips") or sale_reel(q)), not q.get("breaking"),
                               min(1, priority(arts.get(q["id"]) or {"title": q.get("caption", "")[:80]})) if q.get("tips") or sale_reel(q)
                               else priority(arts.get(q["id"]) or {"title": q.get("caption", "")[:80]}),
                               not (sale_reel(q) or (q.get("tips") and time.time() - q.get("made", time.time()) > 20 * 3600)),

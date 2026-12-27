@@ -94,6 +94,16 @@ def score(m):
     return eng + 0.02 * (x.get("reach") or x.get("views") or 0)
 
 
+def learn_score(m):
+    """학습용 점수. 릴스는 평균 시청 시간(초)이 중심이다: 도달이 100~129에 고정돼 있고 댓글 1개는 우리가 단
+    해시태그 댓글이라, score 로는 저장 1개가 순위를 정했다 (2026-12-27: 시청이 가장 짧은 '할인·이벤트'가 만점).
+    공유·저장은 합쳐 5개까지만 더한다: 몇 개로 묶음 전체가 뒤집히지 않게."""
+    x = m["m"]
+    if m["kind"] != "reel":
+        return score(m)
+    return x.get("ig_reels_avg_watch_time", 0) / 1000 + min(5, x.get("shares", 0) + x.get("saved", 0))
+
+
 def group(items, key):
     d = defaultdict(list)
     for it in items:
@@ -103,7 +113,7 @@ def group(items, key):
     return {k: (sum(v) / len(v), len(v)) for k, v in d.items()}
 
 
-def group_median(items, key):
+def group_median(items, key, score=score):
     """group 과 같지만 묶음의 대표값이 중앙값 (학습값용: 터진 게시물 하나가 묶음 전체를 끌어올리지 않게)."""
     d = defaultdict(list)
     for it in items:
@@ -126,13 +136,14 @@ def learn():
     def rel(gr, min_n, base=base):  # 평균 대비 배율 (-1~+1 범위로 눌러서)
         return {k: round(max(-1, min(1, (v / base) - 1)), 2) for k, (v, n) in gr.items() if n >= min_n}
     # 이미지 게시물은 도달이 릴스보다 훨씬 낮아 섞으면 형식 차이가 게임·시간대 점수로 샌다 → 릴스끼리만 비교
-    reels = [m for m in items if m["kind"] == "reel"]
-    rbase = median(score(m) for m in reels) if reels else 1
+    # 도달 20 미만(배포가 막힌 게시물)은 시청 시간이 두세 명 값이라 뺀다. 묶음은 3건부터
+    reels = [m for m in items if m["kind"] == "reel" and m["m"].get("reach", 0) >= 20 and m["m"].get("ig_reels_avg_watch_time")]
+    rbase = median(learn_score(m) for m in reels) if reels else 1
     g.save(LEARN, {
         "n": len(items), "updated": time.time(),
-        "category": rel(group_median(reels, lambda m: m.get("category")), 2, rbase or 1),
-        "game": rel(group_median(reels, lambda m: (m["games"] or [None])[0] and m["games"][0].lower()), 2, rbase or 1),
-        "hour": rel(group_median(reels, lambda m: m["hour"]), 2, rbase or 1),
+        "category": rel(group_median(reels, lambda m: m.get("category"), learn_score), 3, rbase or 1),
+        "game": rel(group_median(reels, lambda m: (m["games"] or [None])[0] and m["games"][0].lower(), learn_score), 3, rbase or 1),
+        "hour": rel(group_median(reels, lambda m: m["hour"], learn_score), 3, rbase or 1),
         "kind": rel(group_median(items, lambda m: m["kind"]), 2),
     })
 

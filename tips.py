@@ -176,7 +176,8 @@ def upcoming(a):
 def chip_of(a):
     """칩: 오늘 이후 가장 먼저 챙길 날짜 + 무엇 (예: '11/12 프리로드', '11/2 마감')."""
     today = datetime.now().date()
-    keys = ("마감", "프리로드", "시작", "기간", "출시", "발매", "배포", "업데이트")  # 업데이트: '12/23까지'로 잘못 나오던 것 (2026-12-20)
+    # 업데이트: '12/23까지'로 잘못 나오던 것 (2026-12-20). 종료: 게임패스 '서비스 종료일'이 날짜만 '까지'로 나오던 것
+    keys = ("마감", "종료", "프리로드", "시작", "기간", "출시", "발매", "배포", "업데이트")
     hits = []
     for c in a.get("check") or []:
         ds = [d for d in _dates(c["v"]) if d >= today]
@@ -197,17 +198,41 @@ def lines_of(a, n=3):
     """알맹이: 체크 포인트 중 날짜·숫자·고유명사가 있는 행을 '항목 값'으로."""
     today = datetime.now().date()
     # 이미 지난 날짜만 있는 행(예: 끝난 10월 게임 마감)은 '놓치면 손해'에서 뺀다
-    rows = [c for c in a.get("check") or [] if c["k"] not in ("플랫폼",)
+    rows = [c for c in a.get("check") or [] if "플랫폼" not in c["k"]
             and not (_dates(c["v"]) and all(d < today for d in _dates(c["v"])))]
     rows.sort(key=lambda c: -len(re.findall(r"\d", c["v"])))
     out = [f"{c['k']}  {c['v']}" for c in rows[:n]]
     return out or [a["takeaway"]]
 
 
+# 기한이 지나면 실제로 잃는 것: 무료 수령, 보상, 할인, 서비스 종료
+LOSS = re.compile(r"무료|보상|할인|세일|증정|지급|수령|드롭스|서비스 종료|서버 종료|퇴출|이탈|체험")
+
+
+def losable(a):
+    """놓치면 정말 손해인 소식인가: 9일 안에 '끝나는' 날이 있고, 그때 잃는 것(무료·보상·할인·종료)이 있다.
+    12/24 릴스는 해외 서버 패치(아이온 2, 중부유럽 시간)가 첫 화면을 차지했고 평균 시청이 1.8초로 5회 중 가장 짧았다."""
+    if not chip_of(a).endswith(("마감", "종료", "까지")):
+        return False
+    text = " ".join([a["title"], a.get("takeaway", "")] + [c["k"] + " " + c["v"] for c in a.get("check") or []])
+    return bool(LOSS.search(text)) and "CET" not in text
+
+
+def chk_lines(a):
+    """'놓치면 손해' 두 줄: 언제까지(칩과 같은 날짜) → 무엇을 받거나 잃나.
+    숫자 많은 순서로만 고르면 둘째 줄이 '차기 패치 일정' 같은 상관없는 행이 됐다. 내용 행이 없으면 정리 문장을 쓴다."""
+    m, d = chip_of(a).split()[0].split("/")
+    day = f"{m}월 {d.rstrip('까지')}일"
+    rows = lines_of(a, 6)
+    when = [r for r in rows if day in r][:1]
+    what = [r for r in rows if r not in when and LOSS.search(r)]
+    return when + (what[:2] or ([a["takeaway"]] if a["takeaway"] not in when else []))
+
+
 def weekly_checklist(arts, popularity, n=4):
     """이번 주 놓치면 손해인 것: 정리 문장(takeaway)이 있는 최근 기사 중 인기순, 게임당 하나."""
     cand = [a for a in arts if a.get("takeaway") and a.get("img") and time.time() - a.get("written", a["ts"]) < 10 * 86400
-            and upcoming(a)]
+            and a.get("status", "published") == "published" and upcoming(a) and losable(a)]
     items, used = [], set()
     for a in sorted(cand, key=lambda a: -popularity(a)):
         keys = {g.lower() for g in (a.get("games") or []) + (a.get("games_en") or [])} | {str(a.get("appid") or a["id"]), a["img"]}
@@ -216,17 +241,29 @@ def weekly_checklist(arts, popularity, n=4):
         used |= keys
         name = a.get("subject") or (a.get("games") or [re.split(r"[,…]", a["title"])[0]])[0]
         items.append({"name": name, "img": a.get("img_hd") or a["img"], "chip": chip_of(a), "appid": a.get("appid"), "art": a["id"],
-                      "lines": lines_of(a), "id": a["id"]})
+                      "lines": chk_lines(a), "id": a["id"]})
         if len(items) == n:
             break
     return items
 
 
-def caption(title, items, tags):
+def news_line(a):
+    """주간 TOP5 둘째 줄: 요약 세 문장 중 제목과 가장 덜 겹치는 문장.
+    체크 포인트에서 숫자가 많은 행을 뽑았더니 제목을 되풀이하거나("저장소 2,441개") 뜻 없는 행("집계 기간")이 나갔다."""
+    title = set(re.findall(r"[0-9a-z가-힣]{2,}", a["title"].lower()))
+
+    def overlap(t):
+        words = re.findall(r"[0-9a-z가-힣]{2,}", t.lower())
+        return sum(any(w.startswith(k) for k in title) for w in words) / max(1, len(words))
+    lines = [t for t in a.get("tldr") or [] if len(t) <= 75]
+    return [min(lines, key=overlap).rstrip(".")] if lines else []
+
+
+def caption(title, items, tags, closing="저장해 두면 마감 전에 다시 꺼내 볼 수 있어요."):
     lines = [title, ""]
     for i, x in enumerate(items, 1):
         lines += [f"{i}. {x['name']}"] + [f"   {ln}" for ln in x["lines"]]
-    lines += ["", "저장해 두면 마감 전에 다시 꺼내 볼 수 있어요.", "", " ".join("#" + t for t in tags[:5])]  # 해시태그 5개 한도
+    lines += ["", *([closing, ""] if closing else []), " ".join("#" + t for t in tags[:5])]  # 해시태그 5개 한도
     return "\n".join(lines)[:2100]
 
 
