@@ -115162,5 +115162,94 @@
   "appid": 2486820,
   "img_src": "Steam 스토어",
   "video_v": 1
+ },
+ {
+  "title": "소니, PS 이용자 데이터 'AI 학습' 활용 약관 소급 적용 논란",
+  "tldr": [
+   "소니 인터랙티브 엔터테인먼트가 이용자 개인정보를 AI 및 머신러닝 학습에 활용하는 약관 개정을 공지했다.",
+   "개정 약관은 2026년 9월 29일 이미 발효됐으나, 소니는 3개월이 지난 12월 하순에야 이메일로 알렸다.",
+   "음성·텍스트 메시지와 이용자 제작 콘텐츠까지 수집 대상에 포함됐으나 AI 학습 전용 거부 기능은 없다."
+  ],
+  "why": "소니가 사전 고지 없이 3개월 전부터 이용자 데이터를 AI 모델 학습에 활용할 수 있도록 약관을 소급 적용해 반발이 일고 있다.",
+  "body": [
+   "소니 인터랙티브 엔터테인먼트(이하 SIE)가 이용자 개인정보를 인공지능(AI)과 머신러닝 모델 학습에 활용할 수 있도록 개인정보처리방침을 개정하고 최근 이용자들에게 통지했다. 그러나 실제 약관 적용일이 이메일 공지 시점보다 3개월 앞선 데다, AI 학습 목적의 데이터 수집을 거부할 선택지가 마련되지 않아 논란이 확산되고 있다.",
+   "IGN과 폴리곤 등 주요 외신에 따르면 SIE는 지난주부터 글로벌 이용자를 대상으로 '글로벌 개인정보처리방침 개정' 안내 메일을 발송했다. SIE는 공지에서 \"AI 구동 도구와 기능을 비롯해 새로운 기술을 개발, 강화, 최적화하는 데 이용자 개인정보를 사용하는 방식을 더 잘 설명하고자 정책을 확장하고 명확히 했다\"라며 변경 사항 적용을 위해 이용자가 취해야 할 조치는 없다고 밝혔다.",
+   "개정 약관 세부 내용에 따르면 소니는 사용자 인터페이스 최적화와 게임 성능 향상뿐 아니라 인공지능 및 머신러닝 모델의 개발과 훈련에 이용자 개인정보를 활용한다. 수집 대상에는 계정 정보, 결제 내역, 생년월일뿐만 아니라 음성 및 텍스트 메시지, 이용자 제작 콘텐츠(UGC), 설문조사, 게임 내 활동 스트림 등 서비스 전반에서 발생한 데이터가 대거 포함됐다. 코타쿠의 아카이브 분석 보도에 따르면 해당 조항은 지난 9월 30일 미국 공식 약관 웹페이지에 조용히 반영됐다.",
+   "가장 큰 반발을 부른 대목은 통지 지연과 거부권 부재다. 약관 발효 시점이 2026년 9월 29일로 명시돼 있어 SIE가 3개월간 공지 없이 정책을 적용해 온 셈이 됐다. 아울러 계정 설정의 개인정보 보호 항목에는 데이터 제공 수준을 '전체(Full)'와 '제한(Limited)'으로 나누는 선택지만 존재할 뿐, AI 및 머신러닝 학습에 한해 데이터 수집을 차단하는 옵트아웃 기능은 제공되지 않고 있다.",
+   "플레이스테이션 계정을 보유한 이용자는 계정 내 개인정보 설정을 통해 공유 데이터 수준을 '제한'으로 낮추거나 맞춤형 콘텐츠 수신을 끌 수 있다. 또한 SIE를 상대로 계정에 보관된 개인정보 내역 조회를 요청할 수 있으나, AI 전용 학습 배제 기능은 현재 지원되지 않는다."
+  ],
+  "category": "업계",
+  "platforms": [
+   "PS5"
+  ],
+  "games": [],
+  "games_en": [],
+  "hook": "내 데이터가 AI 학습용?",
+  "title_en": "Sony Quietly Uses PlayStation Data to Train AI",
+  "tldr_en": [
+   "Sony updated its privacy policy to allow user data to be used for training AI and machine learning models.",
+   "The change took effect on September 29, 2026, but Sony only notified users via email three months later.",
+   "The collected data includes voice and text messages, and there is currently no option to opt out of AI training."
+  ],
+  "hook_en": "Sony Trains AI on You",
+  "check": [
+   {
+    "k": "약관 발효일",
+    "v": "2026년 9월 29일"
+   },
+   {
+    "k": "이메일 공지 시점",
+    "v": "2026년 12월 하순"
+   },
+   {
+    "k": "수집 항목",
+    "v": "계정·결제 정보, 음성 및 텍스트 메시지, UGC 등"
+   },
+   {
+    "k": "AI 학습 전용 거부 기능",
+    "v": "미지원 (전체/제한 설정만 가능)"
+   }
+  ],
+  "takeaway": "계정 설정의 개인정보 메뉴에서 데이터 공유 범위를 '제한'으로 변경하거나 맞춤형 콘텐츠 설정을 끌 수 있다.",
+  "subject": "플레이스테이션 개인정보처리방침",
+  "video_q": null,
+  "trust": "공식",
+  "fixes": [
+   "약관 웹페이지의 아카이브 반영 시점(9월 30일)은 코타쿠(Kotaku) 단독 취재 보도임에도 '외신 보도'로 뭉뚱그려 표기되어 출처 매체명을 구체적으로 명시하도록 수정",
+   "소니 인터랙티브 엔터테인먼트의 공식 약관 개정 및 이용자 안내 공지 메일을 전한 보도이므로 trust 값을 '확인'에서 '공식'으로 수정"
+  ],
+  "status": "published",
+  "id": "4d716e6904",
+  "sources": [
+   {
+    "name": "IGN",
+    "title": "PlayStation Privacy Policy Update Allows Sony to Develop and Train AI With Users' Personal Information",
+    "link": "https://www.ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information",
+    "official": false
+   },
+   {
+    "name": "Polygon",
+    "title": "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI",
+    "link": "https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/",
+    "official": false
+   },
+   {
+    "name": "Kotaku",
+    "title": "Sony Updates PlayStation Privacy Policy To Retroactively Allow For The ‘Developing And Training’ Of AI, And Users Seemingly Can’t Opt Out",
+    "link": "https://kotaku.com/sony-updates-playstation-privacy-policy-to-retroactively-allow-for-the-developing-and-training-of-ai-and-users-seemingly-cant-opt-out-2001014144",
+    "official": false
+   },
+   {
+    "name": "Push Square",
+    "title": "Updated PS5 Privacy Policy Allows Your Personal Data to Be Used for AI Training",
+    "link": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
+    "official": false
+   }
+  ],
+  "ts": 1798482499.0,
+  "written": 1798491502.3077552,
+  "img": null,
+  "img_v": 2,
+  "video_v": 1
  }
 ]
