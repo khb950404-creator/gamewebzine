@@ -116469,7 +116469,8 @@
   "written": 1798596275.4167018,
   "img": null,
   "img_v": 2,
-  "video_v": 1
+  "video_v": 1,
+  "deep_try": 1
  },
  {
   "title": "썬본 네트워크, 신작 ‘소녀전선: 루나시아의 맹약’ 사전등록 개시",
@@ -116542,6 +116543,150 @@
   "img_v": 2,
   "img_hd": "https://images.igdb.com/igdb/image/upload/t_1080p/ar6sid.jpg",
   "img_src": "IGDB",
+  "video_v": 1
+ },
+ {
+  "title": "'아이온 2', 100인 배틀로얄 '어비스 아웃랜드' 및 중층 어비스 추가",
+  "tldr": [
+   "아이온 2가 최후의 1인을 가리는 100인 솔로 PvP 배틀로얄 '어비스 아웃랜드'를 업데이트했다.",
+   "주당 기본 1시간 동안 입장 가능한 신규 지역 '중층 어비스 레샨타'와 유물 점령전이 도입됐다.",
+   "하층 어비스의 최대 입장 인원이 축소되고 보스 나흐마의 체력이 하향되는 등 밸런스가 개편됐다."
+  ],
+  "why": "솔로 생존 경쟁 배틀로얄과 신규 필드 중층 어비스가 열리며 대규모 PvP 콘텐츠와 보상 수급 경로가 대폭 확장됐다.",
+  "body": [
+   "아이온 2 개발팀이 30일 정기 패치노트를 공개하고 신규 배틀로얄 콘텐츠 '어비스 아웃랜드'와 신규 지역 '중층 어비스 레샨타'를 정식 추가했다.",
+   "어비스 아웃랜드는 어비스 인터페이스를 통해 입장하는 솔로 PvP 배틀로얄 모드다. 약 100명의 이용자가 최후의 1인이 남을 때까지 생존 경쟁을 펼친다. 입장 조건은 캐릭터 레벨 45 이상 및 아이템 레벨 1,000 이상이다. 매칭은 매일 오전 11시 10분부터 오후 1시 40분, 오후 8시 10분부터 오후 11시 40분까지 30분 간격으로 열린다. 생존 순위에 따라 전용 화폐인 '방랑자의 주화'가 지급되며, 이를 모아 어비스 거래소에서 스티그마 샤드, 영혼석, 스킨 등을 구매할 수 있다. 스티그마 샤드는 캐릭터당 주간 최대 20개까지 살 수 있고 구매 한도는 1월 13일 패치 이후 최대 60개까지 늘어난다.",
+   "신규 지역 '중층 어비스 레샨타'도 함께 열렸다. 이용자는 매주 기본 1시간 동안 머무를 수 있으며, 바람길 상점이나 물질변환으로 획득하는 '중층 어비스 균열석'을 사용해 체류 시간을 1시간 단위로 연장할 수 있다. 아울러 매주 목요일과 토요일 오후 8시(PST/CET)에는 유물 점령전이 펼쳐진다. 목요일과 토요일 오후 8시 30분에는 배신자 듀칼, 처형자 드라모스, 약탈자 마라카가 등장하며, 금요일과 일요일 오후 8시에는 보스 '분노한 수호신장 나흐마'가 출현한다.",
+   "기존 하층 및 외곽 어비스의 전투 환경도 개편됐다. 하층 어비스의 최대 동시 입장 인원이 축소됐고 차원 핵의 피해 내성이 상향됐다. 또한 보스 나흐마의 체력이 줄어든 대신, 전투 시작 10분 뒤 발동하는 '힘의 분산' 효과에 의한 피해 내성 감소 수치가 더 커지도록 조정됐다."
+  ],
+  "category": "업데이트",
+  "platforms": [
+   "PC"
+  ],
+  "games": [
+   "아이온 2"
+  ],
+  "games_en": [
+   "AION 2"
+  ],
+  "hook": "100인 배틀로얄 개막",
+  "title_en": "AION 2 Adds 100-Player Battle Royale Abyss Outland and Middle Abyss",
+  "tldr_en": [
+   "AION 2 added Abyss Outland, a 100-player solo PvP battle royale mode.",
+   "Middle Abyss Reshanta and its Artifact Siege events were introduced with timed access.",
+   "Lower Abyss entry caps were reduced alongside balance adjustments for Abyss bosses."
+  ],
+  "hook_en": "100-Player Battle Royale",
+  "check": [
+   {
+    "k": "어비스 아웃랜드 입장 조건",
+    "v": "캐릭터 레벨 45 이상, 아이템 레벨 1,000 이상"
+   },
+   {
+    "k": "아웃랜드 매칭 시간",
+    "v": "매일 11:10~13:40, 20:10~23:40 (30분 간격)"
+   },
+   {
+    "k": "중층 어비스 기본 시간",
+    "v": "주당 1시간 (균열석으로 1시간씩 연장)"
+   },
+   {
+    "k": "유물 점령전 일정",
+    "v": "매주 목·토 20:00 (PST/CET)"
+   }
+  ],
+  "takeaway": "레벨 45와 아이템 레벨 1,000을 달성했다면 매일 정해진 시간대에 아웃랜드에 입장해 스티그마 샤드를 확보하면 된다.",
+  "subject": "아이온 2 12월 30일 업데이트",
+  "video_q": null,
+  "trust": "공식",
+  "fixes": [],
+  "status": "published",
+  "id": "b446a3fce7",
+  "sources": [
+   {
+    "name": "Steam News",
+    "title": "[Notice] Patch Notes | December 30",
+    "link": "https://store.steampowered.com/news/app/3393110/view/478108116433505799",
+    "official": true,
+    "img": "https://clan.akamai.steamstatic.com/images/46074831/a480e65b0c35878fa89597399105a083aa35c900.png"
+   }
+  ],
+  "ts": 1798613325.0,
+  "written": 1798623298.9542494,
+  "img": "https://images.igdb.com/igdb/image/upload/t_screenshot_big/ar6mdj.jpg",
+  "img_v": 2,
+  "img_hd": "https://images.igdb.com/igdb/image/upload/t_1080p/ar6mdj.jpg",
+  "img_src": "IGDB",
+  "video_v": 1
+ },
+ {
+  "title": "캡콤 '스트리트 파이터' 40주년 시동… 1월 26일 SF6에 티파 참전",
+  "tldr": [
+   "캡콤이 2027년 1월 1일부터 2028년 8월 29일까지 '스트리트 파이터' 40주년 기념 프로젝트를 진행한다.",
+   "기념 프로젝트의 첫 단계로 2027년 1월 26일 파이널 판타지 시리즈의 '티파'가 SF6에 DLC 캐릭터로 합류한다.",
+   "시리즈 공식 40주년 기념일은 8월 30일이며, 캡콤은 SF6 외에도 다양한 즐길 거리를 선보일 예정이다."
+  ],
+  "why": "격투 게임의 대표작 스트리트 파이터가 40주년을 맞아 파이널 판타지 인기 캐릭터 티파 참전을 시작으로 1년 반이 넘는 장기 축제에 들어간다.",
+  "body": [
+   "캡콤의 대표 대전격투 게임 '스트리트 파이터' 시리즈가 40주년을 맞아 대규모 기념 일정에 돌입한다. 닌텐도 라이프가 인용한 일본 매체 4Gamer 인터뷰에서 마츠모토 슈헤이 프로듀서는 공식 기념 기간을 2027년 1월 1일부터 2028년 8월 29일까지 운영한다고 발표했다.",
+   "40주년 프로젝트의 첫 주자는 스퀘어 에닉스의 파이널 판타지 시리즈와 진행하는 협업이다. 파이널 판타지의 핵심 캐릭터 '티파'가 오는 2027년 1월 26일 '스트리트 파이터 6'의 플레이어블 DLC 캐릭터로 공식 출시된다. 마츠모토 프로듀서는 파이널 판타지 팬들도 스트리트 파이터 6에서 티파를 직접 조작하며 즐겨보기를 바란다고 전했다.",
+   "스트리트 파이터 시리즈의 정식 기념일은 8월 30일이다. 다만 캡콤은 기념일 당일에만 국한하지 않고 새해 첫날부터 2028년 늦여름까지 긴 기간 축제 분위기를 이어간다는 구상이다. 마츠모토 프로듀서는 스트리트 파이터 6 게임 내 콘텐츠 외에도 40주년을 기념할 다양한 기획을 별도로 준비하고 있다고 밝혔다."
+  ],
+  "category": "업데이트",
+  "platforms": [],
+  "games": [
+   "스트리트 파이터 6"
+  ],
+  "games_en": [
+   "Street Fighter 6"
+  ],
+  "hook": "티파, 스파 6 참전",
+  "title_en": "Street Fighter 40th Anniversary Starts with Tifa DLC in SF6",
+  "tldr_en": [
+   "Capcom will celebrate the 40th anniversary of Street Fighter from January 1, 2027 to August 29, 2028.",
+   "Final Fantasy's Tifa will join Street Fighter 6 as a playable DLC fighter on January 26, 2027.",
+   "Producer Shuhei Matsumoto confirmed additional commemorative projects beyond Street Fighter 6."
+  ],
+  "hook_en": "Tifa Joins SF6",
+  "check": [
+   {
+    "k": "티파 DLC 출시일",
+    "v": "2027년 1월 26일"
+   },
+   {
+    "k": "40주년 기념 기간",
+    "v": "2027년 1월 1일 ~ 2028년 8월 29일"
+   },
+   {
+    "k": "시리즈 탄생일",
+    "v": "8월 30일"
+   }
+  ],
+  "takeaway": "스트리트 파이터 6 이용자는 2027년 1월 26일 배포되는 파이널 판타지 협업 캐릭터 티파를 준비하면 된다.",
+  "subject": "스트리트 파이터 40주년",
+  "video_q": null,
+  "trust": "공식",
+  "fixes": [
+   "기사 출처는 4Gamer 인터뷰를 인용한 Nintendo Life 보도이나, 개발 총괄 프로듀서가 직접 밝힌 공식 발표 내용이므로 trust '공식' 유지 가능하나 매체 인용 출처 명시 확인",
+   "takeaway의 날짜가 '1월 26일'로만 적혀 있어 연도(2027년)가 모호하므로 '2027년 1월 26일'로 명확히 수정"
+  ],
+  "status": "published",
+  "id": "d98531e76d",
+  "sources": [
+   {
+    "name": "Nintendo Life",
+    "title": "Street Fighter's 40th Anniversary Celebrations Start Very Soon",
+    "link": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
+    "official": false
+   }
+  ],
+  "ts": 1798599600.0,
+  "written": 1798623298.9660466,
+  "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg?t=1789611360",
+  "img_v": 2,
+  "img_hd": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ss_387137f8cccb048c35a8685634372e97785d40aa.1920x1080.jpg?t=1789611360",
+  "appid": 1364780,
+  "img_src": "Steam 스토어",
   "video_v": 1
  }
 ]
