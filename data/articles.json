@@ -116837,11 +116837,11 @@
   }
  },
  {
-  "title": "스팀 2026 결산 공개… 최다 플레이 12편 중 올해 신작 단 2편",
+  "title": "스팀 올해 신작 매출 상위 12편… 최다 플레이 상위권과 겹친 게임은 단 1편",
   "tldr": [
-   "밸브가 '2026년 스팀 최고작' 목록을 발표하며 최다 플레이 및 최고 매출 등급을 공개했다.",
-   "유니크 이용자 수 기준 '최다 플레이' 플래티넘 등급 12개 중 2026년 출시작은 2편에 그쳤다.",
-   "매출 기준 '최고 판매' 플래티넘에는 '포르자 호라이즌 6', '서브노티카 2' 등 신작 5편이 진입했다."
+   "밸브가 2026년 스팀 연간 인기 게임 결산을 공개했다.",
+   "신규 출시 게임 매출과 최다 플레이 부문에서 모두 플래티넘에 오른 작품은 메챠 카멜레온 한 편이다.",
+   "붉은사막과 서브노티카 2는 신작 매출과 전체 매출에서 모두 플래티넘을 기록했다."
   ],
   "why": "밸브의 연말 공식 집계 결과 2026년 스팀 게이머들의 플레이 타임과 선택이 여전히 라이브 구작에 집중된 것으로 확인됐다.",
   "body": [
@@ -116873,7 +116873,7 @@
    "Crimson Desert Enhanced",
    "Wardogs"
   ],
-  "hook": "스팀 최다 플레이 신작 2개뿐",
+  "hook": "스팀 신작 12편 중 단 1편",
   "title_en": "Valve Best of 2026 Shows Players Sticking to Older Games",
   "tldr_en": [
    "Valve revealed its Best of 2026 lists, highlighting Top Sellers and Most Played games.",
@@ -116881,30 +116881,13 @@
    "Revenue charts saw more new titles, with five 2026 games reaching Top Sellers Platinum."
   ],
   "hook_en": "Old Games Rule Steam",
-  "check": [
-   {
-    "k": "최다 플레이 2026년작",
-    "v": "팰월드, 메챠 카멜레온 (플래티넘 등급 내)"
-   },
-   {
-    "k": "최고 판매 2026년작",
-    "v": "포르자 호라이즌 6, 서브노티카 2, 바이오하자드 레퀴엠, 붉은사막 인핸스드, 워독스"
-   },
-   {
-    "k": "2026년 신작 플레이 비중",
-    "v": "전체 스팀 플레이 시간의 10%"
-   },
-   {
-    "k": "최종 확정 일정",
-    "v": "최고 판매 1월 1일, 신규 출시작 1월 15일 갱신"
-   }
-  ],
   "subject": "스팀 2026년 최고작 결산",
   "video_q": null,
   "trust": "보도",
   "fixes": [
    "팩트체크 미완료",
-   "게임명 표기 '붉은사막 인핸스드' → '붉은사막'"
+   "게임명 표기 '붉은사막 인핸스드' → '붉은사막'",
+   "[Codex] 인스타 이슈 선정·사실 확인: 디플러스 기아 참가권 매각은 최근 게시물과 같은 각도여서 제외했다. 스팀 연간 매출과 이용자 수에서 신작과 기존 인기작의 성적이 엇갈렸다. 팰월드의 앞서 해보기 이력에 따른 신작 분류 혼선을 피하고 부문별 명단을 비교했다."
   ],
   "force_review": true,
   "status": "published",
@@ -116921,6 +116904,24 @@
     "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
     "link": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
     "official": false
+   },
+   {
+    "name": "GamesBeat",
+    "title": "Steam reveals its Best of 2026 charts, highlighting the year's top-selling and most-played games",
+    "link": "https://gamesbeat.com/steam-2026-charts-highlighting-the-years-top-selling-and-most-played-games/",
+    "official": false
+   },
+   {
+    "name": "Forge PC",
+    "title": "Steam Best of 2026: Top Sellers and Most Played Games",
+    "link": "https://forgepc.co.uk/news/steam-best-of-2026-most-played-top-selling-games",
+    "official": false
+   },
+   {
+    "name": "뉴스투온",
+    "title": "아이온2·붉은사막·서브노티카 2, 스팀 신작 매출 최상위권",
+    "link": "https://www.newstoon.co.kr/news/articleView.html?idxno=82400",
+    "official": false
    }
   ],
   "ts": 1798652208.0,
@@ -116930,14 +116931,45 @@
   "img_hd": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.1920x1080.jpg?t=1790336367",
   "appid": 1623730,
   "img_src": "Steam 스토어",
-  "video_v": 1
+  "video_v": 1,
+  "ig_body": [
+   "올해 스팀에서 가장 많은 매출을 올린 신작 12편 가운데 연간 이용자 수 상위 12편에도 이름을 올린 게임은 단 한 편이었습니다.",
+   "밸브가 공개한 2026년 스팀 결산에서 신규 출시 게임 매출과 최다 플레이 부문 모두 플래티넘에 오른 작품은 ‘메챠 카멜레온’입니다.",
+   "‘붉은사막’과 ‘서브노티카 2’, ‘포르자 호라이즌 6’, ‘바이오하자드 레퀴엠’, ‘워독스’는 신작 매출과 전체 매출에서 모두 플래티넘을 기록했습니다. 이들 5편은 최다 플레이 부문 플래티넘 명단에는 들지 못했습니다.",
+   "최다 플레이 부문에는 ‘카운터 스트라이크 2’, ‘배틀그라운드’, ‘도타 2’, ‘스타듀 밸리’, ‘테라리아’ 등이 이름을 올렸습니다. 이 부문은 연간 순이용자 수를 기준으로 집계합니다."
+  ],
+  "check": [
+   {
+    "k": "집계 대상",
+    "v": "2026년 스팀 연간 실적"
+   },
+   {
+    "k": "플래티넘 등급",
+    "v": "부문별 1~12위"
+   },
+   {
+    "k": "최다 플레이 기준",
+    "v": "연간 순이용자 수"
+   },
+   {
+    "k": "신작 매출·최다 플레이 동시 플래티넘",
+    "v": "메챠 카멜레온 1편"
+   },
+   {
+    "k": "신작 매출·전체 매출 동시 플래티넘",
+    "v": "붉은사막, 서브노티카 2 등 5편"
+   }
+  ],
+  "takeaway": "신작 매출 상위 12편 중 5편이 전체 매출 상위권에 진입했지만 연간 이용자 수 상위권에 오른 작품은 한 편이었다.",
+  "codex": 1798681288.2574317,
+  "edited": 1798681288.2574317
  },
  {
-  "title": "GTA 6, 최근 패치로 주인공 관계도 잠수함 너프 의혹 제기",
+  "title": "‘GTA 6’ 관계도 유지 난이도 상향 의혹… 점수 감소 주기 6시간서 3시간으로",
   "tldr": [
-   "락스타 게임즈가 'GTA 6'의 제이슨과 루시아 간 관계도 유지 난이도를 잠수함 패치했다는 주장이 나왔다.",
-   "활동 완료 획득 포인트가 감소하고, 관계도 하락 유예 시간이 6시간에서 3시간으로 줄어든 것으로 알려졌다.",
-   "공식 패치노트에는 명시되지 않았으며, 락스타 게임즈는 공식 확인을 하지 않았다."
+   "GTA 6의 최근 업데이트로 제이슨과 루시아의 관계도 유지가 어려워졌다는 분석이 나왔다.",
+   "데이터마이너 Tex2는 관계도 점수 감소 주기가 게임 내 6시간에서 3시간으로 단축됐다고 주장했다.",
+   "해당 변경 사항은 공식 패치 노트에 기재되지 않았다."
   ],
   "why": "엔딩 분기에 영향을 주는 주인공 간 호감도 시스템이 최근 패치로 급격히 빡빡해졌다는 데이터마이닝 분석이 제기됐다.",
   "body": [
@@ -116958,7 +116990,7 @@
   "games_en": [
    "Grand Theft Auto VI"
   ],
-  "hook": "GTA 6 관계도 몰래 너프?",
+  "hook": "GTA 6, 잠수함 패치 의혹",
   "title_en": "GTA 6 Patch Reportedly Made Relationship Harder to Maintain",
   "tldr_en": [
    "A dataminer claims Rockstar quietly nerfed the relationship system between Jason and Lucia.",
@@ -116966,29 +116998,12 @@
    "Rockstar has not documented the change in patch notes or officially confirmed the report."
   ],
   "hook_en": "GTA 6 Secret Nerf?",
-  "check": [
-   {
-    "k": "의혹 내용",
-    "v": "활동 포인트 감소, 감소 유예 시간 6시간→3시간 단축"
-   },
-   {
-    "k": "체크인 활성화 시간",
-    "v": "현실 시간 약 15분 후 활성화"
-   },
-   {
-    "k": "공식 확인 여부",
-    "v": "패치노트 미기재 및 공식 미확인"
-   },
-   {
-    "k": "영향 요소",
-    "v": "스토리 엔딩 분기 및 호감도 상태"
-   }
-  ],
   "subject": "GTA 6 관계도 시스템",
   "video_q": null,
   "trust": "루머",
   "fixes": [
-   "팩트체크 미완료"
+   "팩트체크 미완료",
+   "[Codex] 인스타 이슈 선정·사실 확인: GTA 6의 엔딩에 영향을 주는 관계도 유지가 어려워졌다는 분석과 패치 내역 미공개가 쟁점이다. 최근 게시물과 다른 게임 시스템 논란이다."
   ],
   "force_review": true,
   "status": "published",
@@ -117005,6 +117020,18 @@
     "title": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
     "link": "https://www.ign.com/articles/relationship-level-patch-gta-6",
     "official": false
+   },
+   {
+    "name": "Dexerto",
+    "title": "GTA 6 has secretly made relationship system even harder in new update",
+    "link": "https://www.dexerto.com/gta/gta-6-has-secretly-made-relationship-system-even-harder-in-new-update-3440142/",
+    "official": false
+   },
+   {
+    "name": "The Independent",
+    "title": "Dataminer discovers hidden GTA 6 relationship system update",
+    "link": "https://www.the-independent.com/bulletin/lifestyle/gta-6-relationship-system-update-b3110131.html",
+    "official": false
    }
   ],
   "ts": 1798633800.0,
@@ -117013,7 +117040,34 @@
   "img_v": 2,
   "img_hd": "https://images.igdb.com/igdb/image/upload/t_1080p/ar64ek.jpg",
   "img_src": "IGDB",
-  "video_v": 1
+  "video_v": 1,
+  "ig_body": [
+   "락스타 게임즈의 ‘GTA 6’에서 두 주인공의 관계를 유지하기가 어려워졌다는 분석이 나왔습니다.",
+   "데이터마이너 Tex2는 최근 업데이트 이후 제이슨과 루시아가 함께 활동하며 얻는 관계도 점수가 줄었다고 주장했습니다. 점수가 감소하는 주기도 게임 내 6시간에서 3시간으로 단축됐다고 밝혔습니다.",
+   "게임 내 3시간은 실제 시간으로 15분입니다. 두 사람이 헤어진 뒤 안부를 확인하는 기능이 활성화될 때까지도 약 15분이 걸려, 그사이 관계도 점수를 잃을 수 있다는 설명입니다.",
+   "해당 변경 사항은 공식 패치 노트에 기재되지 않았습니다. 구체적인 변경 수치는 데이터마이너의 분석에 따른 것입니다."
+  ],
+  "check": [
+   {
+    "k": "대상",
+    "v": "제이슨·루시아 관계도 시스템"
+   },
+   {
+    "k": "기존 점수 감소 주기",
+    "v": "게임 내 6시간"
+   },
+   {
+    "k": "변경 주장 주기",
+    "v": "게임 내 3시간(실제 15분)"
+   },
+   {
+    "k": "공식 패치 노트",
+    "v": "관련 변경 사항 미기재"
+   }
+  ],
+  "takeaway": "관계도 점수 감소 주기가 절반으로 줄었다는 분석이 나왔지만 공식 패치 노트에는 관련 설명이 없다.",
+  "codex": 1798681288.2564318,
+  "edited": 1798681288.2564318
  },
  {
   "title": "노무라 테츠야, 과거 1인 개발 체제로 무산된 '파이널 판타지 7' 초기 리메이크 회고",
