@@ -4,7 +4,7 @@
 소재가 논쟁을 만들고, 우리는 기사투로 사실만 전한다.
 
 하는 일
-  1. 최근 72시간 기사 + 펨코 인기글 제목(신호로만)을 모은다.
+  1. 최근 72시간 기사를 모은다.
   2. Codex CLI(ChatGPT 요금제 로그인)가 웹 검색으로 최근 72시간 굵직한 이슈를 직접 찾고,
      사실 확인·기사투 문안을 쓴다. 우리 기사에 없는 이슈면 사이트 기사를 새로 만든다.
   3. 고른 기사를 고쳐 쓰고(제목·요약·훅·인스타 본문·출처), 인스타 대기열 맨 앞에 릴스로 넣는다.
@@ -124,9 +124,6 @@ PROMPT = """너는 한국 게임 매체 '알트탭'의 인스타그램 편집자
 {topics}
 우리 사이트의 최근 기사 (같은 이슈가 있으면 이 id 를 쓴다):
 {cands}
-
-펨코 PC/콘솔 인기글 제목 (화제 신호):
-{hot}
 
 최근 7일 인스타에 올린 제목 (같은 게임을 같은 각도로 반복하지 않는다):
 {recent}
@@ -311,21 +308,14 @@ def main(dry=False):
         note("오늘 피드 자리가 다 찼음 — 건너뜀")
         return
     cands = candidates(arts, posted, queue)  # 비어 있어도 Codex 가 웹에서 이슈를 찾는다
-    try:
-        import community
-        hot = [h["title"] for h in community.fm_hot()][:40]
-    except Exception as e:
-        note(f"펨코 인기글 못 읽음 (계속 진행): {e}")
-        hot = []
     topics = ""
     if "--topic" in sys.argv:  # 사용자가 지정한 이슈를 먼저 다룬다: --topic "이슈1" --topic "이슈2"
         want = [sys.argv[i + 1] for i, x in enumerate(sys.argv) if x == "--topic" and i + 1 < len(sys.argv)]
         lines = "\n".join(f"- {t}" for t in want)
         topics = f"이번에는 다음 이슈를 이 순서대로 우선 다룬다 (사실 확인이 안 되면 빼고 다음으로):\n{lines}"
     prompt = PROMPT.format(n=n, today=today, topics=topics, cands=json.dumps(cands, ensure_ascii=False, indent=0),
-                           hot="\n".join(f"- {t}" for t in hot) or "(없음)",
                            recent="\n".join(f"- {t}" for t in recent_posts(arts, posted)) or "(없음)")
-    note(f"Codex 호출: 자리 {n}건, 후보 {len(cands)}건, 인기글 {len(hot)}건")
+    note(f"Codex 호출: 자리 {n}건, 후보 {len(cands)}건")
     try:
         result, log = ask_codex(prompt)
     except Exception as e:
