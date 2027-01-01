@@ -139,10 +139,11 @@ def learn():
     # 도달 20 미만(배포가 막힌 게시물)은 시청 시간이 두세 명 값이라 뺀다. 묶음은 3건부터
     reels = [m for m in items if m["kind"] == "reel" and m["m"].get("reach", 0) >= 20 and m["m"].get("ig_reels_avg_watch_time")]
     rbase = median(learn_score(m) for m in reels) if reels else 1
+    from webzine import game_key  # 표기가 달라 'GTA 6' 기록이 두 게임으로 갈라져 있었다 (2027-01-01)
     g.save(LEARN, {
         "n": len(items), "updated": time.time(),
         "category": rel(group_median(reels, lambda m: m.get("category"), learn_score), 3, rbase or 1),
-        "game": rel(group_median(reels, lambda m: (m["games"] or [None])[0] and m["games"][0].lower(), learn_score), 3, rbase or 1),
+        "game": rel(group_median(reels, lambda m: game_key(m["games"][0]) if m["games"] else None, learn_score), 3, rbase or 1),
         "hour": rel(group_median(reels, lambda m: m["hour"], learn_score), 3, rbase or 1),
         "kind": rel(group_median(items, lambda m: m["kind"]), 2),
     })

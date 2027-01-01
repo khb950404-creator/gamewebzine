@@ -216,7 +216,8 @@ def popularity(a):
     # 인사이트 학습값: 반응 좋았던 카테고리·게임은 가점, 약했던 건 감점 (insights.py)
     lr = learned()
     s_ += 3 * (lr.get("category") or {}).get(a.get("category"), 0)
-    s_ += 3 * max([(lr.get("game") or {}).get(g_.lower(), 0) for g_ in (a.get("games_en") or [])] or [0])
+    from webzine import game_key  # 'GTA 6'·'Grand Theft Auto VI' 를 같은 게임으로 (insights.learn 과 같은 키)
+    s_ += 3 * max([(lr.get("game") or {}).get(game_key(g_), 0) for g_ in (a.get("games_en") or [])] or [0])
     return s_
 
 
@@ -648,13 +649,15 @@ def prepare_deals(queue, posted):
                           "caption": _tips.caption(f"[알트탭 주간 TOP{len(items)}] {hook}", items,
                                                    ["게임뉴스", "주간게임뉴스", "알트탭", "gamingnews", "gaming"], closing="")})
             print("인스타 준비: 주간 TOP5 릴스")
-    # ⑥ 실전 꿀팁 릴스 (저장 유도): 수요일 18시 '이번 주 놓치면 손해', 금요일 9시 '이번 주 공짜 게임'
+    # ⑥ 실전 꿀팁 릴스 (저장 유도): 금요일 9시 '이번 주 공짜 게임'
+    #    수요일 '놓치면 손해'(chk)는 2027-01-01 중단: 평균 시청 4.6 → 2.1 → 1.8 → 1.4초로 내려갔고, 12/20·12/27 에
+    #    첫 화면을 고쳐도 오르지 않았다. 그 자리는 뉴스 릴스에 준다. 되살리려면 아래 목록에
+    #    ("chk", 2, 9, "이번 주 놓치면 손해", lambda: tips.weekly_checklist(load(DATA / "articles.json", []), popularity)) 을 넣는다
     import tips
     from reels import render_tips
     tag_tip = ["게임꿀팁", "게임정보", "게임뉴스", "알트탭", "무료게임", "gaming", "gamingnews", "videogames", "game", "gamer", "ps5", "pcgaming", "게임", "게이머"]
     for tkey, day, hour, title, build in (
-            ("chk", 2, 9, "이번 주 놓치면 손해", lambda: tips.weekly_checklist(load(DATA / "articles.json", []), popularity)),
-            ("free", 4, 9, None, lambda: tips.free_games(load(DATA / "articles.json", [])))):
+            ("free", 4, 9, None, lambda: tips.free_games(load(DATA / "articles.json", []))),):
         k_ = f"{tkey}-{now.isocalendar()[0]}-{now.isocalendar()[1]:02d}"
         if not (force or (now.weekday() == day and now.hour >= hour)) or k_ in keys:
             continue
