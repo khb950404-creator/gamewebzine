@@ -69,21 +69,25 @@ def epic_free():
         out.append({"name": e["title"], "img": img, "chip": "무료", "orig": orig,
                     "until": datetime.fromisoformat(free[0]["endDate"].replace("Z", "+00:00")).timestamp(),
                     "steam_price": re.sub(r"[^0-9,]", "", (info or {}).get("price") or ""),
+                    "short": (info or {}).get("short") or "",
                     "appid": (info or {}).get("appid"), "lines": lines})
     return out
 
 
 TAG_PROMPT = """게임 '{name}'이 무슨 게임인지 한국어 한 줄(18~32자)로. 광고 문구·감탄 금지, 장르와 핵심 플레이만 사실대로.
+short 는 같은 내용을 릴스 첫 화면에 크게 쓸 명사구(8~16자)로: 무엇을 하는 게임인지가 먼저, 장르가 끝. 게임 이름·평가·감탄 금지, 소개에 없는 사실 금지.
+플레이어가 직접 하는 행동을 구체적인 동사로 쓴다. '범죄 저지르는·모험하는·즐기는'처럼 뭉뚱그리지 말 것 (강도 게임이면 '은행 터는').
+short 예: "열차 지키는 덱빌딩", "쓰레기 껍데기를 쓴 소울라이크", "하루를 반복하는 암살 FPS"
 예: "LA 배경 1인칭 좀비 액션 RPG", "열차를 지키는 로그라이크 덱빌딩", "툼 레이더 4·5·6편 합본 리마스터"
 스팀 소개: {desc}
 장르: {genres}
-JSON: {{"line": "..."}}"""
+JSON: {{"line": "...", "short": "..."}}"""
 
 
-def steam_info(name):
-    """스팀에서 게임 정보: 무슨 게임인지 한 줄 + 정가 + 세로 키아트."""
+def steam_info(name, app=None):
+    """스팀에서 게임 정보: 무슨 게임인지 한 줄 + 정가 + 세로 키아트. 앱 번호(app)를 알면 이름 검색을 건너뛴다."""
     import urllib.parse
-    q = json.loads(urllib.request.urlopen("https://store.steampowered.com/api/storesearch/?cc=kr&l=korean&term="
+    q = [{"id": app}] if app else json.loads(urllib.request.urlopen("https://store.steampowered.com/api/storesearch/?cc=kr&l=korean&term="
                                           + urllib.parse.quote(name), timeout=20).read()).get("items") or []
     if not q:
         return None
@@ -96,13 +100,19 @@ def steam_info(name):
     mode = "협동 지원" if any("협동" in c for c in cats) else ("멀티플레이" if any("멀티" in c for c in cats) else "싱글 플레이")
     genres = [g["description"] for g in d.get("genres", []) if g["description"] not in ("인디", "앞서 해보기")][:2]
     fact = " · ".join(filter(None, [", ".join(genres), mode, "한국어 지원" if "한국어" in (d.get("supported_languages") or "") else ""]))
+    short = ""
     try:  # 광고 문구 대신 '무슨 게임인지' 한 줄 (실패하면 장르·모드 사실만)
         import webzine
         r = webzine.llm(TAG_PROMPT.format(name=name, desc=d.get("short_description", ""), genres=", ".join(genres)), prefer_lite=True) or {}
         desc = (r.get("line") or "").strip() or fact
+        short = r["short"].strip().rstrip(".") if isinstance(r.get("short"), str) else ""
+        # 첫 화면에 크게 나가므로 길이를 지키고, 숫자는 스팀 소개에 있는 것만 통과시킨다 ('4인'을 지어내는 것 방지)
+        said = re.sub(r"<[^>]+>", " ", d.get("short_description", "") + " " + d.get("about_the_game", ""))
+        if not 6 <= len(short) <= 18 or any(n not in re.findall(r"\d+", said) for n in re.findall(r"\d+", short)):
+            short = ""
     except Exception:
         desc = fact
-    return {"appid": app, "desc": desc[:60], "fact": fact, "price": pr.get("initial_formatted") or pr.get("final_formatted") or "",
+    return {"appid": app, "desc": desc[:60], "short": short, "fact": fact, "price": pr.get("initial_formatted") or pr.get("final_formatted") or "",
             "genres": [g["description"] for g in d.get("genres", [])][:2],
             "img": f"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/{app}/library_600x900_2x.jpg",
             "img2": d.get("header_image")}

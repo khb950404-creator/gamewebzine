@@ -437,6 +437,10 @@ def free_hook(items, fallback):
        에픽 연말 배포는 24시간짜리인데 "이번 주 공짜 게임 1개"로 나가 마감이 안 보였다 (12/25, 평균 시청 2.2초).
        '오늘·내일'은 게시가 밀리면 틀린 말이 되므로 날짜로 쓴다.
     ② 정가가 확인된 배포작이 있으면 그 정가 ("33,000원 게임이 이번 주 공짜").
+    ③ 둘 다 아니면 무슨 게임인지 ("은행 터는 협동 FPS 공짜" / "PAYDAY 3 · 8일(금) 새벽 1시까지 · 스팀 30,400원").
+       에픽이 정가를 0으로 주는 주에는 ②가 안 걸려 1/1에도 "이번 주 공짜 게임 1개"로 나갔다 (평균 시청 2.5초).
+       같은 주 같은 게임을 다룬 유튜브 영상은 게임을 한 문장으로 설명한 제목이 2.2만~5.3만, "오늘 무료 게임 정보, 게임 이름"이 95~136회였다
+       (채널 크기 차이도 있으니 참고치, 2027-01-02).
     PS 플러스는 구독자 조건부라 대상에서 뺀다."""
     now = time.time()
     ending = [x for x in items if x.get("chip") == "무료" and 0 < (x.get("until") or 0) - now <= 48 * 3600]
@@ -450,7 +454,19 @@ def free_hook(items, fallback):
         return f"{name} {when} 공짜", sub, [top] + [x for x in items if x is not top]
     paid = [x for x in items if x.get("chip") == "무료" and (x.get("orig") or 0) >= 10000]
     if not paid:
-        return fallback, None, items
+        told = [x for x in items if x.get("chip") == "무료" and x.get("until")]
+        if not told:
+            return fallback, None, items
+        top = next((x for x in told if x.get("short")), told[0])
+        end = datetime.fromtimestamp(top["until"], timezone(timedelta(hours=9)))
+        when = sale_end_text(end).split(" ", 1)[1]
+        name = re.sub(r":?\s+\w+ Edition$", "", top["name"])
+        price = f" · 스팀 {top['steam_price']}원" if top.get("steam_price") else ""
+        rest = [top] + [x for x in items if x is not top]
+        if top.get("short"):
+            sub = f"{name} · {when}"  # 보조 줄은 한 줄로만 그려지므로 길면 가격을 뺀다 (36자면 화면 끝에 닿는다)
+            return f"{top['short']} 공짜", sub + (price if len(sub + price) <= 32 else ""), rest
+        return f"{name} {when} 공짜", "에픽게임즈 무료 배포" + price, rest
     top = max(paid, key=lambda x: x["orig"])
     return f"{top['orig']:,}원 게임이 이번 주 공짜", fallback, [top] + [x for x in items if x is not top]
 
@@ -499,6 +515,17 @@ def rebuild_deal(q):
         save_slides(q["id"], slides)
 
 
+# 스팀에 없는 게임의 설명 대신 쓰는 장르 (위키 출시 목록의 영어 표기 → 한국어). 없는 표기는 그냥 뺀다
+GENRE_KO = {"RPG": "RPG", "Action RPG": "액션 RPG", "Tactical RPG": "전술 RPG", "MMORPG": "MMORPG", "Adventure": "어드벤처",
+            "Action-adventure": "액션 어드벤처", "Narrative adventure": "스토리 어드벤처", "Action": "액션", "Platformer": "플랫포머",
+            "Simulation": "시뮬레이션", "Life sim": "생활 시뮬레이션", "Farming": "농장 경영", "CMS": "경영 시뮬레이션",
+            "Roguelike": "로그라이크", "Roguelite": "로그라이트", "Horror": "공포", "Survival horror": "서바이벌 호러",
+            "Survival": "생존", "Visual novel": "비주얼 노벨", "TPS": "3인칭 슈팅", "FPS": "FPS", "Metroidvania": "메트로배니아",
+            "Cozy": "힐링", "Shoot 'em up": "슈팅", "Puzzle": "퍼즐", "Racing": "레이싱", "Rhythm": "리듬", "Fighting": "대전 격투",
+            "Strategy": "전략", "RTS": "실시간 전략", "Stealth": "잠입", "Hack and slash": "핵 앤드 슬래시", "Soulslike": "소울라이크",
+            "Sports": "스포츠", "Sandbox": "샌드박스", "Tower defense": "타워 디펜스", "Deck building": "덱빌딩"}
+
+
 def weekly_releases(now, n=6):
     """이번 주(월~일) 출시 게임 중 화제성 높은 순: 최근 기사 언급 > 대형 IP > 플랫폼 수."""
     import re as _re
@@ -509,9 +536,15 @@ def weekly_releases(now, n=6):
     names = load(DATA / "names.json", {})
     recent = [a for a in load(DATA / "articles.json", []) if time.time() - a.get("written", a["ts"]) < 60 * 86400]
     talk = " ".join(norm(g) for a in recent for g in (a.get("games_en") or []))
+    # 우리 기사에서 쓴 한글 이름 (names.json 에 없는 게임용: Danganronpa 2×2 → 단간론파 2×2)
+    plain = lambda t: norm(t.replace("×", "x"))
+    said = {plain(en): ko for a in recent if len(a.get("games") or []) == len(a.get("games_en") or [])
+            for ko, en in zip(a.get("games") or [], a.get("games_en") or [])}
     out = []
     for r in cal:
         if not (mon <= r.get("date", "") <= sun) or not r.get("title"):
+            continue
+        if not r.get("img") and not r.get("appid"):  # 보여 줄 그림이 없으면 빈 검은 장면이 된다
             continue
         # 이식·재출시판(… Edition, Remaster)은 기사에서 다룬 게 아니면 제외 — 새 게임 위주로
         if _re.search(r"(edition|remaster(ed)?|port)\s*$", r["title"], _re.I) and norm(r["title"]) not in talk:
@@ -520,7 +553,7 @@ def weekly_releases(now, n=6):
         sc = 6 * talk.count(k) if len(k) >= 4 else 0
         sc += 8 if any(b in _re.sub(r"[^0-9a-z]", "", r["title"].lower()) for b in BIG_IP) else 0
         sc += len(r.get("platforms") or [])
-        ko = (names.get(k) or {}).get("ko")
+        ko = (names.get(k) or {}).get("ko") or said.get(plain(r["title"]))
         if not ko and r.get("appid"):  # 스팀 한국어 공식 이름
             try:
                 j = json.loads(urllib.request.urlopen(
@@ -695,12 +728,21 @@ def prepare_deals(queue, posted):
             items = []
             for g in games:
                 d_ = datetime.strptime(g["date"], "%Y-%m-%d")
+                # 화면에는 두 줄까지만 나온다: ① 무슨 게임인지 ② 어디서·얼마에.
+                # 플랫폼·가격만 있으면 모르는 게임은 이름을 봐도 알 수 없다 (2027-01-02)
                 lines = []
-                if g.get("platforms"):
-                    lines.append("플랫폼  " + ", ".join(g["platforms"]))
+                if g.get("appid"):
+                    try:
+                        lines.append(_tips.steam_info(g["name"], app=g["appid"])["desc"])
+                    except Exception as e:
+                        print(f"  ! 게임 설명 실패 {g['name']}: {e}")
+                if not lines:
+                    lines.append(" · ".join(GENRE_KO[x.strip()] for x in (g.get("genre") or "").split(",") if x.strip() in GENRE_KO))
                 pr = steam_price(g.get("appid"))
-                if pr:
-                    lines.append("스팀 가격  " + pr)
+                where = " · ".join(filter(None, [", ".join(g.get("platforms") or []), f"스팀 {pr}" if pr else ""]))
+                if where:
+                    lines.append(where)
+                lines = [x for x in lines if x]
                 items.append({"name": g["name"], "img": g.get("img_hd") or g.get("img"), "chip": f"{d_.month}/{d_.day} 출시",
                               "appid": g.get("appid"), "lines": lines or [f"{d_.month}월 {d_.day}일 출시"], "id": g.get("appid") or g["name"]})
             hook = f"이번 주 출시 게임 {len(items)}개"
@@ -708,7 +750,8 @@ def prepare_deals(queue, posted):
             _rt(items, SITE / IGDIR / rk_ / "reel.mp4", hook, key=rk_)
             queue.append({"id": rk_, "kind": "reel", "files": ["reel.mp4"], "hook": hook, "tips": items, "made": time.time(),
                           "caption": _tips.caption(f"[알트탭 주간 출시] {hook}", items,
-                                                   ["신작게임", "출시예정", "게임추천", "알트탭", "newgames"])})
+                                                   ["신작게임", "출시예정", "게임추천", "알트탭", "newgames"],
+                                                   closing="저장해 두면 출시일에 맞춰 다시 꺼내 볼 수 있어요.")})
             print(f"인스타 준비: 이번 주 출시 게임 릴스 {len(games)}")
     # ③ 스토리 (매일 9시 이후): 하이라이트 '할인중'·'출시예정'용으로 게임 하나당 한 장씩, 끝나는 날(end)을 기록.
     #    하이라이트 넣고 빼기는 API 가 없어 평일 학습 작업이 크롬으로 한다 (data/ig_posted.json 의 hl·end 를 보고).

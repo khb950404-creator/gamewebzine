@@ -1585,11 +1585,15 @@ def attach_shops(deals, cache):
 # ---------- 출시 캘린더 (위키백과 출시 목록, CC BY-SA) ----------
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
           "November", "December"]
-PLAT_MAP = {"WIN": "PC", "PS5": "PS5", "XBX/S": "Xbox", "NS2": "Switch 2", "NS": "Switch"}
+PLAT_MAP = {"WIN": "PC", "PS5": "PS5", "XBX/S": "Xbox", "XSX/S": "Xbox", "NS2": "Switch 2", "NS": "Switch"}
 
 
 def wiki_clean(s):
     s = re.sub(r"<ref[^>]*/>|<ref[^>]*>.*?</ref>", "", s, flags=re.S)
+    # 내용이 든 템플릿은 벗겨서 살린다: {{dts|January 7}} → January 7, {{sort|정렬용|제목}} → 제목.
+    # 2027년 목록이 날짜를 전부 dts 로 적어 통째로 지워졌고, 출시 캘린더가 1건까지 줄었다 (2027-01-02)
+    s = re.sub(r"\{\{\s*dts\s*\|\s*([^{}|]+?)\s*\}\}", r"\1", s, flags=re.I)
+    s = re.sub(r"\{\{\s*sort\s*\|[^{}|]*\|([^{}]*)\}\}", r"\1", s, flags=re.I)
     for _ in range(4):  # 중첩 템플릿 제거
         s = re.sub(r"\{\{[^{}]*\}\}", "", s)
     s = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", s)
@@ -1597,12 +1601,20 @@ def wiki_clean(s):
     return re.sub(r"<[^>]+>", "", s).strip()
 
 
+def is_plats(cell):
+    """'WIN, PS5' 처럼 플랫폼 약어만 든 칸인가."""
+    return any(p.strip() in PLAT_MAP for p in cell.split(","))
+
+
 def wiki_releases(year):
     t = get_json("https://en.wikipedia.org/w/api.php?action=parse&format=json&prop=wikitext&page="
                  f"List_of_video_games_released_in_{year}", timeout=60)["parse"]["wikitext"]["*"]
     t = re.sub(r"<ref[^>]*/>|<ref[^>]*>.*?</ref>", "", t, flags=re.S)
-    out, date = [], None
+    out, date, table_end = [], None, False
     for row in t.split("\n|-"):
+        if table_end:  # 표가 바뀌면 날짜를 잊는다: '출시일 미정' 표가 앞 표의 마지막 날짜를 물려받지 않게
+            date = None
+        table_end = "\n|}" in row
         lines = [l for l in row.split("\n") if l.startswith("|") and not l.startswith(("|}", "|+", "{|"))]
         cells = []
         for l in lines:
@@ -1614,6 +1626,8 @@ def wiki_releases(year):
         m = re.fullmatch(r"(%s) (\d{1,2})" % "|".join(MONTHS), cells[0])
         if m:
             date, cells = f"{year}-{MONTHS.index(m[1]) + 1:02d}-{int(m[2]):02d}", cells[1:]
+        elif len(cells) > 2 and not is_plats(cells[1]) and is_plats(cells[2]):
+            date = None  # 첫 칸이 날짜 칸인데 'January', 'Q1' 처럼 날이 없는 행
         if not date or len(cells) < 2:
             continue
         title, plats = cells[0], [PLAT_MAP[p.strip()] for p in cells[1].split(",") if p.strip() in PLAT_MAP]
